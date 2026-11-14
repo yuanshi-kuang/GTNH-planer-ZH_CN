@@ -1,0 +1,22 @@
+# 构建产物 / 发布资产
+*.jar
+
+# 本地素材与工作目录
+png/
+work/
+video/
+repo/
+archive-60s/
+
+# 视频与音频
+*.mp4
+*.wav
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/

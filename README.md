@@ -46,7 +46,9 @@
 
 | 文件 | 适用 | 说明 |
 |---|---|---|
-| `gtnhplanner-0.2.0-beta.3-zh_CN.jar` | Minecraft **1.7.10** · GTNH **2.9.0** | 直接替换原版 jar，**不要**与原版同时放进 `mods` |
+| `gtnhplanner-0.2.0-beta.3-zh_CN.jar` | Minecraft **1.7.10** · GTNH **2.9.0（RC2）** | 直接替换原版 jar，**不要**与原版同时放进 `mods` |
+
+> ⬇️ 下载：到 [Releases](../../releases) 页面取 `gtnhplanner-0.2.0-beta.3-zh_CN.jar`
 
 - 版本：`0.2.0-beta.3`（对应上游 0.2.0-beta.3）
 - 大小：15,446,832 字节
@@ -144,7 +146,7 @@ sha256sum gtnhplanner-0.2.0-beta.3-zh_CN.jar
 
 ## 介绍视频
 
-5 分钟完整介绍（13 章：从 NEI 加卡、连线、算电力，到机器库、规划库与汉化说明）：
+5 分钟完整介绍（14 章：从 NEI 加卡、连线、算电力，到机器库、机器投影、规划库与汉化说明）：
 
 [![GTNH 规划器 中文汉化版 · 5 分钟介绍](docs/cover.png)](https://space.bilibili.com/1545326934)
 
