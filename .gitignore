@@ -25,3 +25,15 @@ repo/
 
 # 忽略解包出来的临时 jar 文件（太大了）
 zhfix/jar/
+
+# 排除本地启动器备份
+quark-startup-backup-20261116/
+
+# 排除直播封面和无关截图
+直播封面*
+
+# 排除 zhfix 目录下生成的临时 class 文件和临时 txt
+zhfix/*.class
+zhfix/v25/
+zhfix/classes/
+zhfix/testclasses/
