@@ -1,0 +1,386 @@
+﻿Compiled from "LinkTarget.java"
+public final class com.gtnhplanner.ui.world.LinkTarget {
+  public static final com.gtnhplanner.ui.world.LinkTarget INSTANCE;
+
+  private static com.gtnhplanner.ui.world.LinkTarget$Block target;
+
+  private static java.lang.String note;
+
+  private static long noteUntil;
+
+  private static boolean closing;
+
+  private static final java.util.Map<java.util.UUID, java.lang.Boolean> FITS;
+
+  private com.gtnhplanner.ui.world.LinkTarget();
+    Code:
+         0: aload_0
+         1: invokespecial #64                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static boolean active();
+    Code:
+         0: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         3: ifnull        10
+         6: iconst_1
+         7: goto          11
+        10: iconst_0
+        11: ireturn
+
+  public static com.gtnhplanner.ui.world.LinkTarget$Block target();
+    Code:
+         0: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         3: areturn
+
+  public static boolean beginForCrosshair();
+    Code:
+         0: invokestatic  #77                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+         3: astore_0
+         4: aload_0
+         5: getfield      #81                 // Field net/minecraft/client/Minecraft.field_71451_h:Lnet/minecraft/entity/EntityLivingBase;
+         8: astore_1
+         9: aload_0
+        10: getfield      #85                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+        13: ifnull        20
+        16: aload_1
+        17: ifnonnull     22
+        20: iconst_0
+        21: ireturn
+        22: bipush        64
+        24: invokestatic  #93                 // Method com/gtnhplanner/ui/PlannerSettings.arRange:()I
+        27: invokestatic  #99                 // Method java/lang/Math.max:(II)I
+        30: i2d
+        31: dstore_2
+        32: aload_0
+        33: getfield      #85                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+        36: getfield      #105                // Field net/minecraft/client/multiplayer/WorldClient.field_73011_w:Lnet/minecraft/world/WorldProvider;
+        39: getfield      #111                // Field net/minecraft/world/WorldProvider.field_76574_g:I
+        42: istore        4
+        44: aload_1
+        45: dload_2
+        46: fconst_1
+        47: invokevirtual #115                // Method net/minecraft/entity/EntityLivingBase.func_70614_a:(DF)Lnet/minecraft/util/MovingObjectPosition;
+        50: astore        5
+        52: aload         5
+        54: ifnull        72
+        57: aload         5
+        59: getfield      #119                // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+        62: getstatic     #122                // Field net/minecraft/util/MovingObjectPosition$MovingObjectType.BLOCK:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+        65: if_acmpne     72
+        68: iconst_1
+        69: goto          73
+        72: iconst_0
+        73: istore        6
+        75: aload_0
+        76: dload_2
+        77: aconst_null
+        78: invokestatic  #126                // Method com/gtnhplanner/ui/world/WorldLinks.onRay:(Lnet/minecraft/client/Minecraft;DLcom/gtnhplanner/data/flowchart/Graph;)Lcom/gtnhplanner/ui/world/WorldLinks$Spot;
+        81: astore        7
+        83: aload         7
+        85: ifnull        146
+        88: iload         6
+        90: ifeq          115
+        93: aload         7
+        95: invokevirtual #130                // Method com/gtnhplanner/ui/world/WorldLinks$Spot.distance:()D
+        98: aload         5
+       100: getfield      #134                // Field net/minecraft/util/MovingObjectPosition.field_72307_f:Lnet/minecraft/util/Vec3;
+       103: aload_1
+       104: fconst_1
+       105: invokevirtual #138                // Method net/minecraft/entity/EntityLivingBase.func_70666_h:(F)Lnet/minecraft/util/Vec3;
+       108: invokevirtual #144                // Method net/minecraft/util/Vec3.func_72438_d:(Lnet/minecraft/util/Vec3;)D
+       111: dcmpg
+       112: ifgt          146
+       115: new           #10                 // class com/gtnhplanner/ui/world/LinkTarget$Block
+       118: dup
+       119: iload         4
+       121: aload         7
+       123: invokevirtual #147                // Method com/gtnhplanner/ui/world/WorldLinks$Spot.x:()I
+       126: aload         7
+       128: invokevirtual #150                // Method com/gtnhplanner/ui/world/WorldLinks$Spot.y:()I
+       131: aload         7
+       133: invokevirtual #153                // Method com/gtnhplanner/ui/world/WorldLinks$Spot.z:()I
+       136: aconst_null
+       137: invokespecial #156                // Method com/gtnhplanner/ui/world/LinkTarget$Block."<init>":(IIIILnet/minecraft/item/ItemStack;)V
+       140: putstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+       143: goto          193
+       146: iload         6
+       148: ifeq          191
+       151: aload         5
+       153: invokestatic  #160                // Method com/gtnhplanner/ui/world/WorldLinks.inFront:(Lnet/minecraft/util/MovingObjectPosition;)[I
+       156: astore        8
+       158: new           #10                 // class com/gtnhplanner/ui/world/LinkTarget$Block
+       161: dup
+       162: iload         4
+       164: aload         8
+       166: iconst_0
+       167: iaload
+       168: aload         8
+       170: iconst_1
+       171: iaload
+       172: aload         8
+       174: iconst_2
+       175: iaload
+       176: aload_0
+       177: aload         5
+       179: invokestatic  #166                // Method com/gtnhplanner/ui/world/LinkPicker.pickBlock:(Lnet/minecraft/client/Minecraft;Lnet/minecraft/util/MovingObjectPosition;)Lnet/minecraft/item/ItemStack;
+       182: invokespecial #156                // Method com/gtnhplanner/ui/world/LinkTarget$Block."<init>":(IIIILnet/minecraft/item/ItemStack;)V
+       185: putstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+       188: goto          193
+       191: iconst_0
+       192: ireturn
+       193: getstatic     #168                // Field FITS:Ljava/util/Map;
+       196: invokeinterface #173,  1          // InterfaceMethod java/util/Map.clear:()V
+       201: ldc           #175                // String
+       203: putstatic     #177                // Field note:Ljava/lang/String;
+       206: invokestatic  #183                // Method com/gtnhplanner/ui/Planner.open:()Lcom/gtnhplanner/ui/BoardScreen;
+       209: pop
+       210: iconst_1
+       211: ireturn
+
+  public static void cancel();
+    Code:
+         0: aconst_null
+         1: putstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         4: getstatic     #168                // Field FITS:Ljava/util/Map;
+         7: invokeinterface #173,  1          // InterfaceMethod java/util/Map.clear:()V
+        12: return
+
+  public static boolean fits(com.gtnhplanner.data.flowchart.Graph, com.gtnhplanner.data.flowchart.Node);
+    Code:
+         0: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         3: ifnull        10
+         6: iconst_1
+         7: goto          11
+        10: iconst_0
+        11: ireturn
+
+  public static boolean holds(com.gtnhplanner.data.flowchart.Node);
+    Code:
+         0: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         3: astore_1
+         4: aload_1
+         5: ifnull        35
+         8: aload_0
+         9: aload_1
+        10: invokevirtual #207                // Method com/gtnhplanner/ui/world/LinkTarget$Block.dim:()I
+        13: aload_1
+        14: invokevirtual #208                // Method com/gtnhplanner/ui/world/LinkTarget$Block.x:()I
+        17: aload_1
+        18: invokevirtual #209                // Method com/gtnhplanner/ui/world/LinkTarget$Block.y:()I
+        21: aload_1
+        22: invokevirtual #210                // Method com/gtnhplanner/ui/world/LinkTarget$Block.z:()I
+        25: invokestatic  #214                // Method com/gtnhplanner/ui/world/WorldLinks.indexOf:(Lcom/gtnhplanner/data/flowchart/Node;IIII)I
+        28: iflt          35
+        31: iconst_1
+        32: goto          36
+        35: iconst_0
+        36: ireturn
+
+  public static void choose(com.gtnhplanner.data.flowchart.Graph, com.gtnhplanner.data.flowchart.Node);
+    Code:
+         0: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+         3: astore_2
+         4: aload_2
+         5: ifnonnull     9
+         8: return
+         9: aload_1
+        10: invokestatic  #219                // Method holds:(Lcom/gtnhplanner/data/flowchart/Node;)Z
+        13: ifeq          50
+        16: aload_0
+        17: aload_1
+        18: aload_2
+        19: invokevirtual #207                // Method com/gtnhplanner/ui/world/LinkTarget$Block.dim:()I
+        22: aload_2
+        23: invokevirtual #208                // Method com/gtnhplanner/ui/world/LinkTarget$Block.x:()I
+        26: aload_2
+        27: invokevirtual #209                // Method com/gtnhplanner/ui/world/LinkTarget$Block.y:()I
+        30: aload_2
+        31: invokevirtual #210                // Method com/gtnhplanner/ui/world/LinkTarget$Block.z:()I
+        34: invokestatic  #223                // Method com/gtnhplanner/ui/world/WorldLinks.unlink:(Lcom/gtnhplanner/data/flowchart/Graph;Lcom/gtnhplanner/data/flowchart/Node;IIII)V
+        37: aload_1
+        38: invokestatic  #229                // Method com/gtnhplanner/ui/world/WorldView.cardName:(Lcom/gtnhplanner/data/flowchart/Node;)Ljava/lang/String;
+        41: invokestatic  #233                // Method jvmdowngrader$concat$choose$1:(Ljava/lang/String;)Ljava/lang/String;
+        44: invokestatic  #237                // Method com/gtnhplanner/ui/world/WorldView.say:(Ljava/lang/String;)V
+        47: goto          230
+        50: invokestatic  #240                // Method com/gtnhplanner/ui/PlannerSettings.arLens:()Z
+        53: ifne          60
+        56: iconst_1
+        57: invokestatic  #244                // Method com/gtnhplanner/ui/PlannerSettings.setArLens:(Z)V
+        60: invokestatic  #77                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+        63: getfield      #81                 // Field net/minecraft/client/Minecraft.field_71451_h:Lnet/minecraft/entity/EntityLivingBase;
+        66: astore_3
+        67: invokestatic  #248                // Method com/gtnhplanner/ui/world/PlanSnapshot.latest:()Lcom/gtnhplanner/ui/world/PlanSnapshot;
+        70: astore        4
+        72: aload         4
+        74: ifnull        86
+        77: aload         4
+        79: invokevirtual #251                // Method com/gtnhplanner/ui/world/PlanSnapshot.graph:()Lcom/gtnhplanner/data/flowchart/Graph;
+        82: aload_0
+        83: if_acmpeq     90
+        86: aconst_null
+        87: goto          99
+        90: aload         4
+        92: aload_1
+        93: getfield      #257                // Field com/gtnhplanner/data/flowchart/Node.id:Ljava/util/UUID;
+        96: invokevirtual #261                // Method com/gtnhplanner/ui/world/PlanSnapshot.cardOf:(Ljava/util/UUID;)Lcom/gtnhplanner/ui/world/PlanSnapshot$Card;
+        99: astore        5
+       101: aload         5
+       103: ifnull        128
+       106: aload_2
+       107: invokevirtual #207                // Method com/gtnhplanner/ui/world/LinkTarget$Block.dim:()I
+       110: aload_2
+       111: invokevirtual #208                // Method com/gtnhplanner/ui/world/LinkTarget$Block.x:()I
+       114: aload_2
+       115: invokevirtual #209                // Method com/gtnhplanner/ui/world/LinkTarget$Block.y:()I
+       118: aload_2
+       119: invokevirtual #210                // Method com/gtnhplanner/ui/world/LinkTarget$Block.z:()I
+       122: invokestatic  #265                // Method com/gtnhplanner/ui/world/WorldLinks.find:(IIII)Lcom/gtnhplanner/ui/world/WorldLinks$Hit;
+       125: ifnull        132
+       128: iconst_0
+       129: goto          146
+       132: aload         5
+       134: invokevirtual #269                // Method com/gtnhplanner/ui/world/PlanSnapshot$Card.machine:()Lnet/minecraft/item/ItemStack;
+       137: aload         5
+       139: invokevirtual #273                // Method com/gtnhplanner/ui/world/PlanSnapshot$Card.needs:()Lcom/gtnhplanner/ui/gt/StructureGhosts$Needs;
+       142: iconst_0
+       143: invokestatic  #277                // Method com/gtnhplanner/ui/gt/StructureGhosts.lift:(Lnet/minecraft/item/ItemStack;Lcom/gtnhplanner/ui/gt/StructureGhosts$Needs;I)I
+       146: istore        6
+       148: aload_0
+       149: aload_1
+       150: aload_2
+       151: invokevirtual #207                // Method com/gtnhplanner/ui/world/LinkTarget$Block.dim:()I
+       154: aload_2
+       155: invokevirtual #208                // Method com/gtnhplanner/ui/world/LinkTarget$Block.x:()I
+       158: aload_2
+       159: invokevirtual #209                // Method com/gtnhplanner/ui/world/LinkTarget$Block.y:()I
+       162: iload         6
+       164: iadd
+       165: aload_2
+       166: invokevirtual #210                // Method com/gtnhplanner/ui/world/LinkTarget$Block.z:()I
+       169: aload_3
+       170: ifnonnull     177
+       173: iconst_0
+       174: goto          184
+       177: aload_3
+       178: getfield      #283                // Field net/minecraft/entity/EntityLivingBase.field_70177_z:F
+       181: invokestatic  #287                // Method com/gtnhplanner/ui/world/WorldLinks.facingToward:(F)I
+       184: iconst_0
+       185: invokestatic  #291                // Method com/gtnhplanner/ui/world/WorldLinks.assign:(Lcom/gtnhplanner/data/flowchart/Graph;Lcom/gtnhplanner/data/flowchart/Node;IIIIIZ)Lcom/gtnhplanner/ui/world/WorldLinks$Hit;
+       188: astore        7
+       190: aload_1
+       191: invokestatic  #229                // Method com/gtnhplanner/ui/world/WorldView.cardName:(Lcom/gtnhplanner/data/flowchart/Node;)Ljava/lang/String;
+       194: aload         7
+       196: ifnull        208
+       199: aload         7
+       201: invokevirtual #295                // Method com/gtnhplanner/ui/world/WorldLinks$Hit.node:()Lcom/gtnhplanner/data/flowchart/Node;
+       204: aload_1
+       205: if_acmpne     213
+       208: ldc           #175                // String
+       210: goto          224
+       213: aload         7
+       215: invokevirtual #295                // Method com/gtnhplanner/ui/world/WorldLinks$Hit.node:()Lcom/gtnhplanner/data/flowchart/Node;
+       218: invokestatic  #229                // Method com/gtnhplanner/ui/world/WorldView.cardName:(Lcom/gtnhplanner/data/flowchart/Node;)Ljava/lang/String;
+       221: invokestatic  #300                // Method jvmdowngrader$concat$choose$2:(Ljava/lang/String;)Ljava/lang/String;
+       224: invokestatic  #303                // Method jvmdowngrader$concat$choose$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       227: invokestatic  #237                // Method com/gtnhplanner/ui/world/WorldView.say:(Ljava/lang/String;)V
+       230: invokestatic  #308                // Method com/gtnhplanner/ui/theme/Hyb.click:()V
+       233: invokestatic  #310                // Method cancel:()V
+       236: iconst_1
+       237: putstatic     #312                // Field closing:Z
+       240: return
+
+  public static java.lang.String note();
+    Code:
+         0: invokestatic  #325                // Method java/lang/System.currentTimeMillis:()J
+         3: getstatic     #327                // Field noteUntil:J
+         6: lcmp
+         7: ifge          16
+        10: getstatic     #177                // Field note:Ljava/lang/String;
+        13: goto          18
+        16: ldc           #175                // String
+        18: areturn
+
+  public void onTick(cpw.mods.fml.common.gameevent.TickEvent$ClientTickEvent);
+    Code:
+         0: aload_1
+         1: getfield      #334                // Field cpw/mods/fml/common/gameevent/TickEvent$ClientTickEvent.phase:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+         4: getstatic     #337                // Field cpw/mods/fml/common/gameevent/TickEvent$Phase.END:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+         7: if_acmpeq     11
+        10: return
+        11: invokestatic  #77                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+        14: astore_2
+        15: getstatic     #312                // Field closing:Z
+        18: ifeq          40
+        21: iconst_0
+        22: putstatic     #312                // Field closing:Z
+        25: aload_2
+        26: getfield      #341                // Field net/minecraft/client/Minecraft.field_71462_r:Lnet/minecraft/client/gui/GuiScreen;
+        29: invokestatic  #345                // Method com/gtnhplanner/ui/Planner.isPlanner:(Lnet/minecraft/client/gui/GuiScreen;)Z
+        32: ifeq          40
+        35: aload_2
+        36: aconst_null
+        37: invokevirtual #349                // Method net/minecraft/client/Minecraft.func_147108_a:(Lnet/minecraft/client/gui/GuiScreen;)V
+        40: getstatic     #69                 // Field target:Lcom/gtnhplanner/ui/world/LinkTarget$Block;
+        43: ifnull        56
+        46: aload_2
+        47: getfield      #341                // Field net/minecraft/client/Minecraft.field_71462_r:Lnet/minecraft/client/gui/GuiScreen;
+        50: ifnonnull     56
+        53: invokestatic  #310                // Method cancel:()V
+        56: return
+
+  static {};
+    Code:
+         0: new           #2                  // class com/gtnhplanner/ui/world/LinkTarget
+         3: dup
+         4: invokespecial #353                // Method "<init>":()V
+         7: putstatic     #355                // Field INSTANCE:Lcom/gtnhplanner/ui/world/LinkTarget;
+        10: ldc           #175                // String
+        12: putstatic     #177                // Field note:Ljava/lang/String;
+        15: new           #357                // class java/util/HashMap
+        18: dup
+        19: invokespecial #358                // Method java/util/HashMap."<init>":()V
+        22: putstatic     #168                // Field FITS:Ljava/util/Map;
+        25: return
+
+  private static java.lang.String jvmdowngrader$concat$choose$1(java.lang.String);
+    Code:
+         0: new           #360                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #361                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #363                // String Removed
+        10: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #369                // String  from the world
+        20: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #372                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$choose$2(java.lang.String);
+    Code:
+         0: new           #360                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #361                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #374                // String . Taken from
+        10: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #372                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$choose$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #360                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #361                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #376                // String Placed
+        10: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #378                // String  here
+        20: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: aload_1
+        24: invokevirtual #367                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: invokevirtual #372                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        30: areturn
+}

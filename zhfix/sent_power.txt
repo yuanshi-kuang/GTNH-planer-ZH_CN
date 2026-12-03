@@ -1,0 +1,2 @@
+CropFarm.class	'Crops planted and harvested. Pick the crop on the card.'
+FluidTank.class	'Empties cells into their fluid, or fills them, free and instant. Wire a cell or a fluid to it.'

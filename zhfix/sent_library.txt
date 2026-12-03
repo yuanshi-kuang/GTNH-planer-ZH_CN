@@ -1,0 +1,6 @@
+Account.class	'GTNH Planner: your library sign-in (a session, never your password). Delete to sign out.'
+PlanExport.class	'Pick a crop to start producing.'
+PlanExport.class	'Wire any port to this and it adopts that resource.'
+PlanImage.class	'Invalid PNG chunk.'
+PlanImage.class	'Invalid PNG file.'
+PlanImage.class	'PNG chunk IEND not found.'

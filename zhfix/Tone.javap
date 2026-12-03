@@ -1,0 +1,159 @@
+﻿Compiled from "CardFace.java"
+public final class com.gtnhplanner.ui.card.CardFace$Tone extends java.lang.Enum<com.gtnhplanner.ui.card.CardFace$Tone> {
+  public static final com.gtnhplanner.ui.card.CardFace$Tone FULL;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone BOTTLENECK;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone STARVED;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone CLOGGED;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone UNUSED;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone LIMITED;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone FORCED;
+
+  public static final com.gtnhplanner.ui.card.CardFace$Tone PLAIN;
+
+  public final int colour;
+
+  private static final com.gtnhplanner.ui.card.CardFace$Tone[] $VALUES;
+
+  public static com.gtnhplanner.ui.card.CardFace$Tone[] values();
+    Code:
+         0: getstatic     #29                 // Field $VALUES:[Lcom/gtnhplanner/ui/card/CardFace$Tone;
+         3: invokevirtual #34                 // Method "[Lcom/gtnhplanner/ui/card/CardFace$Tone;".clone:()Ljava/lang/Object;
+         6: checkcast     #30                 // class "[Lcom/gtnhplanner/ui/card/CardFace$Tone;"
+         9: areturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Tone valueOf(java.lang.String);
+    Code:
+         0: ldc           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+         2: aload_0
+         3: invokestatic  #39                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+         6: checkcast     #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+         9: areturn
+
+  private com.gtnhplanner.ui.card.CardFace$Tone(int);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: iload_2
+         3: invokespecial #47                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+         6: aload_0
+         7: iload_3
+         8: putfield      #49                 // Field colour:I
+        11: return
+
+  static com.gtnhplanner.ui.card.CardFace$Tone of(com.gtnhplanner.data.flowchart.balancer.UpToReason);
+    Code:
+         0: aload_0
+         1: ifnonnull     10
+         4: getstatic     #55                 // Field PLAIN:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+         7: goto          17
+        10: aload_0
+        11: invokevirtual #60                 // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.name:()Ljava/lang/String;
+        14: invokestatic  #62                 // Method valueOf:(Ljava/lang/String;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        17: areturn
+
+  private static com.gtnhplanner.ui.card.CardFace$Tone[] $values();
+    Code:
+         0: bipush        8
+         2: anewarray     #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+         5: dup
+         6: iconst_0
+         7: getstatic     #67                 // Field FULL:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        10: aastore
+        11: dup
+        12: iconst_1
+        13: getstatic     #69                 // Field BOTTLENECK:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        16: aastore
+        17: dup
+        18: iconst_2
+        19: getstatic     #71                 // Field STARVED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        22: aastore
+        23: dup
+        24: iconst_3
+        25: getstatic     #73                 // Field CLOGGED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        28: aastore
+        29: dup
+        30: iconst_4
+        31: getstatic     #75                 // Field UNUSED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        34: aastore
+        35: dup
+        36: iconst_5
+        37: getstatic     #77                 // Field LIMITED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        40: aastore
+        41: dup
+        42: bipush        6
+        44: getstatic     #79                 // Field FORCED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        47: aastore
+        48: dup
+        49: bipush        7
+        51: getstatic     #55                 // Field PLAIN:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        54: aastore
+        55: areturn
+
+  static {};
+    Code:
+         0: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+         3: dup
+         4: ldc           #82                 // String FULL
+         6: iconst_0
+         7: ldc           #83                 // int -10557003
+         9: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        12: putstatic     #67                 // Field FULL:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        15: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        18: dup
+        19: ldc           #86                 // String BOTTLENECK
+        21: iconst_1
+        22: ldc           #87                 // int -1023390
+        24: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        27: putstatic     #69                 // Field BOTTLENECK:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        30: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        33: dup
+        34: ldc           #88                 // String STARVED
+        36: iconst_2
+        37: ldc           #89                 // int -2054598
+        39: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        42: putstatic     #71                 // Field STARVED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        45: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        48: dup
+        49: ldc           #90                 // String CLOGGED
+        51: iconst_3
+        52: ldc           #91                 // int -4940560
+        54: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        57: putstatic     #73                 // Field CLOGGED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        60: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        63: dup
+        64: ldc           #92                 // String UNUSED
+        66: iconst_4
+        67: ldc           #93                 // int -7696745
+        69: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        72: putstatic     #75                 // Field UNUSED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        75: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        78: dup
+        79: ldc           #94                 // String LIMITED
+        81: iconst_5
+        82: ldc           #95                 // int -757066
+        84: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+        87: putstatic     #77                 // Field LIMITED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        90: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+        93: dup
+        94: ldc           #96                 // String FORCED
+        96: bipush        6
+        98: ldc           #97                 // int -7027725
+       100: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+       103: putstatic     #79                 // Field FORCED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       106: new           #2                  // class com/gtnhplanner/ui/card/CardFace$Tone
+       109: dup
+       110: ldc           #98                 // String PLAIN
+       112: bipush        7
+       114: ldc           #99                 // int -6644572
+       116: invokespecial #85                 // Method "<init>":(Ljava/lang/String;II)V
+       119: putstatic     #55                 // Field PLAIN:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       122: invokestatic  #101                // Method $values:()[Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       125: putstatic     #29                 // Field $VALUES:[Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       128: return
+}

@@ -1,0 +1,6 @@
+ out of bounds for length 
+%s v%.2f p%.2f
++1，Ctrl 10，Shift 100
+=diluted sulfuric acid
+GTNH Planner settings
+diluted sulfuric acid

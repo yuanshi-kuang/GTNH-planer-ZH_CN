@@ -1,0 +1,154 @@
+﻿Compiled from "CardFace.java"
+public final class com.gtnhplanner.ui.card.CardFace$Glance extends xyz.wagyourtail.jvmdg.j16.stub.java_base.J_L_Record {
+  private final com.gtnhplanner.ui.card.CardFace$Tone tone;
+
+  private final double fill;
+
+  private final java.lang.String word;
+
+  public com.gtnhplanner.ui.card.CardFace$Glance(com.gtnhplanner.ui.card.CardFace$Tone, double, java.lang.String);
+    Code:
+         0: aload_0
+         1: invokespecial #34                 // Method xyz/wagyourtail/jvmdg/j16/stub/java_base/J_L_Record."<init>":()V
+         4: aload_0
+         5: aload_1
+         6: putfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+         9: aload_0
+        10: dload_2
+        11: putfield      #38                 // Field fill:D
+        14: aload_0
+        15: aload         4
+        17: putfield      #40                 // Field word:Ljava/lang/String;
+        20: return
+
+  public final java.lang.String toString();
+    Code:
+         0: aload_0
+         1: invokestatic  #48                 // Method jvmdowngrader$toString$toString:(Lcom/gtnhplanner/ui/card/CardFace$Glance;)Ljava/lang/String;
+         4: areturn
+
+  public final int hashCode();
+    Code:
+         0: aload_0
+         1: invokestatic  #54                 // Method jvmdowngrader$hashCode$hashCode:(Lcom/gtnhplanner/ui/card/CardFace$Glance;)I
+         4: ireturn
+
+  public final boolean equals(java.lang.Object);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokestatic  #60                 // Method jvmdowngrader$equals$equals:(Lcom/gtnhplanner/ui/card/CardFace$Glance;Ljava/lang/Object;)Z
+         5: ireturn
+
+  public com.gtnhplanner.ui.card.CardFace$Tone tone();
+    Code:
+         0: aload_0
+         1: getfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+         4: areturn
+
+  public double fill();
+    Code:
+         0: aload_0
+         1: getfield      #38                 // Field fill:D
+         4: dreturn
+
+  public java.lang.String word();
+    Code:
+         0: aload_0
+         1: getfield      #40                 // Field word:Ljava/lang/String;
+         4: areturn
+
+  private static java.lang.String jvmdowngrader$toString$toString(com.gtnhplanner.ui.card.CardFace$Glance);
+    Code:
+         0: aload_0
+         1: new           #66                 // class java/lang/StringBuilder
+         4: dup
+         5: ldc           #68                 // String CardFace$Glance[
+         7: invokespecial #71                 // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+        10: ldc           #73                 // String tone=
+        12: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        15: aload_0
+        16: getfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        19: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+        22: ldc           #82                 // String ,
+        24: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: ldc           #84                 // String fill=
+        29: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        32: aload_0
+        33: getfield      #38                 // Field fill:D
+        36: invokevirtual #87                 // Method java/lang/StringBuilder.append:(D)Ljava/lang/StringBuilder;
+        39: ldc           #82                 // String ,
+        41: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        44: ldc           #89                 // String word=
+        46: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        49: aload_0
+        50: getfield      #40                 // Field word:Ljava/lang/String;
+        53: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        56: ldc           #91                 // String ]
+        58: invokevirtual #77                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        61: invokevirtual #93                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        64: areturn
+
+  private static int jvmdowngrader$hashCode$hashCode(com.gtnhplanner.ui.card.CardFace$Glance);
+    Code:
+         0: ldc           #94                 // int 3
+         2: anewarray     #96                 // class java/lang/Object
+         5: astore_1
+         6: aload_1
+         7: ldc           #97                 // int 0
+         9: aload_0
+        10: getfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        13: aastore
+        14: aload_1
+        15: ldc           #98                 // int 1
+        17: aload_0
+        18: getfield      #38                 // Field fill:D
+        21: invokestatic  #104                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+        24: aastore
+        25: aload_1
+        26: ldc           #105                // int 2
+        28: aload_0
+        29: getfield      #40                 // Field word:Ljava/lang/String;
+        32: aastore
+        33: aload_1
+        34: invokestatic  #110                // Method java/util/Arrays.hashCode:([Ljava/lang/Object;)I
+        37: ireturn
+
+  private static boolean jvmdowngrader$equals$equals(com.gtnhplanner.ui.card.CardFace$Glance, java.lang.Object);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: if_acmpne     7
+         5: iconst_1
+         6: ireturn
+         7: aload_1
+         8: ifnull        65
+        11: aload_1
+        12: instanceof    #2                  // class com/gtnhplanner/ui/card/CardFace$Glance
+        15: ifeq          65
+        18: aload_1
+        19: checkcast     #2                  // class com/gtnhplanner/ui/card/CardFace$Glance
+        22: astore_2
+        23: aload_0
+        24: getfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        27: aload_2
+        28: getfield      #36                 // Field tone:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        31: invokestatic  #115                // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+        34: ifeq          65
+        37: aload_0
+        38: getfield      #38                 // Field fill:D
+        41: aload_2
+        42: getfield      #38                 // Field fill:D
+        45: dcmpl
+        46: ifne          65
+        49: aload_0
+        50: getfield      #40                 // Field word:Ljava/lang/String;
+        53: aload_2
+        54: getfield      #40                 // Field word:Ljava/lang/String;
+        57: invokestatic  #115                // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+        60: ifeq          65
+        63: iconst_1
+        64: ireturn
+        65: iconst_0
+        66: ireturn
+}

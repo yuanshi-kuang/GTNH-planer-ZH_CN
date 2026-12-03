@@ -1,0 +1,27 @@
+# 发布资产
+# 当前版本的汉化 jar 直接放在仓库根目录，方便直接下载；
+# 其他构建产物与后续版本请走 Releases，避免仓库越来越大。
+*.jar
+!gtnhplanner-0.2.0-beta.3-zh_CN.jar
+
+# 视频 / 音频
+*.mp4
+*.wav
+*.log
+
+# 本地工作目录
+work/
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
+
+# 忽略嵌套的 git 仓库
+repo/
+
+# 忽略解包出来的临时 jar 文件（太大了）
+zhfix/jar/

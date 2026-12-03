@@ -1,0 +1,331 @@
+ allows at most 
+ can't all be met at once: unpin one
+ drawer's rate does nothing: the ports it's on are wired
+ drawer's rate holds it back.
+ each other in a downward spiral.
+ from the world
+ has nowhere to go
+ in the quest book
+ into one machine
+ itself in a downward spiral.
+ out of bounds for length 
+ target, because another of its outputs needs more
+%,d x %,d pixels
+%s v%.2f p%.2f
+' from Community: 
+' in chat
+' in your browser
+' out of Community
+' to the clipboard
+*Add to a task* puts machines on a task board, with how many to build.
+*Arrange* untangles the plan, and *Fit* brings all of it into view.
+*Community* is where people post their plans. You can browse them here.
+*Plans* has all your plans, and the ones people shared with you.
+*Right-click* an output to find *what uses it*.
+*Undo* and *redo* are up here.
++1，Ctrl 10，Shift 100
+, but the plan 
+, but the plan can only 
+, for everyone to find
+, in front of the 
+, more than its 
+. Taken from 
+. The full shot is on the computer that took it
+3-24 letters, digits, - or _; password 6+
+=diluted sulfuric acid
+? Sign out
+A *task* holds notes, a checklist, comments and who is on it. Drag it across the columns as the work goes.
+A line about it (optional)
+A machine is there already
+A quick tour shows you around
+Add a quest
+Add a quest from your quest book
+Add a recipe first: Community takes no empty plans
+Add a screenshot
+Add a screenshot of the world
+Add a task it waits on
+Add a task to 
+Add a task to To do
+Add as many recipes to a plan as you like.
+Add machines from a card's pin button.
+Add my location
+Add the spot you stand on
+Add your comment
+An input is short.
+An output has nowhere to go.
+Annotations are possible with *sticky notes*. Right-click anywhere to make one.
+CROPS TO PLANT
+Card for {} failed
+Change the words
+Changed: open the planner to update
+Choose who is on it
+Click a block face to place it there. 
+Click a quest in the book to add it
+Click a quest to add it to your task. Esc goes back.
+Click an input to find *what makes it*. A recipe added from there comes in *already wired*.
+Click for the next one. 
+Click to close
+Copied the link to '
+Copied: paste it anywhere
+Copy where it is
+Could not copy '{}'
+Could not copy the picture of the plan
+Could not draw a multiblock ghost
+Could not ghost multiblock {}
+Could not make a task screenshot's thumbnail
+Could not open the plan file {}
+Could not read the screen for a task's screenshot
+Could not read the structure picture {}
+Could not read {}
+Could not save a task's screenshot
+Could not save the picture of the plan
+Could not save the plan file
+Could not snapshot the plan for solving
+Could not take a picture of the plan
+Could not write the plan into its picture
+Could not write the plan out
+Could not write {}
+Couldn't copy it: 
+Couldn't save it: 
+Couldn't save the plan file
+Couldn't write the plan out
+Create an account
+Delete this task with its things and comments
+Delete your comment
+Done in your quest book
+Drag an *input* or an *output* to make it a *drawer*.
+Drag to a machine's input
+Drag to a machine's output
+Edit your post
+Electrolyzer pinned *exactly* high, mixer pinned *exactly* low: more oxygen is made than used. The excess leaves the plan as a *forced output*.
+Everyone can find it in Community
+FIND AN ACCOUNT
+Fold the list away
+GTNH Planner settings
+GTNH Planner: the machine last picked for each NEI recipe tab
+Give it a title
+GregTech coils unavailable
+Have an account? Sign in
+Here's how you make a *new plan*.
+Hold *Shift* to select more than one. Then you can *merge* machines, to run two recipes on one machine.
+How pressing it is
+Hydrogen comes from the electrolyzers by the door.
+ICON AND TITLE
+IN THIS GAME
+Icon shadows disabled: rendering the icons offscreen failed
+Inputs and outputs
+It waits on this no more
+It waits on this task
+Its blocks are in another dimension
+Its card is gone from 
+Its plan is gone
+Its plan, votes and comments stay
+Its x y z, to paste in the game
+Keep it (product)
+Library: could not keep the download
+MOB IN THE SPAWNER
+Made a copy of '
+Mark not done
+Move it to another column
+Multiblock ghosts cannot be kept as vertex buffers; drawing them block by block
+Multiblock structure pictures disabled: incompatible BlockRenderer6343/StructureLib
+Name this spot
+Name this task
+No account yet? Create one
+No comments yet.
+No crops in this game
+No mobs in this game
+No one by that name
+No one yet.
+No plan files yet. Export a plan or save a screenshot of one
+No quest book in this game
+No structure picture for GregTech machine {}: building it failed
+No structure picture for GregTech machine {}: texture upload failed
+No structure picture for GregTech machine {}: {}
+No task waits on another yet
+No tasks yet.
+Nobody else here is signed in
+Not done after all
+Not done yet
+Not in this quest book
+Nothing comes in
+Nothing goes out
+Nothing on it yet.
+Nothing to pick: the plan has no items or fluids yet
+Nothing uses what it makes.
+Nothing waits on it.
+One is placed there already
+Only the owner can add people
+Open a task and add what it waits on to link it.
+Open in the mod: {}
+Open in the quest book
+Open it in the quest book
+Open plan file
+Open the plan from the website?
+Open the planner once
+Open the release page
+Or add a card from its pin button.
+Or bring one in from *NEI*.
+Or pin an *input*.
+Or pin the *machine count*.
+Paste plan failed
+People you add can edit it
+People you add can edit this plan with you
+Pin to the screen
+Post a new copy to Community...
+Post to Community
+Press + to add one.
+Press New task to add one.
+Publish it as a new one instead
+Put yourself on it or take yourself off
+Removed from the world
+Runs at its dial.
+Runs exactly this many. A gap shows as a forced flow.
+Saved the picture in screenshots: 
+See it big
+Send a report
+Send the crash report so it can be fixed?
+Sharing: a call failed
+Show every task
+Show in the world
+Show it in the world
+Show it on its plan
+Show it on the map
+Show on its plan
+Show the list of tasks
+Show the minimap
+Show the pin list
+Show the tasks as chains
+Show the tasks in columns
+Show where it is
+Sign in and your plans save as you edit, on any computer. *Share* invites someone to build the plan with you, live.
+Sign in to assign
+Sign in to share
+Sign in to your account
+Signed out of 
+Some machines can't run with these rates and pinned counts
+Take it off the task
+Taking the picture...
+That card is gone
+That did not work
+That plan could not be copied
+That plan file could not be opened
+That plan is gone
+That plan is on its way: try again in a moment
+That quest is not in this quest book
+That spot is in 
+That spot is in another dimension
+That spot is in another world
+That task already waits on this one.
+That task is gone
+The arrow keys move it
+The clipboard does not hold a plan link or code
+The clipboard is empty: copy a plan link or code first
+The game crashed last time
+The game's key table is out of reach: the world keys take their keys
+The new jar is on its release page.
+The pinned counts on 
+The plan is still being made in your account
+The plan is too big for a picture
+The planner closes and a beam marks the spot
+The planner couldn't solve this plan (the details are in the log)
+The planner steps aside for the shot and comes back
+The quest book would not open
+The tour's plans at the start of each beat; written by call 'tutorial?export=1'.
+There is no other task to wait on.
+There is no quest book in this game
+There is nothing on the board yet
+There's no way to meet all these rates and pinned counts: change a rate or unpin a count
+These buttons change *the way numbers are shown*.
+This button *adds a recipe to a plan*.
+This is a *recipe in a plan*. It does nothing yet: nothing has told it how much to make.
+This key's menu also makes a product drawer *trash*: it voids what comes in, and leaves your outputs.
+This loop clogs itself to a stop. A drawer for this output frees it.
+This loop starves itself to a stop. Bring this input in from outside.
+This plan is too big for a link. Use Export plan file
+This task waits on it
+Tick it off
+To share plans and edit your posts
+To share plans with other players
+Too many tries so wait a moment
+Type a name
+Type your username and password
+Update in Community...
+Update your post
+Void it (trash)
+WHO CAN EDIT
+What each task waits on, left to right
+Which task board
+Who is on it
+With the plan as it is now; its votes stay
+Write a comment
+You can *clone* machines.
+You can *pin a number* and it calculates the other numbers.
+Your account could not be reached
+Your saved choice no longer fits this plan, so the planner's own answer is shown
+[arrange] chose the {} layout, {} points
+[film] no polyethylene
+[solve] no answer: {}
+[tutorial] a step failed
+[tutorial] could not pick the creative inventory's tab
+[tutorial] could not put everything back
+[tutorial] could not read the beats' starts
+[tutorial] could not start
+[tutorial] drag failed
+[tutorial] drawing failed
+[tutorial] key failed
+[tutorial] press failed
+[tutorial] release failed
+[tutorial] scroll failed
+[tutorial] step {}: {}
+[tutorial] stopped by an error
+[wires] routed {} of {} wires in {} ms
+[wires] routing failed
+a post of its own
+a target never showed
+an output backs up
+could not make 
+diluted sulfuric acid
+feeds an input
+follow the quest book
+for other players
+in To do
+in about three minutes.
+in another world
+let locked quests be picked
+no JPEG writer
+not a multiblock
+nothing takes it
+nowhere to type
+open a quest
+open the quest book
+or put a drawer here
+placed in another dimension
+placed in the world
+read a quest
+read the quest clicked
+short of an input
+takes an output
+the block renderer drew past the capturing tessellator
+the controller did not place
+the framebuffer bind did not take
+the framebuffer is incomplete: 0x
+the line wants 
+the line wants more
+the placed controller is not constructable
+the site answered
+to keep all 
+to keep it running
+to see your plan here
+under a day
+waits on this
+where you stand
+with the plan as it is
+{K} *W A S D* or the *arrow keys* to pan.
+{K} *Page Up* and *Page Down*, or *+* and *-*, to zoom.
+Try it, then press next.
+{M} *Middle mouse* to pan.
+{W} *Scroll* to zoom.
+{L} *Left click* to pan, or drag things around.
+Try it, then press next.
+{b:Blue} is always something coming into your plan, and {o:Orange} is always something leaving it. Nothing else is shown in those colours.

@@ -1,0 +1,1645 @@
+﻿Compiled from "CardFace.java"
+public final class com.gtnhplanner.ui.card.CardFace {
+  static final double NOTHING = 5.0E-7d;
+
+  public static final int FOOT_W = 312;
+
+  public static final int FOOT_TRACK = 308;
+
+  public static final int FOOT_TEXT = 298;
+
+  public static final int FOOT_GAP = 6;
+
+  private com.gtnhplanner.ui.card.CardFace();
+    Code:
+         0: aload_0
+         1: invokespecial #61                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static com.gtnhplanner.ui.card.CardFace$Count count(com.gtnhplanner.data.flowchart.PinRule, double, double, com.gtnhplanner.data.flowchart.balancer.UpToReadout, boolean, boolean, boolean);
+    Code:
+         0: aload_0
+         1: getstatic     #72                 // Field com/gtnhplanner/data/flowchart/PinRule.ANY:Lcom/gtnhplanner/data/flowchart/PinRule;
+         4: if_acmpeq     11
+         7: iconst_1
+         8: goto          12
+        11: iconst_0
+        12: istore        9
+        14: aload_0
+        15: getstatic     #75                 // Field com/gtnhplanner/data/flowchart/PinRule.UP_TO:Lcom/gtnhplanner/data/flowchart/PinRule;
+        18: if_acmpne     26
+        21: aload         5
+        23: goto          27
+        26: aconst_null
+        27: astore        10
+        29: aload         10
+        31: ifnull        46
+        34: dconst_0
+        35: aload         10
+        37: invokevirtual #81                 // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reached:()D
+        40: invokestatic  #87                 // Method java/lang/Math.max:(DD)D
+        43: goto          47
+        46: dload_3
+        47: dstore        11
+        49: iload         9
+        51: ifeq          59
+        54: ldc           #89                 // String
+        56: goto          96
+        59: iload         6
+        61: ifeq          69
+        64: ldc           #91                 // String ���趨������
+        66: goto          96
+        69: iload         7
+        71: ifeq          94
+        74: dload         11
+        76: invokestatic  #95                 // Method java/lang/Math.round:(D)J
+        79: lconst_1
+        80: lcmp
+        81: ifne          89
+        84: ldc           #97                 // String crop planted
+        86: goto          96
+        89: ldc           #99                 // String crops planted
+        91: goto          96
+        94: ldc           #89                 // String
+        96: astore        13
+        98: new           #16                 // class com/gtnhplanner/ui/card/CardFace$Count
+       101: dup
+       102: iload         7
+       104: ifeq          112
+       107: ldc           #89                 // String
+       109: goto          114
+       112: ldc           #103                // String ��
+       114: dload         11
+       116: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+       119: invokestatic  #113                // Method jvmdowngrader$concat$count$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       122: dload         11
+       124: aload_0
+       125: iload         9
+       127: ifeq          143
+       130: aload_0
+       131: getfield      #117                // Field com/gtnhplanner/data/flowchart/PinRule.label:Ljava/lang/String;
+       134: getstatic     #123                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+       137: invokevirtual #127                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+       140: goto          145
+       143: ldc           #89                 // String
+       145: iload         8
+       147: iload         9
+       149: ifeq          156
+       152: dload_1
+       153: goto          157
+       156: dconst_0
+       157: iload         9
+       159: ifeq          169
+       162: dload_1
+       163: invokestatic  #130                // Method setText:(D)Ljava/lang/String;
+       166: goto          171
+       169: ldc           #89                 // String
+       171: aload         13
+       173: iload         9
+       175: ifne          187
+       178: iload         6
+       180: ifeq          187
+       183: iconst_1
+       184: goto          188
+       187: iconst_0
+       188: aload         10
+       190: ifnull        213
+       193: aload         10
+       195: invokevirtual #81                 // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reached:()D
+       198: ldc2_w        #47                 // double 5.0E-7d
+       201: dcmpg
+       202: ifgt          209
+       205: iconst_1
+       206: goto          227
+       209: iconst_0
+       210: goto          227
+       213: dload         11
+       215: ldc2_w        #47                 // double 5.0E-7d
+       218: dcmpg
+       219: ifgt          226
+       222: iconst_1
+       223: goto          227
+       226: iconst_0
+       227: getstatic     #134                // Field com/gtnhplanner/ui/card/CardFace$1.$SwitchMap$com$gtnhplanner$data$flowchart$PinRule:[I
+       230: aload_0
+       231: invokevirtual #138                // Method com/gtnhplanner/data/flowchart/PinRule.ordinal:()I
+       234: iaload
+       235: tableswitch   { // 1 to 3
+
+                       1: 270
+
+                       2: 275
+
+                       3: 290
+                 default: 260
+            }
+       260: new           #140                // class xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException
+       263: dup
+       264: aconst_null
+       265: aconst_null
+       266: invokespecial #143                // Method xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+       269: athrow
+       270: ldc           #145                // String ���滮������������У����������趨ֵ��
+       272: goto          302
+       275: iload         8
+       277: ifeq          285
+       280: ldc           #147                // String Runs at its dial.
+       282: goto          302
+       285: ldc           #149                // String Runs exactly this many. A gap shows as a forced flow.
+       287: goto          302
+       290: iload         7
+       292: ifeq          300
+       295: ldc           #151                // String �滮��ֲ������������
+       297: goto          302
+       300: ldc           #153                // String �滮��Ҫ�Ĵ˻���������
+       302: invokespecial #156                // Method com/gtnhplanner/ui/card/CardFace$Count."<init>":(Ljava/lang/String;DLcom/gtnhplanner/data/flowchart/PinRule;Ljava/lang/String;ZDLjava/lang/String;Ljava/lang/String;ZZLjava/lang/String;)V
+       305: areturn
+
+  public static java.lang.String setText(double);
+    Code:
+         0: dload_0
+         1: dconst_0
+         2: dcmpl
+         3: ifle          13
+         6: dload_0
+         7: invokestatic  #174                // Method java/lang/Double.isInfinite:(D)Z
+        10: ifeq          16
+        13: ldc           #176                // String 0
+        15: areturn
+        16: dload_0
+        17: ldc2_w        #177                // double 1000.0d
+        20: dmul
+        21: invokestatic  #95                 // Method java/lang/Math.round:(D)J
+        24: l2d
+        25: ldc2_w        #177                // double 1000.0d
+        28: ddiv
+        29: invokestatic  #184                // Method java/math/BigDecimal.valueOf:(D)Ljava/math/BigDecimal;
+        32: invokevirtual #188                // Method java/math/BigDecimal.stripTrailingZeros:()Ljava/math/BigDecimal;
+        35: invokevirtual #192                // Method java/math/BigDecimal.toPlainString:()Ljava/lang/String;
+        38: areturn
+
+  public static java.lang.Long wheel(com.gtnhplanner.data.flowchart.PinRule, double, double, int);
+    Code:
+         0: aload_0
+         1: getstatic     #72                 // Field com/gtnhplanner/data/flowchart/PinRule.ANY:Lcom/gtnhplanner/data/flowchart/PinRule;
+         4: if_acmpeq     13
+         7: dload_1
+         8: dconst_0
+         9: dcmpl
+        10: ifgt          30
+        13: dconst_1
+        14: dload_3
+        15: ldc2_w        #195                // double 1.0E-6d
+        18: dsub
+        19: invokestatic  #200                // Method java/lang/Math.ceil:(D)D
+        22: invokestatic  #87                 // Method java/lang/Math.max:(DD)D
+        25: d2l
+        26: invokestatic  #205                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+        29: areturn
+        30: dload_1
+        31: invokestatic  #95                 // Method java/lang/Math.round:(D)J
+        34: iload         5
+        36: i2l
+        37: ladd
+        38: lstore        6
+        40: lload         6
+        42: lconst_1
+        43: lcmp
+        44: iflt          55
+        47: lload         6
+        49: invokestatic  #205                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+        52: goto          56
+        55: aconst_null
+        56: areturn
+
+  public static double ruleCount(double, double);
+    Code:
+         0: dload_0
+         1: dconst_0
+         2: dcmpl
+         3: ifle          10
+         6: dload_0
+         7: goto          22
+        10: dconst_1
+        11: dload_2
+        12: ldc2_w        #195                // double 1.0E-6d
+        15: dsub
+        16: invokestatic  #200                // Method java/lang/Math.ceil:(D)D
+        19: invokestatic  #87                 // Method java/lang/Math.max:(DD)D
+        22: dreturn
+
+  public static com.gtnhplanner.data.flowchart.PinRule ruleForCount(com.gtnhplanner.data.flowchart.PinRule, boolean);
+    Code:
+         0: iload_1
+         1: ifeq          8
+         4: getstatic     #214                // Field com/gtnhplanner/data/flowchart/PinRule.EXACT:Lcom/gtnhplanner/data/flowchart/PinRule;
+         7: areturn
+         8: aload_0
+         9: getstatic     #72                 // Field com/gtnhplanner/data/flowchart/PinRule.ANY:Lcom/gtnhplanner/data/flowchart/PinRule;
+        12: if_acmpne     21
+        15: getstatic     #75                 // Field com/gtnhplanner/data/flowchart/PinRule.UP_TO:Lcom/gtnhplanner/data/flowchart/PinRule;
+        18: goto          22
+        21: aload_0
+        22: areturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Foot foot(com.gtnhplanner.data.flowchart.PinRule, double, com.gtnhplanner.data.flowchart.balancer.UpToReadout, java.util.List<com.gtnhplanner.ui.card.CardFace$Forced>, java.util.function.Function<com.gtnhplanner.data.flowchart.balancer.PortRef, java.lang.String>, java.util.function.Function<java.util.UUID, java.lang.String>, java.util.function.ToIntFunction<java.lang.String>);
+    Code:
+         0: aload_0
+         1: dload_1
+         2: aload_3
+         3: aload         4
+         5: aload         5
+         7: aload         6
+         9: aload         7
+        11: aconst_null
+        12: invokestatic  #220                // Method foot:(Lcom/gtnhplanner/data/flowchart/PinRule;DLcom/gtnhplanner/data/flowchart/balancer/UpToReadout;Ljava/util/List;Ljava/util/function/Function;Ljava/util/function/Function;Ljava/util/function/ToIntFunction;Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)Lcom/gtnhplanner/ui/card/CardFace$Foot;
+        15: areturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Foot foot(com.gtnhplanner.data.flowchart.PinRule, double, com.gtnhplanner.data.flowchart.balancer.UpToReadout, java.util.List<com.gtnhplanner.ui.card.CardFace$Forced>, java.util.function.Function<com.gtnhplanner.data.flowchart.balancer.PortRef, java.lang.String>, java.util.function.Function<java.util.UUID, java.lang.String>, java.util.function.ToIntFunction<java.lang.String>, com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_0
+         1: getstatic     #75                 // Field com/gtnhplanner/data/flowchart/PinRule.UP_TO:Lcom/gtnhplanner/data/flowchart/PinRule;
+         4: if_acmpne     25
+         7: aload_3
+         8: ifnull        25
+        11: dload_1
+        12: aload_3
+        13: aload         5
+        15: aload         6
+        17: aload         7
+        19: aload         8
+        21: invokestatic  #236                // Method upToFoot:(DLcom/gtnhplanner/data/flowchart/balancer/UpToReadout;Ljava/util/function/Function;Ljava/util/function/Function;Ljava/util/function/ToIntFunction;Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)Lcom/gtnhplanner/ui/card/CardFace$Foot;
+        24: areturn
+        25: aload_0
+        26: getstatic     #214                // Field com/gtnhplanner/data/flowchart/PinRule.EXACT:Lcom/gtnhplanner/data/flowchart/PinRule;
+        29: if_acmpne     51
+        32: aload         4
+        34: invokeinterface #242,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+        39: ifne          51
+        42: dload_1
+        43: aload         4
+        45: aload         7
+        47: invokestatic  #246                // Method forcedFoot:(DLjava/util/List;Ljava/util/function/ToIntFunction;)Lcom/gtnhplanner/ui/card/CardFace$Foot;
+        50: areturn
+        51: aconst_null
+        52: areturn
+
+  private static com.gtnhplanner.ui.card.CardFace$Foot upToFoot(double, com.gtnhplanner.data.flowchart.balancer.UpToReadout, java.util.function.Function<com.gtnhplanner.data.flowchart.balancer.PortRef, java.lang.String>, java.util.function.Function<java.util.UUID, java.lang.String>, java.util.function.ToIntFunction<java.lang.String>, com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_2
+         1: invokevirtual #252                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.capacity:()D
+         4: dconst_0
+         5: dcmpl
+         6: ifle          16
+         9: aload_2
+        10: invokevirtual #252                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.capacity:()D
+        13: goto          17
+        16: dload_0
+        17: dstore        7
+        19: dconst_0
+        20: aload_2
+        21: invokevirtual #81                 // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reached:()D
+        24: invokestatic  #87                 // Method java/lang/Math.max:(DD)D
+        27: dstore        9
+        29: aload_2
+        30: invokevirtual #256                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reason:()Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        33: astore        11
+        35: aload         11
+        37: getstatic     #262                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.BOTTLENECK:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        40: if_acmpne     70
+        43: aload_2
+        44: invokevirtual #266                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.wants:()Ljava/lang/Double;
+        47: ifnull        70
+        50: aload_2
+        51: invokevirtual #266                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.wants:()Ljava/lang/Double;
+        54: invokevirtual #269                // Method java/lang/Double.doubleValue:()D
+        57: dload         7
+        59: dcmpl
+        60: ifle          70
+        63: aload_2
+        64: invokevirtual #266                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.wants:()Ljava/lang/Double;
+        67: goto          71
+        70: aconst_null
+        71: astore        12
+        73: aload         12
+        75: ifnull        86
+        78: aload         12
+        80: invokevirtual #269                // Method java/lang/Double.doubleValue:()D
+        83: goto          88
+        86: dload         7
+        88: dstore        13
+        90: dload         9
+        92: dload         13
+        94: invokestatic  #272                // Method share:(DD)D
+        97: dstore        15
+        99: ldc2_w        #273                // double 308.0d
+       102: dload         15
+       104: dmul
+       105: invokestatic  #95                 // Method java/lang/Math.round:(D)J
+       108: l2i
+       109: istore        17
+       111: ldc2_w        #273                // double 308.0d
+       114: dload         7
+       116: dload         13
+       118: invokestatic  #272                // Method share:(DD)D
+       121: dmul
+       122: invokestatic  #95                 // Method java/lang/Math.round:(D)J
+       125: l2i
+       126: istore        18
+       128: aload         12
+       130: ifnull        142
+       133: sipush        308
+       136: iload         18
+       138: isub
+       139: goto          143
+       142: iconst_0
+       143: istore        19
+       145: dload         9
+       147: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+       150: dload         13
+       152: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+       155: invokestatic  #281                // Method jvmdowngrader$concat$upToFoot$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       158: astore        20
+       160: aload         11
+       162: getstatic     #284                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.STARVED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       165: if_acmpeq     184
+       168: aload         11
+       170: getstatic     #287                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.CLOGGED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       173: if_acmpeq     184
+       176: aload         11
+       178: getstatic     #290                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.UNUSED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       181: if_acmpne     195
+       184: aload_2
+       185: invokevirtual #294                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.port:()Lcom/gtnhplanner/data/flowchart/balancer/PortRef;
+       188: aload_3
+       189: invokestatic  #298                // Method name:(Lcom/gtnhplanner/data/flowchart/balancer/PortRef;Ljava/util/function/Function;)Ljava/lang/String;
+       192: goto          196
+       195: aconst_null
+       196: astore        21
+       198: new           #300                // class java/util/ArrayList
+       201: dup
+       202: invokespecial #301                // Method java/util/ArrayList."<init>":()V
+       205: astore        22
+       207: aload_2
+       208: invokevirtual #305                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.tied:()Ljava/util/List;
+       211: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       216: astore        23
+       218: aload         23
+       220: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       225: ifeq          266
+       228: aload         23
+       230: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       235: checkcast     #319                // class com/gtnhplanner/data/flowchart/balancer/PortRef
+       238: astore        24
+       240: aload         24
+       242: aload_3
+       243: invokestatic  #298                // Method name:(Lcom/gtnhplanner/data/flowchart/balancer/PortRef;Ljava/util/function/Function;)Ljava/lang/String;
+       246: astore        25
+       248: aload         25
+       250: ifnull        263
+       253: aload         22
+       255: aload         25
+       257: invokeinterface #323,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       262: pop
+       263: goto          218
+       266: new           #300                // class java/util/ArrayList
+       269: dup
+       270: invokespecial #301                // Method java/util/ArrayList."<init>":()V
+       273: astore        23
+       275: aload_2
+       276: invokevirtual #326                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.upstream:()Ljava/util/List;
+       279: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       284: astore        24
+       286: aload         24
+       288: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       293: ifeq          346
+       296: aload         24
+       298: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       303: checkcast     #328                // class java/util/UUID
+       306: astore        25
+       308: aload         4
+       310: aload         25
+       312: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+       317: checkcast     #101                // class java/lang/String
+       320: astore        26
+       322: aload         23
+       324: aload         26
+       326: ifnonnull     335
+       329: ldc_w         #334                // String a card
+       332: goto          337
+       335: aload         26
+       337: invokeinterface #323,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       342: pop
+       343: goto          286
+       346: aload         6
+       348: ifnull        359
+       351: aload         6
+       353: invokestatic  #338                // Method loopWord:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)Ljava/lang/String;
+       356: goto          374
+       359: aload         11
+       361: ifnonnull     369
+       364: ldc           #89                 // String
+       366: goto          374
+       369: aload         11
+       371: invokevirtual #340                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.name:()Ljava/lang/String;
+       374: astore        24
+       376: sipush        298
+       379: aload         24
+       381: invokevirtual #341                // Method java/lang/String.isEmpty:()Z
+       384: ifeq          391
+       387: iconst_0
+       388: goto          403
+       391: aload         5
+       393: aload         24
+       395: invokeinterface #345,  2          // InterfaceMethod java/util/function/ToIntFunction.applyAsInt:(Ljava/lang/Object;)I
+       400: bipush        6
+       402: iadd
+       403: isub
+       404: aload         5
+       406: aload         20
+       408: invokeinterface #345,  2          // InterfaceMethod java/util/function/ToIntFunction.applyAsInt:(Ljava/lang/Object;)I
+       413: isub
+       414: bipush        6
+       416: isub
+       417: istore        25
+       419: aload         12
+       421: ifnonnull     429
+       424: ldc           #89                 // String
+       426: goto          437
+       429: aload         12
+       431: invokevirtual #269                // Method java/lang/Double.doubleValue:()D
+       434: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+       437: astore        26
+       439: aload         6
+       441: getstatic     #348                // Field com/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind.CLOG_LOCK:Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+       444: if_acmpne     453
+       447: getstatic     #287                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.CLOGGED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       450: goto          455
+       453: aload         11
+       455: astore        27
+       457: aload         27
+       459: ifnonnull     468
+       462: invokestatic  #353                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:()Ljava/util/List;
+       465: goto          663
+       468: getstatic     #356                // Field com/gtnhplanner/ui/card/CardFace$1.$SwitchMap$com$gtnhplanner$data$flowchart$balancer$UpToReason:[I
+       471: aload         27
+       473: invokevirtual #357                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.ordinal:()I
+       476: iaload
+       477: tableswitch   { // 1 to 6
+
+                       1: 526
+
+                       2: 535
+
+                       3: 565
+
+                       4: 593
+
+                       5: 626
+
+                       6: 654
+                 default: 516
+            }
+       516: new           #140                // class xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException
+       519: dup
+       520: aconst_null
+       521: aconst_null
+       522: invokespecial #143                // Method xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+       525: athrow
+       526: ldc_w         #359                // String û�и�������
+       529: invokestatic  #362                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       532: goto          663
+       535: aload         12
+       537: ifnull        556
+       540: aload         26
+       542: invokestatic  #365                // Method jvmdowngrader$concat$upToFoot$1:(Ljava/lang/String;)Ljava/lang/String;
+       545: aload         26
+       547: invokestatic  #368                // Method jvmdowngrader$concat$upToFoot$2:(Ljava/lang/String;)Ljava/lang/String;
+       550: invokestatic  #371                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       553: goto          663
+       556: ldc_w         #373                // String the line wants more
+       559: invokestatic  #362                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       562: goto          663
+       565: aload         21
+       567: ifnull        584
+       570: aload         21
+       572: invokestatic  #376                // Method jvmdowngrader$concat$upToFoot$3:(Ljava/lang/String;)Ljava/lang/String;
+       575: ldc_w         #378                // String short of an input
+       578: invokestatic  #371                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       581: goto          663
+       584: ldc_w         #378                // String short of an input
+       587: invokestatic  #362                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       590: goto          663
+       593: aload         21
+       595: ifnull        617
+       598: aload         21
+       600: invokestatic  #381                // Method jvmdowngrader$concat$upToFoot$4:(Ljava/lang/String;)Ljava/lang/String;
+       603: aload         21
+       605: invokestatic  #384                // Method jvmdowngrader$concat$upToFoot$5:(Ljava/lang/String;)Ljava/lang/String;
+       608: ldc_w         #386                // String an output backs up
+       611: invokestatic  #389                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       614: goto          663
+       617: ldc_w         #386                // String an output backs up
+       620: invokestatic  #362                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       623: goto          663
+       626: aload         21
+       628: ifnull        645
+       631: aload         21
+       633: invokestatic  #392                // Method jvmdowngrader$concat$upToFoot$6:(Ljava/lang/String;)Ljava/lang/String;
+       636: ldc_w         #394                // String nothing takes it
+       639: invokestatic  #371                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       642: goto          663
+       645: ldc_w         #394                // String nothing takes it
+       648: invokestatic  #362                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       651: goto          663
+       654: ldc_w         #396                // String �滮��������
+       657: ldc_w         #398                // String held back
+       660: invokestatic  #371                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       663: astore        28
+       665: new           #26                 // class com/gtnhplanner/ui/card/CardFace$Foot
+       668: dup
+       669: aload         6
+       671: ifnull        682
+       674: aload         6
+       676: invokestatic  #402                // Method loopBar:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       679: goto          687
+       682: aload         11
+       684: invokestatic  #405                // Method com/gtnhplanner/ui/card/CardFace$Tone.of:(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       687: aload         24
+       689: aload         28
+       691: iload         25
+       693: aload         5
+       695: invokestatic  #409                // Method fitLine:(Ljava/util/List;ILjava/util/function/ToIntFunction;)Ljava/lang/String;
+       698: aload         20
+       700: iload         17
+       702: dload         15
+       704: iload         18
+       706: iload         19
+       708: new           #32                 // class com/gtnhplanner/ui/card/CardFace$Facts
+       711: dup
+       712: aload         11
+       714: iconst_0
+       715: dload         9
+       717: dload         7
+       719: aload         12
+       721: aload         21
+       723: aload         22
+       725: aload         23
+       727: invokestatic  #353                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:()Ljava/util/List;
+       730: aload         6
+       732: invokespecial #412                // Method com/gtnhplanner/ui/card/CardFace$Facts."<init>":(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;ZDDLjava/lang/Double;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)V
+       735: invokespecial #415                // Method com/gtnhplanner/ui/card/CardFace$Foot."<init>":(Lcom/gtnhplanner/ui/card/CardFace$Tone;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IDIILcom/gtnhplanner/ui/card/CardFace$Facts;)V
+       738: areturn
+
+  private static com.gtnhplanner.ui.card.CardFace$Foot forcedFoot(double, java.util.List<com.gtnhplanner.ui.card.CardFace$Forced>, java.util.function.ToIntFunction<java.lang.String>);
+    Code:
+         0: aload_2
+         1: iconst_0
+         2: invokeinterface #438,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+         7: checkcast     #35                 // class com/gtnhplanner/ui/card/CardFace$Forced
+        10: astore        4
+        12: dload_0
+        13: dconst_1
+        14: dcmpl
+        15: ifne          24
+        18: ldc_w         #440                // String to keep it running
+        21: goto          31
+        24: dload_0
+        25: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        28: invokestatic  #443                // Method jvmdowngrader$concat$forcedFoot$1:(Ljava/lang/String;)Ljava/lang/String;
+        31: astore        5
+        33: ldc_w         #445                // String FORCED IN
+        36: astore        6
+        38: sipush        298
+        41: aload_3
+        42: ldc_w         #445                // String FORCED IN
+        45: invokeinterface #345,  2          // InterfaceMethod java/util/function/ToIntFunction.applyAsInt:(Ljava/lang/Object;)I
+        50: isub
+        51: bipush        6
+        53: isub
+        54: istore        7
+        56: aload_2
+        57: invokeinterface #448,  1          // InterfaceMethod java/util/List.size:()I
+        62: iconst_1
+        63: isub
+        64: istore        8
+        66: aload_2
+        67: invokeinterface #448,  1          // InterfaceMethod java/util/List.size:()I
+        72: iconst_1
+        73: if_icmpne     115
+        76: aload         4
+        78: invokevirtual #451                // Method com/gtnhplanner/ui/card/CardFace$Forced.rate:()Ljava/lang/String;
+        81: aload         4
+        83: invokevirtual #452                // Method com/gtnhplanner/ui/card/CardFace$Forced.name:()Ljava/lang/String;
+        86: aload         5
+        88: invokestatic  #455                // Method jvmdowngrader$concat$forcedFoot$1:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        91: aload         4
+        93: invokevirtual #451                // Method com/gtnhplanner/ui/card/CardFace$Forced.rate:()Ljava/lang/String;
+        96: aload         4
+        98: invokevirtual #452                // Method com/gtnhplanner/ui/card/CardFace$Forced.name:()Ljava/lang/String;
+       101: invokestatic  #457                // Method jvmdowngrader$concat$forcedFoot$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       104: aload         4
+       106: invokevirtual #451                // Method com/gtnhplanner/ui/card/CardFace$Forced.rate:()Ljava/lang/String;
+       109: invokestatic  #389                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       112: goto          152
+       115: aload         4
+       117: invokevirtual #451                // Method com/gtnhplanner/ui/card/CardFace$Forced.rate:()Ljava/lang/String;
+       120: aload         4
+       122: invokevirtual #452                // Method com/gtnhplanner/ui/card/CardFace$Forced.name:()Ljava/lang/String;
+       125: iload         8
+       127: invokestatic  #460                // Method jvmdowngrader$concat$forcedFoot$1:(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+       130: aload         4
+       132: invokevirtual #452                // Method com/gtnhplanner/ui/card/CardFace$Forced.name:()Ljava/lang/String;
+       135: iload         8
+       137: invokestatic  #463                // Method jvmdowngrader$concat$forcedFoot$1:(Ljava/lang/String;I)Ljava/lang/String;
+       140: aload_2
+       141: invokeinterface #448,  1          // InterfaceMethod java/util/List.size:()I
+       146: invokestatic  #466                // Method jvmdowngrader$concat$forcedFoot$1:(I)Ljava/lang/String;
+       149: invokestatic  #389                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+       152: astore        9
+       154: new           #300                // class java/util/ArrayList
+       157: dup
+       158: invokespecial #301                // Method java/util/ArrayList."<init>":()V
+       161: astore        10
+       163: aload_2
+       164: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       169: astore        11
+       171: aload         11
+       173: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       178: ifeq          217
+       181: aload         11
+       183: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       188: checkcast     #35                 // class com/gtnhplanner/ui/card/CardFace$Forced
+       191: astore        12
+       193: aload         10
+       195: aload         12
+       197: invokevirtual #451                // Method com/gtnhplanner/ui/card/CardFace$Forced.rate:()Ljava/lang/String;
+       200: aload         12
+       202: invokevirtual #452                // Method com/gtnhplanner/ui/card/CardFace$Forced.name:()Ljava/lang/String;
+       205: invokestatic  #469                // Method jvmdowngrader$concat$forcedFoot$2:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       208: invokeinterface #323,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       213: pop
+       214: goto          171
+       217: new           #26                 // class com/gtnhplanner/ui/card/CardFace$Foot
+       220: dup
+       221: getstatic     #472                // Field com/gtnhplanner/ui/card/CardFace$Tone.FORCED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       224: ldc_w         #445                // String FORCED IN
+       227: aload         9
+       229: iload         7
+       231: aload_3
+       232: invokestatic  #409                // Method fitLine:(Ljava/util/List;ILjava/util/function/ToIntFunction;)Ljava/lang/String;
+       235: ldc           #89                 // String
+       237: iconst_0
+       238: dconst_0
+       239: iconst_0
+       240: iconst_0
+       241: new           #32                 // class com/gtnhplanner/ui/card/CardFace$Facts
+       244: dup
+       245: aconst_null
+       246: iconst_1
+       247: dload_0
+       248: dload_0
+       249: aconst_null
+       250: aconst_null
+       251: invokestatic  #353                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:()Ljava/util/List;
+       254: invokestatic  #353                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:()Ljava/util/List;
+       257: aload         10
+       259: aconst_null
+       260: invokespecial #412                // Method com/gtnhplanner/ui/card/CardFace$Facts."<init>":(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;ZDDLjava/lang/Double;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)V
+       263: invokespecial #415                // Method com/gtnhplanner/ui/card/CardFace$Foot."<init>":(Lcom/gtnhplanner/ui/card/CardFace$Tone;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IDIILcom/gtnhplanner/ui/card/CardFace$Facts;)V
+       266: areturn
+
+  private static double share(double, double);
+    Code:
+         0: dload_2
+         1: dconst_0
+         2: dcmpl
+         3: ifle          20
+         6: dconst_1
+         7: dconst_0
+         8: dload_0
+         9: dload_2
+        10: ddiv
+        11: invokestatic  #87                 // Method java/lang/Math.max:(DD)D
+        14: invokestatic  #480                // Method java/lang/Math.min:(DD)D
+        17: goto          21
+        20: dconst_0
+        21: dreturn
+
+  private static java.lang.String name(com.gtnhplanner.data.flowchart.balancer.PortRef, java.util.function.Function<com.gtnhplanner.data.flowchart.balancer.PortRef, java.lang.String>);
+    Code:
+         0: aload_0
+         1: ifnonnull     8
+         4: aconst_null
+         5: goto          18
+         8: aload_1
+         9: aload_0
+        10: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+        15: checkcast     #101                // class java/lang/String
+        18: areturn
+
+  static java.lang.String fitLine(java.util.List<java.lang.String>, int, java.util.function.ToIntFunction<java.lang.String>);
+    Code:
+         0: aload_0
+         1: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+         6: astore_3
+         7: aload_3
+         8: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        13: ifeq          45
+        16: aload_3
+        17: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        22: checkcast     #101                // class java/lang/String
+        25: astore        4
+        27: aload_2
+        28: aload         4
+        30: invokeinterface #345,  2          // InterfaceMethod java/util/function/ToIntFunction.applyAsInt:(Ljava/lang/Object;)I
+        35: iload_1
+        36: if_icmpgt     42
+        39: aload         4
+        41: areturn
+        42: goto          7
+        45: ldc           #89                 // String
+        47: areturn
+
+  public static int edge(com.gtnhplanner.ui.card.CardFace$Foot);
+    Code:
+         0: aload_0
+         1: ifnonnull     6
+         4: iconst_0
+         5: ireturn
+         6: aload_0
+         7: invokevirtual #489                // Method com/gtnhplanner/ui/card/CardFace$Foot.tone:()Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        10: invokevirtual #490                // Method com/gtnhplanner/ui/card/CardFace$Tone.ordinal:()I
+        13: lookupswitch  { // 2
+
+                       0: 40
+
+                       7: 40
+                 default: 44
+            }
+        40: iconst_0
+        41: goto          51
+        44: aload_0
+        45: invokevirtual #489                // Method com/gtnhplanner/ui/card/CardFace$Foot.tone:()Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        48: getfield      #493                // Field com/gtnhplanner/ui/card/CardFace$Tone.colour:I
+        51: ireturn
+
+  public static int edge(com.gtnhplanner.ui.card.CardFace$Foot, boolean);
+    Code:
+         0: iload_1
+         1: ifeq          11
+         4: aload_0
+         5: invokestatic  #496                // Method edge:(Lcom/gtnhplanner/ui/card/CardFace$Foot;)I
+         8: goto          12
+        11: iconst_0
+        12: ireturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Tone why(com.gtnhplanner.data.flowchart.PinRule, com.gtnhplanner.data.flowchart.balancer.UpToReadout, java.util.UUID, boolean, int);
+    Code:
+         0: aload_0
+         1: getstatic     #75                 // Field com/gtnhplanner/data/flowchart/PinRule.UP_TO:Lcom/gtnhplanner/data/flowchart/PinRule;
+         4: if_acmpne     11
+         7: aload_1
+         8: ifnonnull     13
+        11: aconst_null
+        12: areturn
+        13: aload_1
+        14: invokevirtual #256                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reason:()Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        17: astore        5
+        19: aload         5
+        21: getstatic     #284                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.STARVED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        24: if_acmpeq     45
+        27: aload         5
+        29: getstatic     #287                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.CLOGGED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        32: if_acmpeq     45
+        35: aload         5
+        37: getstatic     #290                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.UNUSED:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        40: if_acmpeq     45
+        43: aconst_null
+        44: areturn
+        45: aload_1
+        46: invokevirtual #294                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.port:()Lcom/gtnhplanner/data/flowchart/balancer/PortRef;
+        49: aload_2
+        50: iload_3
+        51: iload         4
+        53: invokestatic  #503                // Method names:(Lcom/gtnhplanner/data/flowchart/balancer/PortRef;Ljava/util/UUID;ZI)Z
+        56: ifeq          65
+        59: aload         5
+        61: invokestatic  #405                // Method com/gtnhplanner/ui/card/CardFace$Tone.of:(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        64: areturn
+        65: aload_1
+        66: invokevirtual #305                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.tied:()Ljava/util/List;
+        69: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        74: astore        6
+        76: aload         6
+        78: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        83: ifeq          119
+        86: aload         6
+        88: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        93: checkcast     #319                // class com/gtnhplanner/data/flowchart/balancer/PortRef
+        96: astore        7
+        98: aload         7
+       100: aload_2
+       101: iload_3
+       102: iload         4
+       104: invokestatic  #503                // Method names:(Lcom/gtnhplanner/data/flowchart/balancer/PortRef;Ljava/util/UUID;ZI)Z
+       107: ifeq          116
+       110: aload         5
+       112: invokestatic  #405                // Method com/gtnhplanner/ui/card/CardFace$Tone.of:(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+       115: areturn
+       116: goto          76
+       119: aconst_null
+       120: areturn
+
+  private static boolean names(com.gtnhplanner.data.flowchart.balancer.PortRef, java.util.UUID, boolean, int);
+    Code:
+         0: aload_0
+         1: ifnull        35
+         4: aload_0
+         5: invokevirtual #509                // Method com/gtnhplanner/data/flowchart/balancer/PortRef.input:()Z
+         8: iload_2
+         9: if_icmpeq     35
+        12: aload_0
+        13: invokevirtual #512                // Method com/gtnhplanner/data/flowchart/balancer/PortRef.portIndex:()I
+        16: iload_3
+        17: if_icmpne     35
+        20: aload_0
+        21: invokevirtual #516                // Method com/gtnhplanner/data/flowchart/balancer/PortRef.nodeId:()Ljava/util/UUID;
+        24: aload_1
+        25: invokevirtual #519                // Method java/util/UUID.equals:(Ljava/lang/Object;)Z
+        28: ifeq          35
+        31: iconst_1
+        32: goto          36
+        35: iconst_0
+        36: ireturn
+
+  public static int[] stripes(com.gtnhplanner.ui.card.CardFace$Tone);
+    Code:
+         0: iconst_2
+         1: newarray       int
+         3: dup
+         4: iconst_0
+         5: aload_0
+         6: getfield      #493                // Field com/gtnhplanner/ui/card/CardFace$Tone.colour:I
+         9: ldc_w         #522                // int -14473942
+        12: ldc_w         #523                // float 0.07f
+        15: invokestatic  #527                // Method mix:(IIF)I
+        18: iastore
+        19: dup
+        20: iconst_1
+        21: aload_0
+        22: getfield      #493                // Field com/gtnhplanner/ui/card/CardFace$Tone.colour:I
+        25: ldc_w         #522                // int -14473942
+        28: ldc_w         #528                // float 0.13f
+        31: invokestatic  #527                // Method mix:(IIF)I
+        34: iastore
+        35: areturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Glance glance(com.gtnhplanner.ui.card.CardFace$Foot);
+    Code:
+         0: aload_0
+         1: ifnull        14
+         4: aload_0
+         5: invokevirtual #534                // Method com/gtnhplanner/ui/card/CardFace$Foot.facts:()Lcom/gtnhplanner/ui/card/CardFace$Facts;
+         8: invokevirtual #536                // Method com/gtnhplanner/ui/card/CardFace$Facts.forced:()Z
+        11: ifeq          16
+        14: aconst_null
+        15: areturn
+        16: new           #38                 // class com/gtnhplanner/ui/card/CardFace$Glance
+        19: dup
+        20: aload_0
+        21: invokevirtual #489                // Method com/gtnhplanner/ui/card/CardFace$Foot.tone:()Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        24: aload_0
+        25: invokevirtual #538                // Method com/gtnhplanner/ui/card/CardFace$Foot.share:()D
+        28: aload_0
+        29: invokevirtual #540                // Method com/gtnhplanner/ui/card/CardFace$Foot.word:()Ljava/lang/String;
+        32: invokespecial #543                // Method com/gtnhplanner/ui/card/CardFace$Glance."<init>":(Lcom/gtnhplanner/ui/card/CardFace$Tone;DLjava/lang/String;)V
+        35: areturn
+
+  public static java.lang.String loopWord(com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_0
+         1: getstatic     #546                // Field com/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind.DEAD_LOOP:Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+         4: if_acmpne     13
+         7: ldc_w         #548                // String DEAD LOOP
+        10: goto          16
+        13: ldc_w         #550                // String CLOG LOCK
+        16: areturn
+
+  public static com.gtnhplanner.ui.card.CardFace$Tone loopBar(com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_0
+         1: getstatic     #546                // Field com/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind.DEAD_LOOP:Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+         4: if_acmpne     13
+         7: getstatic     #553                // Field com/gtnhplanner/ui/card/CardFace$Tone.STARVED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        10: goto          16
+        13: getstatic     #555                // Field com/gtnhplanner/ui/card/CardFace$Tone.CLOGGED:Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        16: areturn
+
+  public static java.lang.String loopNote(com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_0
+         1: getstatic     #546                // Field com/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind.DEAD_LOOP:Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+         4: if_acmpne     13
+         7: ldc_w         #558                // String This loop starves itself to a stop. Bring this input in from outside.
+        10: goto          16
+        13: ldc_w         #560                // String This loop clogs itself to a stop. A drawer for this output frees it.
+        16: areturn
+
+  public static int loopTone(com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind);
+    Code:
+         0: aload_0
+         1: invokestatic  #402                // Method loopBar:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+         4: getfield      #493                // Field com/gtnhplanner/ui/card/CardFace$Tone.colour:I
+         7: ireturn
+
+  public static int loopFrame(com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind, boolean);
+    Code:
+         0: iload_1
+         1: ifeq          11
+         4: aload_0
+         5: invokestatic  #566                // Method loopTone:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)I
+         8: goto          24
+        11: aload_0
+        12: invokestatic  #566                // Method loopTone:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)I
+        15: ldc_w         #567                // int -13355460
+        18: ldc_w         #568                // float 0.3f
+        21: invokestatic  #527                // Method mix:(IIF)I
+        24: ireturn
+
+  public static com.gtnhplanner.data.flowchart.balancer.UpToLoop$Kind loopOf(java.util.List<com.gtnhplanner.data.flowchart.balancer.UpToLoop>, java.util.UUID);
+    Code:
+         0: aload_0
+         1: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+         6: astore_2
+         7: aload_2
+         8: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        13: ifeq          47
+        16: aload_2
+        17: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        22: checkcast     #23                 // class com/gtnhplanner/data/flowchart/balancer/UpToLoop
+        25: astore_3
+        26: aload_3
+        27: invokevirtual #575                // Method com/gtnhplanner/data/flowchart/balancer/UpToLoop.nodes:()Ljava/util/List;
+        30: aload_1
+        31: invokeinterface #578,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+        36: ifeq          44
+        39: aload_3
+        40: invokevirtual #581                // Method com/gtnhplanner/data/flowchart/balancer/UpToLoop.kind:()Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+        43: areturn
+        44: goto          7
+        47: aconst_null
+        48: areturn
+
+  static int mix(int, int, float);
+    Code:
+         0: fconst_0
+         1: fconst_1
+         2: fload_2
+         3: invokestatic  #588                // Method java/lang/Math.min:(FF)F
+         6: invokestatic  #590                // Method java/lang/Math.max:(FF)F
+         9: fstore_3
+        10: iload_0
+        11: bipush        16
+        13: ishr
+        14: sipush        255
+        17: iand
+        18: i2f
+        19: fload_3
+        20: fmul
+        21: iload_1
+        22: bipush        16
+        24: ishr
+        25: sipush        255
+        28: iand
+        29: i2f
+        30: fconst_1
+        31: fload_3
+        32: fsub
+        33: fmul
+        34: fadd
+        35: invokestatic  #593                // Method java/lang/Math.round:(F)I
+        38: istore        4
+        40: iload_0
+        41: bipush        8
+        43: ishr
+        44: sipush        255
+        47: iand
+        48: i2f
+        49: fload_3
+        50: fmul
+        51: iload_1
+        52: bipush        8
+        54: ishr
+        55: sipush        255
+        58: iand
+        59: i2f
+        60: fconst_1
+        61: fload_3
+        62: fsub
+        63: fmul
+        64: fadd
+        65: invokestatic  #593                // Method java/lang/Math.round:(F)I
+        68: istore        5
+        70: iload_0
+        71: sipush        255
+        74: iand
+        75: i2f
+        76: fload_3
+        77: fmul
+        78: iload_1
+        79: sipush        255
+        82: iand
+        83: i2f
+        84: fconst_1
+        85: fload_3
+        86: fsub
+        87: fmul
+        88: fadd
+        89: invokestatic  #593                // Method java/lang/Math.round:(F)I
+        92: istore        6
+        94: ldc_w         #594                // int -16777216
+        97: iload         4
+        99: bipush        16
+       101: ishl
+       102: ior
+       103: iload         5
+       105: bipush        8
+       107: ishl
+       108: ior
+       109: iload         6
+       111: ior
+       112: ireturn
+
+  public static java.lang.String footTitle(com.gtnhplanner.ui.card.CardFace$Facts);
+    Code:
+         0: aload_0
+         1: invokevirtual #536                // Method com/gtnhplanner/ui/card/CardFace$Facts.forced:()Z
+         4: ifeq          18
+         7: aload_0
+         8: invokevirtual #604                // Method com/gtnhplanner/ui/card/CardFace$Facts.capacity:()D
+        11: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        14: invokestatic  #607                // Method jvmdowngrader$concat$footTitle$1:(Ljava/lang/String;)Ljava/lang/String;
+        17: areturn
+        18: aload_0
+        19: invokevirtual #610                // Method com/gtnhplanner/ui/card/CardFace$Facts.running:()D
+        22: ldc2_w        #47                 // double 5.0E-7d
+        25: dcmpg
+        26: ifgt          33
+        29: ldc_w         #612                // String None running
+        32: areturn
+        33: aload_0
+        34: invokevirtual #610                // Method com/gtnhplanner/ui/card/CardFace$Facts.running:()D
+        37: aload_0
+        38: invokevirtual #604                // Method com/gtnhplanner/ui/card/CardFace$Facts.capacity:()D
+        41: ldc2_w        #195                // double 1.0E-6d
+        44: dsub
+        45: dcmpl
+        46: iflt          75
+        49: aload_0
+        50: invokevirtual #604                // Method com/gtnhplanner/ui/card/CardFace$Facts.capacity:()D
+        53: dconst_1
+        54: dcmpl
+        55: ifne          64
+        58: ldc_w         #614                // String ����������
+        61: goto          74
+        64: aload_0
+        65: invokevirtual #604                // Method com/gtnhplanner/ui/card/CardFace$Facts.capacity:()D
+        68: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        71: invokestatic  #617                // Method jvmdowngrader$concat$footTitle$2:(Ljava/lang/String;)Ljava/lang/String;
+        74: areturn
+        75: aload_0
+        76: invokevirtual #610                // Method com/gtnhplanner/ui/card/CardFace$Facts.running:()D
+        79: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        82: aload_0
+        83: invokevirtual #604                // Method com/gtnhplanner/ui/card/CardFace$Facts.capacity:()D
+        86: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        89: invokestatic  #619                // Method jvmdowngrader$concat$footTitle$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        92: areturn
+
+  public static java.lang.String usage(double, double);
+    Code:
+         0: dload_2
+         1: dconst_0
+         2: dcmpl
+         3: ifle          22
+         6: ldc2_w        #622                // double 100.0d
+         9: ldc2_w        #622                // double 100.0d
+        12: dload_0
+        13: dmul
+        14: dload_2
+        15: ddiv
+        16: invokestatic  #480                // Method java/lang/Math.min:(DD)D
+        19: goto          23
+        22: dconst_0
+        23: invokestatic  #626                // Method com/gtnhplanner/ui/theme/Fmt.compact:(D)Ljava/lang/String;
+        26: invokestatic  #629                // Method jvmdowngrader$concat$usage$1:(Ljava/lang/String;)Ljava/lang/String;
+        29: areturn
+
+  public static java.lang.String word(com.gtnhplanner.data.flowchart.balancer.UpToReason);
+    Code:
+         0: aload_0
+         1: invokevirtual #340                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.name:()Ljava/lang/String;
+         4: iconst_0
+         5: invokevirtual #634                // Method java/lang/String.charAt:(I)C
+         8: aload_0
+         9: invokevirtual #340                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.name:()Ljava/lang/String;
+        12: iconst_1
+        13: invokevirtual #637                // Method java/lang/String.substring:(I)Ljava/lang/String;
+        16: getstatic     #123                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+        19: invokevirtual #127                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        22: invokestatic  #641                // Method jvmdowngrader$concat$word$1:(CLjava/lang/String;)Ljava/lang/String;
+        25: areturn
+
+  public static int railColour(com.gtnhplanner.data.flowchart.balancer.UpToReason, int);
+    Code:
+         0: aload_0
+         1: ifnull        11
+         4: aload_0
+         5: getstatic     #646                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.FULL:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+         8: if_acmpne     15
+        11: iload_1
+        12: goto          22
+        15: aload_0
+        16: invokestatic  #405                // Method com/gtnhplanner/ui/card/CardFace$Tone.of:(Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;)Lcom/gtnhplanner/ui/card/CardFace$Tone;
+        19: getfield      #493                // Field com/gtnhplanner/ui/card/CardFace$Tone.colour:I
+        22: ireturn
+
+  public static java.lang.String sentence(com.gtnhplanner.data.flowchart.balancer.UpToReadout);
+    Code:
+         0: aload_0
+         1: ifnull        11
+         4: aload_0
+         5: invokevirtual #256                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reason:()Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+         8: ifnonnull     13
+        11: aconst_null
+        12: areturn
+        13: getstatic     #356                // Field com/gtnhplanner/ui/card/CardFace$1.$SwitchMap$com$gtnhplanner$data$flowchart$balancer$UpToReason:[I
+        16: aload_0
+        17: invokevirtual #256                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.reason:()Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+        20: invokevirtual #357                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.ordinal:()I
+        23: iaload
+        24: tableswitch   { // 1 to 6
+
+                       1: 74
+
+                       2: 80
+
+                       3: 109
+
+                       4: 115
+
+                       5: 121
+
+                       6: 127
+                 default: 64
+            }
+        64: new           #140                // class xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException
+        67: dup
+        68: aconst_null
+        69: aconst_null
+        70: invokespecial #143                // Method xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+        73: athrow
+        74: ldc_w         #651                // String ���л������������С�
+        77: goto          130
+        80: aload_0
+        81: invokevirtual #266                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.wants:()Ljava/lang/Double;
+        84: ifnull        103
+        87: aload_0
+        88: invokevirtual #266                // Method com/gtnhplanner/data/flowchart/balancer/UpToReadout.wants:()Ljava/lang/Double;
+        91: invokevirtual #269                // Method java/lang/Double.doubleValue:()D
+        94: invokestatic  #109                // Method com/gtnhplanner/ui/theme/Fmt.machines:(D)Ljava/lang/String;
+        97: invokestatic  #654                // Method jvmdowngrader$concat$sentence$1:(Ljava/lang/String;)Ljava/lang/String;
+       100: goto          130
+       103: ldc_w         #656                // String �滮��ʹ�ø��ࡣ
+       106: goto          130
+       109: ldc_w         #658                // String An input is short.
+       112: goto          130
+       115: ldc_w         #660                // String An output has nowhere to go.
+       118: goto          130
+       121: ldc_w         #662                // String Nothing uses what it makes.
+       124: goto          130
+       127: ldc_w         #664                // String �滮����������
+       130: areturn
+
+  public static java.lang.String holders(java.util.List<java.util.UUID>, java.util.List<java.util.UUID>, java.util.function.Function<java.util.UUID, java.lang.String>, java.util.function.Function<java.util.UUID, com.gtnhplanner.data.flowchart.PinRule>, java.util.function.Function<java.util.UUID, com.gtnhplanner.data.flowchart.balancer.UpToReason>, java.util.function.Function<java.util.UUID, java.lang.String>);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: astore        6
+         9: aload_0
+        10: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        15: astore        7
+        17: aload         7
+        19: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        24: ifeq          155
+        27: aload         7
+        29: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        34: checkcast     #328                // class java/util/UUID
+        37: astore        8
+        39: aload_2
+        40: aload         8
+        42: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+        47: checkcast     #101                // class java/lang/String
+        50: astore        9
+        52: aload         4
+        54: aload         8
+        56: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+        61: checkcast     #258                // class com/gtnhplanner/data/flowchart/balancer/UpToReason
+        64: astore        10
+        66: aload_3
+        67: aload         8
+        69: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+        74: getstatic     #214                // Field com/gtnhplanner/data/flowchart/PinRule.EXACT:Lcom/gtnhplanner/data/flowchart/PinRule;
+        77: if_acmpne     90
+        80: aload         9
+        82: invokestatic  #673                // Method jvmdowngrader$concat$holders$1:(Ljava/lang/String;)Ljava/lang/String;
+        85: astore        11
+        87: goto          139
+        90: aload         10
+        92: ifnull        132
+        95: aload         10
+        97: getstatic     #646                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.FULL:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       100: if_acmpeq     132
+       103: aload         10
+       105: getstatic     #262                // Field com/gtnhplanner/data/flowchart/balancer/UpToReason.BOTTLENECK:Lcom/gtnhplanner/data/flowchart/balancer/UpToReason;
+       108: if_acmpeq     132
+       111: aload         9
+       113: aload         10
+       115: invokevirtual #340                // Method com/gtnhplanner/data/flowchart/balancer/UpToReason.name:()Ljava/lang/String;
+       118: getstatic     #123                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+       121: invokevirtual #127                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+       124: invokestatic  #675                // Method jvmdowngrader$concat$holders$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       127: astore        11
+       129: goto          139
+       132: aload         9
+       134: invokestatic  #678                // Method jvmdowngrader$concat$holders$2:(Ljava/lang/String;)Ljava/lang/String;
+       137: astore        11
+       139: aload         6
+       141: bipush        32
+       143: invokevirtual #682                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+       146: aload         11
+       148: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       151: pop
+       152: goto          17
+       155: aload_1
+       156: invokeinterface #309,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       161: astore        7
+       163: aload         7
+       165: invokeinterface #314,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       170: ifeq          218
+       173: aload         7
+       175: invokeinterface #317,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       180: checkcast     #328                // class java/util/UUID
+       183: astore        8
+       185: aload         6
+       187: ldc_w         #687                // String  The
+       190: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       193: aload         5
+       195: aload         8
+       197: invokeinterface #332,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+       202: checkcast     #101                // class java/lang/String
+       205: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       208: ldc_w         #689                // String  drawer\'s rate holds it back.
+       211: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       214: pop
+       215: goto          163
+       218: aload         6
+       220: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+       223: areturn
+
+  private static java.lang.String jvmdowngrader$concat$count$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: aload_1
+        12: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        15: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        18: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #702                // String  /
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        24: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #704                // String the line wants
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$2(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #706                // String wants
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$3(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #708                // String short of
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$4(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #710                // String  has nowhere to go
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$5(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #712                // String nowhere for
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$upToFoot$6(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #714                // String nothing takes
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #716                // String to keep all
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #718                // String  running
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(java.lang.String, java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #720                // String  of
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: ldc_w         #722                // String
+        24: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: aload_2
+        28: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        31: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        34: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #720                // String  of
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        24: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(java.lang.String, java.lang.String, int);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #720                // String  of
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: ldc_w         #724                // String  and
+        24: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: iload_2
+        28: invokevirtual #727                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+        31: ldc_w         #729                // String  more
+        34: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        37: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        40: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(java.lang.String, int);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #724                // String  and
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: iload_1
+        18: invokevirtual #727                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+        21: ldc_w         #729                // String  more
+        24: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        30: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$1(int);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: iload_0
+         8: invokevirtual #727                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+        11: ldc_w         #731                // String  inputs
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$forcedFoot$2(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #722                // String
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        24: areturn
+
+  private static java.lang.String jvmdowngrader$concat$footTitle$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #733                // String Exactly
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #718                // String  running
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$footTitle$2(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #735                // String All
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #718                // String  running
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$footTitle$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #720                // String  of
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: ldc_w         #718                // String  running
+        24: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        30: areturn
+
+  private static java.lang.String jvmdowngrader$concat$usage$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #737                // String %
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$word$1(char, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: iload_0
+         8: invokevirtual #682                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+        11: aload_1
+        12: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        15: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        18: areturn
+
+  private static java.lang.String jvmdowngrader$concat$sentence$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #739                // String �滮��ʹ��
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #741                // String ��
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$holders$1(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #743                // String ��
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #745                // String  �Ѿ�ȷ�趨��
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+
+  private static java.lang.String jvmdowngrader$concat$holders$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #743                // String ��
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #747                // String  Ϊ
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: aload_1
+        24: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        27: ldc_w         #741                // String ��
+        30: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        33: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        36: areturn
+
+  private static java.lang.String jvmdowngrader$concat$holders$2(java.lang.String);
+    Code:
+         0: new           #669                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #670                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #743                // String ��
+        10: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #749                // String  is full.
+        20: invokevirtual #685                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #692                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+}

@@ -1,0 +1,237 @@
+﻿Compiled from "RecipePicks.java"
+final class com.gtnhplanner.ui.card.RecipePicks {
+  private com.gtnhplanner.ui.card.RecipePicks();
+    Code:
+         0: aload_0
+         1: invokespecial #28                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  static void mobs(com.gtnhplanner.ui.BoardSession, com.gtnhplanner.data.flowchart.Node, int, int);
+    Code:
+         0: aload_1
+         1: invokestatic  #38                 // Method com/gtnhplanner/machines/game/EecCards.mob:(Lcom/gtnhplanner/data/flowchart/Node;)Ljava/lang/String;
+         4: astore        4
+         6: new           #40                 // class java/util/ArrayList
+         9: dup
+        10: invokespecial #41                 // Method java/util/ArrayList."<init>":()V
+        13: astore        5
+        15: invokestatic  #45                 // Method com/gtnhplanner/data/provider/MobDropsProvider.choices:()Ljava/util/List;
+        18: invokeinterface #51,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        23: astore        6
+        25: aload         6
+        27: invokeinterface #59,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        32: ifeq          139
+        35: aload         6
+        37: invokeinterface #63,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        42: checkcast     #7                  // class com/gtnhplanner/data/provider/MobDropsProvider$Choice
+        45: astore        7
+        47: aload         7
+        49: invokevirtual #67                 // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.key:()Ljava/lang/String;
+        52: aload         4
+        54: invokevirtual #71                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        57: istore        8
+        59: aload         5
+        61: new           #12                 // class com/gtnhplanner/ui/popup/PickList$Entry
+        64: dup
+        65: aload         7
+        67: invokevirtual #75                 // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.icon:()Lnet/minecraft/item/ItemStack;
+        70: aload         7
+        72: invokevirtual #78                 // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.name:()Ljava/lang/String;
+        75: aload         7
+        77: invokevirtual #81                 // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.alwaysInfernal:()Z
+        80: ifeq          88
+        83: ldc           #83                 // String Always infernal
+        85: goto          99
+        88: aload         7
+        90: invokevirtual #93                 // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.health:()D
+        93: invokestatic  #99                 // Method com/gtnhplanner/ui/theme/Fmt.compact:(D)Ljava/lang/String;
+        96: invokestatic  #103                // Method jvmdowngrader$concat$mobs$1:(Ljava/lang/String;)Ljava/lang/String;
+        99: ldc           #104                // int -1512978
+       101: iload         8
+       103: iload         8
+       105: aload_0
+       106: aload_1
+       107: aload         7
+       109: invokedynamic #121,  0            // InvokeDynamic #0:run:(ZLcom/gtnhplanner/ui/BoardSession;Lcom/gtnhplanner/data/flowchart/Node;Lcom/gtnhplanner/data/provider/MobDropsProvider$Choice;)Ljava/lang/Runnable;
+       114: invokespecial #124                // Method com/gtnhplanner/ui/popup/PickList$Entry."<init>":(Lnet/minecraft/item/ItemStack;Ljava/lang/String;Ljava/lang/String;IZLjava/lang/Runnable;)V
+       117: ldc           #126                // String
+       119: aload         7
+       121: invokevirtual #129                // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.drops:()Ljava/util/List;
+       124: invokestatic  #133                // Method java/lang/String.join:(Ljava/lang/CharSequence;Ljava/lang/Iterable;)Ljava/lang/String;
+       127: invokevirtual #137                // Method com/gtnhplanner/ui/popup/PickList$Entry.searching:(Ljava/lang/String;)Lcom/gtnhplanner/ui/popup/PickList$Entry;
+       130: invokeinterface #140,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       135: pop
+       136: goto          25
+       139: aload         5
+       141: invokeinterface #143,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+       146: ifeq          167
+       149: aload         5
+       151: ldc           #145                // String ����Ϸ��û������
+       153: invokedynamic #152,  0            // InvokeDynamic #1:run:()Ljava/lang/Runnable;
+       158: invokestatic  #156                // Method com/gtnhplanner/ui/popup/PickList$Entry.of:(Ljava/lang/String;Ljava/lang/Runnable;)Lcom/gtnhplanner/ui/popup/PickList$Entry;
+       161: invokeinterface #140,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       166: pop
+       167: aload_0
+       168: invokevirtual #160                // Method com/gtnhplanner/ui/BoardSession.panel:()Lcom/cleanroommc/modularui/screen/ModularPanel;
+       171: ldc           #162                // String gtnhplanner_mobs
+       173: ldc           #164                // String ˢ�����е�����
+       175: aload         5
+       177: iconst_1
+       178: sipush        190
+       181: invokestatic  #168                // Method com/gtnhplanner/ui/popup/PickList.popup:(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZI)Lcom/gtnhplanner/ui/popup/Popup;
+       184: iload_2
+       185: iload_3
+       186: invokestatic  #174                // Method com/gtnhplanner/ui/popup/Popup.open:(Lcom/cleanroommc/modularui/screen/ModularPanel;Lcom/gtnhplanner/ui/popup/Popup;II)V
+       189: return
+
+  static void crops(com.gtnhplanner.ui.BoardSession, com.gtnhplanner.data.flowchart.Node, int, int);
+    Code:
+         0: aload_1
+         1: getfield      #195                // Field com/gtnhplanner/data/flowchart/Node.properties:Ljava/util/Map;
+         4: getstatic     #201                // Field com/gtnhplanner/machines/game/CropCards.CROP_ID:Lcom/gtnhplanner/data/properties/RecipeProperty;
+         7: invokeinterface #207,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+        12: astore        6
+        14: aload         6
+        16: instanceof    #53                 // class java/lang/String
+        19: ifeq          34
+        22: aload         6
+        24: checkcast     #53                 // class java/lang/String
+        27: astore        5
+        29: aload         5
+        31: goto          35
+        34: aconst_null
+        35: astore        4
+        37: aload_1
+        38: invokestatic  #213                // Method com/gtnhplanner/power/CropFarm.is:(Lcom/gtnhplanner/data/flowchart/Node;)Z
+        41: istore        5
+        43: new           #40                 // class java/util/ArrayList
+        46: dup
+        47: invokespecial #41                 // Method java/util/ArrayList."<init>":()V
+        50: astore        6
+        52: invokestatic  #214                // Method com/gtnhplanner/data/provider/CropsNhProvider.choices:()Ljava/util/List;
+        55: invokeinterface #51,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        60: astore        7
+        62: aload         7
+        64: invokeinterface #59,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        69: ifeq          162
+        72: aload         7
+        74: invokeinterface #63,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        79: checkcast     #17                 // class com/gtnhplanner/data/provider/CropsNhProvider$Choice
+        82: astore        8
+        84: aload         8
+        86: invokevirtual #217                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.id:()Ljava/lang/String;
+        89: aload         4
+        91: invokevirtual #71                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        94: istore        9
+        96: aload         6
+        98: new           #12                 // class com/gtnhplanner/ui/popup/PickList$Entry
+       101: dup
+       102: aload         8
+       104: invokevirtual #218                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.icon:()Lnet/minecraft/item/ItemStack;
+       107: aload         8
+       109: invokevirtual #219                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.name:()Ljava/lang/String;
+       112: aload         8
+       114: invokevirtual #223                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.tier:()I
+       117: invokestatic  #227                // Method jvmdowngrader$concat$crops$1:(I)Ljava/lang/String;
+       120: ldc           #104                // int -1512978
+       122: iload         9
+       124: iload         9
+       126: iload         5
+       128: aload_0
+       129: aload_1
+       130: aload         8
+       132: invokedynamic #235,  0            // InvokeDynamic #2:run:(ZZLcom/gtnhplanner/ui/BoardSession;Lcom/gtnhplanner/data/flowchart/Node;Lcom/gtnhplanner/data/provider/CropsNhProvider$Choice;)Ljava/lang/Runnable;
+       137: invokespecial #124                // Method com/gtnhplanner/ui/popup/PickList$Entry."<init>":(Lnet/minecraft/item/ItemStack;Ljava/lang/String;Ljava/lang/String;IZLjava/lang/Runnable;)V
+       140: ldc           #126                // String
+       142: aload         8
+       144: invokevirtual #236                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.drops:()Ljava/util/List;
+       147: invokestatic  #133                // Method java/lang/String.join:(Ljava/lang/CharSequence;Ljava/lang/Iterable;)Ljava/lang/String;
+       150: invokevirtual #137                // Method com/gtnhplanner/ui/popup/PickList$Entry.searching:(Ljava/lang/String;)Lcom/gtnhplanner/ui/popup/PickList$Entry;
+       153: invokeinterface #140,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       158: pop
+       159: goto          62
+       162: aload         6
+       164: invokeinterface #143,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+       169: ifeq          190
+       172: aload         6
+       174: ldc           #238                // String ����Ϸ��û������
+       176: invokedynamic #243,  0            // InvokeDynamic #3:run:()Ljava/lang/Runnable;
+       181: invokestatic  #156                // Method com/gtnhplanner/ui/popup/PickList$Entry.of:(Ljava/lang/String;Ljava/lang/Runnable;)Lcom/gtnhplanner/ui/popup/PickList$Entry;
+       184: invokeinterface #140,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       189: pop
+       190: aload_0
+       191: invokevirtual #160                // Method com/gtnhplanner/ui/BoardSession.panel:()Lcom/cleanroommc/modularui/screen/ModularPanel;
+       194: ldc           #245                // String gtnhplanner_crops
+       196: ldc           #247                // String ��������
+       198: aload         6
+       200: iconst_1
+       201: sipush        190
+       204: invokestatic  #168                // Method com/gtnhplanner/ui/popup/PickList.popup:(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZI)Lcom/gtnhplanner/ui/popup/Popup;
+       207: iload_2
+       208: iload_3
+       209: invokestatic  #174                // Method com/gtnhplanner/ui/popup/Popup.open:(Lcom/cleanroommc/modularui/screen/ModularPanel;Lcom/gtnhplanner/ui/popup/Popup;II)V
+       212: return
+
+  private static void lambda$crops$1();
+    Code:
+         0: return
+
+  private static void lambda$crops$0(boolean, boolean, com.gtnhplanner.ui.BoardSession, com.gtnhplanner.data.flowchart.Node, com.gtnhplanner.data.provider.CropsNhProvider$Choice);
+    Code:
+         0: iload_0
+         1: ifeq          5
+         4: return
+         5: iload_1
+         6: ifeq          22
+         9: aload_2
+        10: aload_3
+        11: aload         4
+        13: invokevirtual #254                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.ref:()Lcodechicken/nei/recipe/RecipeHandlerRef;
+        16: invokevirtual #258                // Method com/gtnhplanner/ui/BoardSession.pickCrop:(Lcom/gtnhplanner/data/flowchart/Node;Lcodechicken/nei/recipe/RecipeHandlerRef;)V
+        19: goto          32
+        22: aload_2
+        23: aload_3
+        24: aload         4
+        26: invokevirtual #254                // Method com/gtnhplanner/data/provider/CropsNhProvider$Choice.ref:()Lcodechicken/nei/recipe/RecipeHandlerRef;
+        29: invokevirtual #261                // Method com/gtnhplanner/ui/BoardSession.swapRecipe:(Lcom/gtnhplanner/data/flowchart/Node;Lcodechicken/nei/recipe/RecipeHandlerRef;)V
+        32: return
+
+  private static void lambda$mobs$1();
+    Code:
+         0: return
+
+  private static void lambda$mobs$0(boolean, com.gtnhplanner.ui.BoardSession, com.gtnhplanner.data.flowchart.Node, com.gtnhplanner.data.provider.MobDropsProvider$Choice);
+    Code:
+         0: iload_0
+         1: ifne          13
+         4: aload_1
+         5: aload_2
+         6: aload_3
+         7: invokevirtual #262                // Method com/gtnhplanner/data/provider/MobDropsProvider$Choice.ref:()Lcodechicken/nei/recipe/RecipeHandlerRef;
+        10: invokevirtual #261                // Method com/gtnhplanner/ui/BoardSession.swapRecipe:(Lcom/gtnhplanner/data/flowchart/Node;Lcodechicken/nei/recipe/RecipeHandlerRef;)V
+        13: return
+
+  private static java.lang.String jvmdowngrader$concat$mobs$1(java.lang.String);
+    Code:
+         0: new           #264                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #265                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #269                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #271                // String  health
+        14: invokevirtual #269                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #274                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+
+  private static java.lang.String jvmdowngrader$concat$crops$1(int);
+    Code:
+         0: new           #264                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #265                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #276                // String Tier
+        10: invokevirtual #269                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: iload_0
+        14: invokevirtual #279                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+        17: invokevirtual #274                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+}

@@ -1,0 +1,1229 @@
+{
+ "com/gtnhplanner/library/PlanExport.class": [
+  "Pick a crop to start producing.",
+  "Wire any port to this and it adopts that resource."
+ ],
+ "com/gtnhplanner/library/ReportText.class": [
+  "A detailed walkthrough of the error"
+ ],
+ "com/gtnhplanner/library/Account.class": [
+  "GTNH Planner: your library sign-in (a session, never your password). Delete to sign out."
+ ],
+ "com/gtnhplanner/library/PlanImage.class": [
+  "Invalid PNG chunk.",
+  "Invalid PNG file.",
+  "PNG chunk IEND not found."
+ ],
+ "com/gtnhplanner/client/CrashReports.class": [
+  "A detailed walkthrough of the error",
+  "Could not read the crash notes",
+  "Could not read the crash reports",
+  "Could not write the crash notes",
+  "The game crashed"
+ ],
+ "com/gtnhplanner/client/WebsiteInbox.class": [
+  "Add it to your plans and open it",
+  "Could not open the plan the website sent",
+  "Leave it",
+  "Open in the mod: listening on 127.0.0.1:{}",
+  "Open in the mod: ports {}-{} are all taken, so the website cannot send plans to this game",
+  "That plan could not be read",
+  "That plan is gone: send it again",
+  "The website sent the plan "
+ ],
+ "com/gtnhplanner/client/ChatShare.class": [
+  " shared the plan ",
+  "Click to open it in your planner",
+  "Could not read a plan shared in chat",
+  "Join a world to share a plan in chat",
+  "That plan could not be read",
+  "That plan is gone: ask for it again",
+  "This NEI can't pass plans through chat",
+  "This plan is too big for chat: copy its code instead",
+  "This server can't pass plans through chat",
+  "[compat] this NEI cannot link items in chat"
+ ],
+ "com/gtnhplanner/client/OpenPlanCommand.class": [
+  "That plan has not arrived yet: open Plans in a moment",
+  "That plan is gone"
+ ],
+ "com/gtnhplanner/client/ImportCommand.class": [
+  "That plan is gone: ask for it again"
+ ],
+ "com/gtnhplanner/client/Browser.class": [
+  "Could not open the browser"
+ ],
+ "com/gtnhplanner/power/FluidTank.class": [
+  "Empties cells into their fluid, or fills them, free and instant. Wire a cell or a fluid to it."
+ ],
+ "com/gtnhplanner/power/CropFarm.class": [
+  "Crops planted and harvested. Pick the crop on the card."
+ ],
+ "com/gtnhplanner/machines/BacterialVat.class": [
+  "The scaled output does not fit in the output hatch at this fill: void protection holds the vat."
+ ],
+ "com/gtnhplanner/machines/web/Hile.class": [
+  "Allows one multi-amp energy hatch instead of regular energy hatches."
+ ],
+ "com/gtnhplanner/machines/web/PowerReport.class": [
+  "Fusion startup metadata is unavailable for this recipe.",
+  "Machine casing voltage is too low for this recipe. Select a higher machine casing; UHV casings remove the limit."
+ ],
+ "com/gtnhplanner/machines/web/ExtremeEntityCrusher.class": [
+  "Damaged and enchanted drops are thrown away.",
+  "Damaged and enchanted drops come out with the rest.",
+  "Shift-screwdriver: no infernal spawns, except mobs that are always infernal.",
+  "The weapon's Looting level, capped at 4.",
+  "The weapon's attack damage, plus 1.25 per level of Sharpness. The spikes add 9 on their own."
+ ],
+ "com/gtnhplanner/machines/web/MachineTableEntries.class": [
+  "An infernal kill also drops one random enchanted item, which is not listed.",
+  "Assumes a matching glass tier.",
+  "Assumes fully ramped up. Coolant consumption is not counted.",
+  "Assumes fully ramped up; pyrotheum only speeds the ramp.",
+  "Assumes max speed.",
+  "Beam energy is not modelled.",
+  "Blazing pyrotheum is not counted.",
+  "Distillery mode: 512 parallels at 1 or 2 slices, 768 at 3 or 4, 1024 at the full 5. Tower mode has 256 parallels at any height.",
+  "Eternal coils are needed for more than 15 slices.",
+  "Parallels also depend on stability, which is not modelled.",
+  "Precise mode. Unit casings unlock recipes, not extra parallels or speed. Requires EV+ glass; UHV machine casings remove the voltage cap.",
+  "Rubber cost discounts are not counted.",
+  "This precise recipe requires a higher unit casing tier."
+ ],
+ "com/gtnhplanner/machines/web/PreciseAssembler.class": [
+  "UHV machine casings remove the casing voltage limit. Energy hatches still determine supplied voltage and amps."
+ ],
+ "com/gtnhplanner/ui/SparePopup.class": [
+  "or put a drawer here"
+ ],
+ "com/gtnhplanner/ui/BoardSession.class": [
+  " allows at most ",
+  " can't all be met at once: unpin one",
+  " copy",
+  " drawer's rate does nothing: the ports it's on are wired",
+  " target, because another of its outputs needs more",
+  "' in chat",
+  "' in your browser",
+  "' to the clipboard",
+  ", but the plan ",
+  ", but the plan can only ",
+  ", more than its ",
+  "Card for {} failed",
+  "Copied the link to '",
+  "Could not copy '{}'",
+  "Could not save the plan file",
+  "Could not snapshot the plan for solving",
+  "Could not write the plan into its picture",
+  "Could not write the plan out",
+  "Couldn't save the plan file",
+  "Couldn't write the plan out",
+  "Leave '",
+  "Leave it",
+  "Made a copy of '",
+  "Paste plan failed",
+  "Plan ",
+  "Shared machine",
+  "Solve failed",
+  "Some machines can't run with these rates and pinned counts",
+  "Task board ",
+  "That card is gone",
+  "That plan could not be copied",
+  "That plan is gone",
+  "That plan is on its way: try again in a moment",
+  "That task is gone",
+  "The clipboard does not hold a plan link or code",
+  "The clipboard is empty: copy a plan link or code first",
+  "The pinned counts on ",
+  "The planner couldn't solve this plan (the details are in the log)",
+  "There's no way to meet all these rates and pinned counts: change a rate or unpin a count",
+  "This plan is too big for a link. Use Export plan file",
+  "Your saved choice no longer fits this plan, so the planner's own answer is shown",
+  "[solve] no answer: {}"
+ ],
+ "com/gtnhplanner/ui/PlannerSettings.class": [
+  "Could not read {}",
+  "Could not write {}"
+ ],
+ "com/gtnhplanner/ui/BoardScreen.class": [
+  ", in front of the ",
+  "Drag to a machine's input",
+  "Drag to a machine's output",
+  "Wheel",
+  "Zoom",
+  "sign in"
+ ],
+ "com/gtnhplanner/ui/TourOffer.class": [
+  "A quick tour shows you around",
+  "in about three minutes."
+ ],
+ "com/gtnhplanner/ui/NoticeBar.class": [
+  " more"
+ ],
+ "com/gtnhplanner/ui/SelectionBar.class": [
+  " into one machine"
+ ],
+ "com/gtnhplanner/ui/Loops.class": [
+  " each other in a downward spiral.",
+  " itself in a downward spiral.",
+  "These machines ",
+  "This machine "
+ ],
+ "com/gtnhplanner/ui/RailHandle.class": [
+  "Default (double-click)"
+ ],
+ "com/gtnhplanner/ui/OverviewRail.class": [
+  " L/s steam ",
+  "<rail word -> ReasonWords>",
+  "<rail separator -> ：>"
+ ],
+ "com/gtnhplanner/ui/library/AccountForms$SignIn.class": [
+  "3-24 letters, digits, - or _; password 6+",
+  "Create account",
+  "Create an account",
+  "Creating...",
+  "Have an account? Sign in",
+  "No account yet? Create one",
+  "Signing in...",
+  "To share plans and edit your posts",
+  "To share plans with other players",
+  "Type your username and password"
+ ],
+ "com/gtnhplanner/ui/library/AccountForms$Post.class": [
+  ", for everyone to find",
+  "? Sign out",
+  "Add a recipe first: Community takes no empty plans",
+  "Everyone can find it in Community",
+  "Give it a title",
+  "Post to Community",
+  "Publish it as a new one instead",
+  "Publishing...",
+  "Update post",
+  "Update your post",
+  "Updating...",
+  "With the plan as it is now; its votes stay"
+ ],
+ "com/gtnhplanner/ui/library/LibraryView.class": [
+  "' from Community: ",
+  "' out of Community",
+  "Library: could not keep the download"
+ ],
+ "com/gtnhplanner/ui/library/AccountForms.class": [
+  "Post a new copy to Community...",
+  "Signed out of ",
+  "Update in Community...",
+  "a post of its own",
+  "for other players",
+  "with the plan as it is"
+ ],
+ "com/gtnhplanner/ui/library/AccountForms$Edit.class": [
+  "Edit your post",
+  "Give it a title",
+  "Its plan, votes and comments stay"
+ ],
+ "com/gtnhplanner/ui/library/AccountForms$FaceForm.class": [
+  "A line about it (optional)",
+  "ICON AND TITLE",
+  "Nothing to pick: the plan has no items or fluids yet"
+ ],
+ "com/gtnhplanner/ui/popup/UpdateOffer.class": [
+  "Open the release page",
+  "The new jar is on its release page."
+ ],
+ "com/gtnhplanner/ui/popup/ScreenshotPanel.class": [
+  "%,d x %,d pixels",
+  "Copied: paste it anywhere",
+  "Couldn't copy it: ",
+  "Couldn't save it: ",
+  "Inputs and outputs",
+  "Saved the picture in screenshots: ",
+  "Taking the picture..."
+ ],
+ "com/gtnhplanner/ui/popup/IncomingOffer.class": [
+  "Open in the mod: {}",
+  "Open the plan from the website?"
+ ],
+ "com/gtnhplanner/ui/popup/PlanFileMenu.class": [
+  "Could not open the plan file {}",
+  "No plan files yet. Export a plan or save a screenshot of one",
+  "Open plan file",
+  "That plan file could not be opened"
+ ],
+ "com/gtnhplanner/ui/popup/SharePanel.class": [
+  "FIND AN ACCOUNT",
+  "IN THIS GAME",
+  "No one by that name",
+  "Nobody else here is signed in",
+  "Only the owner can add people",
+  "People you add can edit it",
+  "People you add can edit this plan with you",
+  "Plan together",
+  "Searching...",
+  "Sharing: a call failed",
+  "Sign in to share",
+  "That did not work",
+  "The plan is still being made in your account",
+  "Too many tries so wait a moment",
+  "Type a name",
+  "WHO CAN EDIT",
+  "Your account could not be reached",
+  "the site answered"
+ ],
+ "com/gtnhplanner/ui/popup/CrashOffer.class": [
+  "Send a report",
+  "Send the crash report so it can be fixed?",
+  "The game crashed last time"
+ ],
+ "com/gtnhplanner/ui/task/TaskPanel$Page.class": [
+  "Add a quest",
+  "Add a screenshot",
+  "Add machines from a card's pin button.",
+  "Add my location",
+  "Delete task",
+  "No comments yet.",
+  "No one yet.",
+  "Nothing on it yet.",
+  "Nothing waits on it.",
+  "Sign in to assign",
+  "Unassign me"
+ ],
+ "com/gtnhplanner/ui/task/TaskQuests.class": [
+  "The quest book would not open"
+ ],
+ "com/gtnhplanner/ui/task/TaskBoardView.class": [
+  "Add a task to ",
+  "Add a task to To do",
+  "Delete task",
+  "No tasks yet.",
+  "Or add a card from its pin button.",
+  "Press + to add one.",
+  "Show the tasks as chains",
+  "Show the tasks in columns",
+  "What each task waits on, left to right"
+ ],
+ "com/gtnhplanner/ui/task/TaskPanel.class": [
+  "Add a quest from your quest book",
+  "Add a screenshot of the world",
+  "Add a task it waits on",
+  "Add the spot you stand on",
+  "Add your comment",
+  "Change the words",
+  "Choose who is on it",
+  "Click a quest in the book to add it",
+  "Copy where it is",
+  "Delete task",
+  "Delete this task with its things and comments",
+  "Delete your comment",
+  "How pressing it is",
+  "It waits on this no more",
+  "It waits on this task",
+  "Its x y z, to paste in the game",
+  "Mark not done",
+  "Move it to another column",
+  "Name this spot",
+  "Name this task",
+  "Not done after all",
+  "Open in the quest book",
+  "Open it in the quest book",
+  "Put yourself on it or take yourself off",
+  "See it big",
+  "Show in the world",
+  "Show it in the world",
+  "Show it on its plan",
+  "Show on its plan",
+  "Show where it is",
+  "Sign in to your account",
+  "Take it off the task",
+  "That quest is not in this quest book",
+  "That spot is in another world",
+  "That task already waits on this one.",
+  "The planner closes and a beam marks the spot",
+  "The planner steps aside for the shot and comes back",
+  "There is no other task to wait on.",
+  "There is no quest book in this game",
+  "This task waits on it",
+  "Tick it off",
+  "Who is on it",
+  "Write a comment",
+  "waits on this"
+ ],
+ "com/gtnhplanner/ui/task/TaskThings.class": [
+  "Dimension ",
+  "Done in your quest book",
+  "Its card is gone from ",
+  "Its plan is gone",
+  "No quest book in this game",
+  "Not done yet",
+  "Not in this quest book",
+  "in another world",
+  "placed in another dimension",
+  "placed in the world",
+  "where you stand"
+ ],
+ "com/gtnhplanner/ui/task/TaskActions.class": [
+  " more",
+  "Which task board",
+  "in To do"
+ ],
+ "com/gtnhplanner/ui/task/PictureView.class": [
+  ". The full shot is on the computer that took it",
+  "Click to close"
+ ],
+ "com/gtnhplanner/ui/task/TaskPictures.class": [
+  "Could not make a task screenshot's thumbnail",
+  "Could not read the screen for a task's screenshot",
+  "Could not save a task's screenshot",
+  "no JPEG writer"
+ ],
+ "com/gtnhplanner/ui/task/TaskLook.class": [
+  "under a day"
+ ],
+ "com/gtnhplanner/ui/task/TaskChainView.class": [
+  "Fold the list away",
+  "No task waits on another yet",
+  "No tasks yet.",
+  "Open a task and add what it waits on to link it.",
+  "Press New task to add one.",
+  "Show every task",
+  "Show it on the map",
+  "Show the list of tasks"
+ ],
+ "com/gtnhplanner/ui/quest/QuestBook.class": [
+  " in the quest book",
+  "Click a quest to add it to your task. Esc goes back.",
+  "Could not ",
+  "follow the quest book",
+  "let locked quests be picked",
+  "open a quest",
+  "open the quest book",
+  "read a quest",
+  "read the quest clicked"
+ ],
+ "com/gtnhplanner/ui/gt/MultiblockPictures.class": [
+  "Multiblock structure pictures disabled: incompatible BlockRenderer6343/StructureLib",
+  "No structure picture for GregTech machine {}: building it failed",
+  "No structure picture for GregTech machine {}: texture upload failed",
+  "No structure picture for GregTech machine {}: {}"
+ ],
+ "com/gtnhplanner/ui/gt/GhostMeshes.class": [
+  "Multiblock ghosts cannot be kept as vertex buffers; drawing them block by block",
+  "the block renderer drew past the capturing tessellator"
+ ],
+ "com/gtnhplanner/ui/gt/StructureGhosts.class": [
+  "Could not draw a multiblock ghost",
+  "Could not ghost multiblock {}"
+ ],
+ "com/gtnhplanner/ui/gt/MultiblockRenderer.class": [
+  "not a multiblock",
+  "the controller did not place",
+  "the framebuffer bind did not take",
+  "the framebuffer is incomplete: 0x",
+  "the placed controller is not constructable"
+ ],
+ "com/gtnhplanner/ui/gt/GtCoils.class": [
+  " Coil Block",
+  "GregTech coils unavailable"
+ ],
+ "com/gtnhplanner/ui/note/NoteCard.class": [
+  "Thickness..."
+ ],
+ "com/gtnhplanner/ui/card/MachinePicks.class": [
+  "Could not read {}",
+  "Could not write {}",
+  "GTNH Planner: the machine last picked for each NEI recipe tab"
+ ],
+ "com/gtnhplanner/ui/card/SettingControls.class": [
+  "Upgrade slots"
+ ],
+ "com/gtnhplanner/ui/card/SettingMemory.class": [
+  "Could not read {}",
+  "Could not write {}"
+ ],
+ "com/gtnhplanner/ui/card/RecipePicks.class": [
+  "Always infernal",
+  "CROPS TO PLANT",
+  "MOB IN THE SPAWNER",
+  "No crops in this game",
+  "No mobs in this game"
+ ],
+ "com/gtnhplanner/ui/card/RecipeCard.class": [
+  " Coil Block",
+  "Crop Manager",
+  "Crop Managers",
+  "Fluid Tank",
+  "Industrial Farms",
+  "feeds an input",
+  "takes an output"
+ ],
+ "com/gtnhplanner/ui/card/StructureArt.class": [
+  "Could not read the structure picture {}"
+ ],
+ "com/gtnhplanner/ui/card/CardFace.class": [
+  " The ",
+  " drawer's rate holds it back.",
+  " has nowhere to go",
+  " is full.",
+  " running",
+  "All ",
+  "An input is short.",
+  "An output has nowhere to go.",
+  "CLOG LOCK",
+  "DEAD LOOP",
+  "Exactly ",
+  "FORCED IN",
+  "None running",
+  "Nothing uses what it makes.",
+  "Runs at its dial.",
+  "Runs exactly this many. A gap shows as a forced flow.",
+  "This loop clogs itself to a stop. A drawer for this output frees it.",
+  "This loop starves itself to a stop. Bring this input in from outside.",
+  "a card",
+  "an output backs up",
+  "crop planted",
+  "crops planted",
+  "held back",
+  "nothing takes ",
+  "nothing takes it",
+  "nowhere for ",
+  "short of ",
+  "short of an input",
+  "the line wants ",
+  "the line wants more",
+  "to keep all ",
+  "to keep it running",
+  "wants ",
+  "<footer word -> ReasonWords>"
+ ],
+ "com/gtnhplanner/ui/canvas/BoardCanvas.class": [
+  "[arrange] chose the {} layout, {} points"
+ ],
+ "com/gtnhplanner/ui/canvas/PlanPicture$Ticker.class": [
+  "Could not take a picture of the plan",
+  "The plan is too big for a picture"
+ ],
+ "com/gtnhplanner/ui/canvas/PlanPicture$Footer.class": [
+  "Nothing comes in",
+  "Nothing goes out"
+ ],
+ "com/gtnhplanner/ui/canvas/PlanPicture.class": [
+  "Could not copy the picture of the plan",
+  "Could not save the picture of the plan",
+  "There is nothing on the board yet",
+  "could not make ",
+  "the framebuffer bind did not take",
+  "the framebuffer is incomplete: 0x"
+ ],
+ "com/gtnhplanner/ui/canvas/WireLayer.class": [
+  "[wires] routed {} of {} wires in {} ms",
+  "[wires] routing failed"
+ ],
+ "com/gtnhplanner/ui/tutorial/Director.class": [
+  "[tutorial] a step failed",
+  "[tutorial] could not pick the creative inventory's tab",
+  "[tutorial] step {}: {}"
+ ],
+ "com/gtnhplanner/ui/tutorial/Tutorial.class": [
+  "[tutorial] could not put everything back",
+  "[tutorial] could not start",
+  "[tutorial] drawing failed",
+  "[tutorial] started",
+  "[tutorial] stopped"
+ ],
+ "com/gtnhplanner/ui/tutorial/VirtualInput.class": [
+  "[tutorial] drag failed",
+  "[tutorial] key failed",
+  "[tutorial] press failed",
+  "[tutorial] release failed",
+  "[tutorial] scroll failed"
+ ],
+ "com/gtnhplanner/ui/tutorial/Starts.class": [
+  "The tour's plans at the start of each beat; written by call 'tutorial?export=1'.",
+  "[tutorial] could not read the beats' starts"
+ ],
+ "com/gtnhplanner/ui/tutorial/Rebuild.class": [
+  "Void it (trash)"
+ ],
+ "com/gtnhplanner/ui/tutorial/Steps$1.class": [
+  "a target never showed"
+ ],
+ "com/gtnhplanner/ui/tutorial/Steps$7.class": [
+  "nowhere to type"
+ ],
+ "com/gtnhplanner/ui/tutorial/Film.class": [
+  "[film] no polyethylene"
+ ],
+ "com/gtnhplanner/ui/tutorial/Script.class": [
+  "*Add to a task* puts machines on a task board, with how many to build.",
+  "*Arrange* untangles the plan, and *Fit* brings all of it into view.",
+  "*Community* is where people post their plans. You can browse them here.",
+  "*Plans* has all your plans, and the ones people shared with you.",
+  "*Right-click* an output to find *what uses it*.",
+  "*Undo* and *redo* are up here.",
+  "A *task* holds notes, a checklist, comments and who is on it. Drag it across the columns as the work goes.",
+  "Add as many recipes to a plan as you like.",
+  "Annotations are possible with *sticky notes*. Right-click anywhere to make one.",
+  "Bottom right",
+  "Click an input to find *what makes it*. A recipe added from there comes in *already wired*.",
+  "Drag an *input* or an *output* to make it a *drawer*.",
+  "Electrolyzer pinned *exactly* high, mixer pinned *exactly* low: more oxygen is made than used. The excess leaves the plan as a *forced output*.",
+  "Here's how you make a *new plan*.",
+  "Hold *Shift* to select more than one. Then you can *merge* machines, to run two recipes on one machine.",
+  "Hydrogen comes from the electrolyzers by the door.",
+  "Keep it (product)",
+  "Or bring one in from *NEI*.",
+  "Or pin an *input*.",
+  "Or pin the *machine count*.",
+  "Pin to the screen",
+  "Show the minimap",
+  "Show the pin list",
+  "Sign in and your plans save as you edit, on any computer. *Share* invites someone to build the plan with you, live.",
+  "The arrow keys move it",
+  "These buttons change *the way numbers are shown*.",
+  "This button *adds a recipe to a plan*.",
+  "This is a *recipe in a plan*. It does nothing yet: nothing has told it how much to make.",
+  "This key's menu also makes a product drawer *trash*: it voids what comes in, and leaves your outputs.",
+  "Void it (trash)",
+  "You can *clone* machines.",
+  "You can *pin a number* and it calculates the other numbers.",
+  "{K} *W A S D* or the *arrow keys* to pan.\n{K} *Page Up* and *Page Down*, or *+* and *-*, to zoom.\nTry it, then press next.",
+  "{M} *Middle mouse* to pan.\n{W} *Scroll* to zoom.\n{L} *Left click* to pan, or drag things around.\nTry it, then press next.",
+  "{b:Blue} is always something coming into your plan, and {o:Orange} is always something leaving it. Nothing else is shown in those colours."
+ ],
+ "com/gtnhplanner/ui/tutorial/Tutorial$Events.class": [
+  "[tutorial] stopped by an error"
+ ],
+ "com/gtnhplanner/ui/tutorial/Steps.class": [
+  "[tutorial] a step failed"
+ ],
+ "com/gtnhplanner/ui/theme/IconShadows$Ticker.class": [
+  "Icon shadows disabled: rendering the icons offscreen failed"
+ ],
+ "com/gtnhplanner/ui/world/LinkPicker.class": [
+  " at ",
+  " to ",
+  " x ",
+  ". Taken from ",
+  "Click a block face to place it there. ",
+  "Click for the next one. ",
+  "Move ",
+  "Moved ",
+  "One is placed there already",
+  "Placed "
+ ],
+ "com/gtnhplanner/ui/world/Minimap.class": [
+  "Changed: open the planner to update",
+  "Open the planner once",
+  "to see your plan here"
+ ],
+ "com/gtnhplanner/ui/world/PlacementKeys.class": [
+  "A machine is there already",
+  "Focus",
+  "Focus: off",
+  "Focus: on",
+  "Hide",
+  "Labels",
+  "Labels: off",
+  "Labels: on",
+  "Pick up",
+  "Remove",
+  "Removed from the world",
+  "Rotate"
+ ],
+ "com/gtnhplanner/ui/world/PlannerKeys.class": [
+  "(none)",
+  "Task locations: ",
+  "The game's key table is out of reach: the world keys take their keys"
+ ],
+ "com/gtnhplanner/ui/world/WorldView.class": [
+  " m",
+  "Its blocks are in another dimension",
+  "Machine",
+  "That spot is in ",
+  "That spot is in another dimension"
+ ],
+ "com/gtnhplanner/ui/world/LinkTarget.class": [
+  " from the world",
+  " here",
+  ". Taken from ",
+  "Placed ",
+  "Removed "
+ ],
+ "META-INF/versions/25/com/gtnhplanner/library/PlanExport.class": [
+  "Pick a crop to start producing.",
+  "Wire any port to this and it adopts that resource."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/library/ReportText.class": [
+  "A detailed walkthrough of the error"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/library/Account.class": [
+  "GTNH Planner: your library sign-in (a session, never your password). Delete to sign out."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/library/PlanImage.class": [
+  "Invalid PNG chunk.",
+  "Invalid PNG file.",
+  "PNG chunk IEND not found."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/CrashReports.class": [
+  "A detailed walkthrough of the error",
+  "Could not read the crash notes",
+  "Could not read the crash reports",
+  "Could not write the crash notes",
+  "The game crashed"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/WebsiteInbox.class": [
+  "Add it to your plans and open it",
+  "Could not open the plan the website sent",
+  "Leave it",
+  "Open in the mod: listening on 127.0.0.1:{}",
+  "Open in the mod: ports {}-{} are all taken, so the website cannot send plans to this game",
+  "That plan could not be read",
+  "That plan is gone: send it again",
+  "The website sent the plan "
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/ChatShare.class": [
+  "Click to open it in your planner",
+  "Could not read a plan shared in chat",
+  "Join a world to share a plan in chat",
+  "That plan could not be read",
+  "That plan is gone: ask for it again",
+  "This NEI can't pass plans through chat",
+  "This plan is too big for chat: copy its code instead",
+  "This server can't pass plans through chat",
+  "[compat] this NEI cannot link items in chat"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/OpenPlanCommand.class": [
+  "That plan has not arrived yet: open Plans in a moment",
+  "That plan is gone"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/ImportCommand.class": [
+  "That plan is gone: ask for it again"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/client/Browser.class": [
+  "Could not open the browser"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/power/FluidTank.class": [
+  "Empties cells into their fluid, or fills them, free and instant. Wire a cell or a fluid to it."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/power/CropFarm.class": [
+  "Crops planted and harvested. Pick the crop on the card."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/BacterialVat.class": [
+  "The scaled output does not fit in the output hatch at this fill: void protection holds the vat."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/web/Hile.class": [
+  "Allows one multi-amp energy hatch instead of regular energy hatches."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/web/PowerReport.class": [
+  "Fusion startup metadata is unavailable for this recipe.",
+  "Machine casing voltage is too low for this recipe. Select a higher machine casing; UHV casings remove the limit."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/web/ExtremeEntityCrusher.class": [
+  "Damaged and enchanted drops are thrown away.",
+  "Damaged and enchanted drops come out with the rest.",
+  "Shift-screwdriver: no infernal spawns, except mobs that are always infernal.",
+  "The weapon's Looting level, capped at 4.",
+  "The weapon's attack damage, plus 1.25 per level of Sharpness. The spikes add 9 on their own."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/web/MachineTableEntries.class": [
+  "An infernal kill also drops one random enchanted item, which is not listed.",
+  "Assumes a matching glass tier.",
+  "Assumes fully ramped up. Coolant consumption is not counted.",
+  "Assumes fully ramped up; pyrotheum only speeds the ramp.",
+  "Assumes max speed.",
+  "Beam energy is not modelled.",
+  "Blazing pyrotheum is not counted.",
+  "Distillery mode: 512 parallels at 1 or 2 slices, 768 at 3 or 4, 1024 at the full 5. Tower mode has 256 parallels at any height.",
+  "Eternal coils are needed for more than 15 slices.",
+  "Parallels also depend on stability, which is not modelled.",
+  "Precise mode. Unit casings unlock recipes, not extra parallels or speed. Requires EV+ glass; UHV machine casings remove the voltage cap.",
+  "Rubber cost discounts are not counted.",
+  "This precise recipe requires a higher unit casing tier."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/machines/web/PreciseAssembler.class": [
+  "UHV machine casings remove the casing voltage limit. Energy hatches still determine supplied voltage and amps."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/BoardSession.class": [
+  "Card for {} failed",
+  "Could not copy '{}'",
+  "Could not save the plan file",
+  "Could not snapshot the plan for solving",
+  "Could not write the plan into its picture",
+  "Could not write the plan out",
+  "Couldn't save the plan file",
+  "Couldn't write the plan out",
+  "Leave it",
+  "Paste plan failed",
+  "Shared machine",
+  "Solve failed",
+  "Some machines can't run with these rates and pinned counts",
+  "That card is gone",
+  "That plan could not be copied",
+  "That plan is gone",
+  "That plan is on its way: try again in a moment",
+  "That task is gone",
+  "The clipboard does not hold a plan link or code",
+  "The clipboard is empty: copy a plan link or code first",
+  "The planner couldn't solve this plan (the details are in the log)",
+  "There's no way to meet all these rates and pinned counts: change a rate or unpin a count",
+  "This plan is too big for a link. Use Export plan file",
+  "Your saved choice no longer fits this plan, so the planner's own answer is shown",
+  "[solve] no answer: {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/PlannerSettings.class": [
+  "Could not read {}",
+  "Could not write {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/BoardScreen.class": [
+  "Drag to a machine's input",
+  "Drag to a machine's output",
+  "Wheel",
+  "Zoom",
+  "sign in"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/OverviewRail.class": [
+  "§7\u0001. \u0001",
+  "<rail word -> ReasonWords>"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/AccountForms$SignIn.class": [
+  "3-24 letters, digits, - or _; password 6+",
+  "Create account",
+  "Create an account",
+  "Creating...",
+  "Have an account? Sign in",
+  "No account yet? Create one",
+  "Signing in...",
+  "To share plans and edit your posts",
+  "To share plans with other players",
+  "Type your username and password"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/AccountForms$Post.class": [
+  "Add a recipe first: Community takes no empty plans",
+  "Everyone can find it in Community",
+  "Give it a title",
+  "Post to Community",
+  "Publish it as a new one instead",
+  "Publishing...",
+  "Update post",
+  "Update your post",
+  "Updating...",
+  "With the plan as it is now; its votes stay"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/LibraryView.class": [
+  "Library: could not keep the download"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/AccountForms.class": [
+  "Post a new copy to Community...",
+  "Update in Community...",
+  "a post of its own",
+  "for other players",
+  "with the plan as it is"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/AccountForms$Edit.class": [
+  "Edit your post",
+  "Give it a title",
+  "Its plan, votes and comments stay"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/library/AccountForms$FaceForm.class": [
+  "A line about it (optional)",
+  "ICON AND TITLE",
+  "Nothing to pick: the plan has no items or fluids yet"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/UpdateOffer.class": [
+  "Open the release page",
+  "The new jar is on its release page."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/ScreenshotPanel.class": [
+  "%,d x %,d pixels",
+  "Copied: paste it anywhere",
+  "Inputs and outputs",
+  "Taking the picture..."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/IncomingOffer.class": [
+  "Open in the mod: {}",
+  "Open the plan from the website?"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/PlanFileMenu.class": [
+  "Could not open the plan file {}",
+  "No plan files yet. Export a plan or save a screenshot of one",
+  "Open plan file",
+  "That plan file could not be opened"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/SharePanel.class": [
+  "FIND AN ACCOUNT",
+  "IN THIS GAME",
+  "No one by that name",
+  "Nobody else here is signed in",
+  "Only the owner can add people",
+  "People you add can edit it",
+  "People you add can edit this plan with you",
+  "Plan together",
+  "Searching...",
+  "Sharing: a call failed",
+  "Sign in to share",
+  "That did not work",
+  "The plan is still being made in your account",
+  "Too many tries so wait a moment",
+  "Type a name",
+  "WHO CAN EDIT",
+  "Your account could not be reached",
+  "the site answered"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/popup/CrashOffer.class": [
+  "Send a report",
+  "Send the crash report so it can be fixed?",
+  "The game crashed last time"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskPanel$Page.class": [
+  "Add a quest",
+  "Add a screenshot",
+  "Add machines from a card's pin button.",
+  "Add my location",
+  "Delete task",
+  "No comments yet.",
+  "No one yet.",
+  "Nothing on it yet.",
+  "Nothing waits on it.",
+  "Sign in to assign",
+  "Unassign me"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskQuests.class": [
+  "The quest book would not open"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskBoardView.class": [
+  "Add a task to To do",
+  "Delete task",
+  "No tasks yet.",
+  "Or add a card from its pin button.",
+  "Press + to add one.",
+  "Show the tasks as chains",
+  "Show the tasks in columns",
+  "What each task waits on, left to right"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskPanel.class": [
+  "Add a quest from your quest book",
+  "Add a screenshot of the world",
+  "Add a task it waits on",
+  "Add the spot you stand on",
+  "Add your comment",
+  "Change the words",
+  "Choose who is on it",
+  "Click a quest in the book to add it",
+  "Copy where it is",
+  "Delete task",
+  "Delete this task with its things and comments",
+  "Delete your comment",
+  "How pressing it is",
+  "It waits on this no more",
+  "It waits on this task",
+  "Its x y z, to paste in the game",
+  "Mark not done",
+  "Move it to another column",
+  "Name this spot",
+  "Name this task",
+  "Not done after all",
+  "Open in the quest book",
+  "Open it in the quest book",
+  "Put yourself on it or take yourself off",
+  "See it big",
+  "Show in the world",
+  "Show it in the world",
+  "Show it on its plan",
+  "Show on its plan",
+  "Show where it is",
+  "Sign in to your account",
+  "Take it off the task",
+  "That quest is not in this quest book",
+  "That spot is in another world",
+  "That task already waits on this one.",
+  "The planner closes and a beam marks the spot",
+  "The planner steps aside for the shot and comes back",
+  "There is no other task to wait on.",
+  "There is no quest book in this game",
+  "This task waits on it",
+  "Tick it off",
+  "Who is on it",
+  "Write a comment",
+  "waits on this"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskThings.class": [
+  "Done in your quest book",
+  "Its plan is gone",
+  "No quest book in this game",
+  "Not done yet",
+  "Not in this quest book",
+  "in another world",
+  "placed in another dimension",
+  "placed in the world",
+  "where you stand"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskActions.class": [
+  "Which task board",
+  "in To do"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/PictureView.class": [
+  ". The full shot is on the computer that took it",
+  "Click to close"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskPictures.class": [
+  "Could not make a task screenshot's thumbnail",
+  "Could not read the screen for a task's screenshot",
+  "Could not save a task's screenshot",
+  "no JPEG writer"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskLook.class": [
+  "under a day"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/task/TaskChainView.class": [
+  "Fold the list away",
+  "No task waits on another yet",
+  "No tasks yet.",
+  "Open a task and add what it waits on to link it.",
+  "Press New task to add one.",
+  "Show every task",
+  "Show it on the map",
+  "Show the list of tasks"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/quest/QuestBook.class": [
+  "Click a quest to add it to your task. Esc goes back.",
+  "follow the quest book",
+  "let locked quests be picked",
+  "open a quest",
+  "open the quest book",
+  "read a quest",
+  "read the quest clicked"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/gt/MultiblockPictures.class": [
+  "Multiblock structure pictures disabled: incompatible BlockRenderer6343/StructureLib",
+  "No structure picture for GregTech machine {}: building it failed",
+  "No structure picture for GregTech machine {}: texture upload failed",
+  "No structure picture for GregTech machine {}: {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/gt/GhostMeshes.class": [
+  "Multiblock ghosts cannot be kept as vertex buffers; drawing them block by block",
+  "the block renderer drew past the capturing tessellator"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/gt/StructureGhosts.class": [
+  "Could not draw a multiblock ghost",
+  "Could not ghost multiblock {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/gt/MultiblockRenderer.class": [
+  "not a multiblock",
+  "the controller did not place",
+  "the framebuffer bind did not take",
+  "the placed controller is not constructable"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/gt/GtCoils.class": [
+  " Coil Block",
+  "GregTech coils unavailable"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/note/NoteCard.class": [
+  "Thickness..."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/MachinePicks.class": [
+  "Could not read {}",
+  "Could not write {}",
+  "GTNH Planner: the machine last picked for each NEI recipe tab"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/SettingControls.class": [
+  "Upgrade slots"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/SettingMemory.class": [
+  "Could not read {}",
+  "Could not write {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/RecipePicks.class": [
+  "Always infernal",
+  "CROPS TO PLANT",
+  "MOB IN THE SPAWNER",
+  "No crops in this game",
+  "No mobs in this game"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/RecipeCard.class": [
+  " Coil Block",
+  "Crop Manager",
+  "Crop Managers",
+  "Fluid Tank",
+  "Industrial Farms",
+  "feeds an input",
+  "takes an output"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/StructureArt.class": [
+  "Could not read the structure picture {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/card/CardFace.class": [
+  "\u0001 has nowhere to go",
+  "\u0001 of \u0001 running",
+  " The ",
+  " drawer's rate holds it back.",
+  "All \u0001 running",
+  "An input is short.",
+  "An output has nowhere to go.",
+  "CLOG LOCK",
+  "DEAD LOOP",
+  "Exactly \u0001 running",
+  "FORCED IN",
+  "None running",
+  "Nothing uses what it makes.",
+  "Runs at its dial.",
+  "Runs exactly this many. A gap shows as a forced flow.",
+  "This loop clogs itself to a stop. A drawer for this output frees it.",
+  "This loop starves itself to a stop. Bring this input in from outside.",
+  "a card",
+  "an output backs up",
+  "crop planted",
+  "crops planted",
+  "held back",
+  "nothing takes \u0001",
+  "nothing takes it",
+  "nowhere for \u0001",
+  "short of \u0001",
+  "short of an input",
+  "the line wants \u0001",
+  "the line wants more",
+  "to keep all \u0001 running",
+  "to keep it running",
+  "wants \u0001",
+  "<footer word -> ReasonWords>"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/canvas/BoardCanvas.class": [
+  "[arrange] chose the {} layout, {} points"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/canvas/PlanPicture$Ticker.class": [
+  "Could not take a picture of the plan",
+  "The plan is too big for a picture"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/canvas/PlanPicture$Footer.class": [
+  "Nothing comes in",
+  "Nothing goes out"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/canvas/PlanPicture.class": [
+  "Could not copy the picture of the plan",
+  "Could not save the picture of the plan",
+  "There is nothing on the board yet",
+  "the framebuffer bind did not take"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/canvas/WireLayer.class": [
+  "[wires] routed {} of {} wires in {} ms",
+  "[wires] routing failed"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Director.class": [
+  "[tutorial] a step failed",
+  "[tutorial] could not pick the creative inventory's tab",
+  "[tutorial] step {}: {}"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Tutorial.class": [
+  "[tutorial] could not put everything back",
+  "[tutorial] could not start",
+  "[tutorial] drawing failed",
+  "[tutorial] started",
+  "[tutorial] stopped"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Starts.class": [
+  "The tour's plans at the start of each beat; written by call 'tutorial?export=1'.",
+  "[tutorial] could not read the beats' starts"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Rebuild.class": [
+  "Void it (trash)"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Steps$1.class": [
+  "a target never showed"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Steps$7.class": [
+  "nowhere to type"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Film.class": [
+  "[film] no polyethylene"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Script.class": [
+  "*Add to a task* puts machines on a task board, with how many to build.",
+  "*Arrange* untangles the plan, and *Fit* brings all of it into view.",
+  "*Community* is where people post their plans. You can browse them here.",
+  "*Plans* has all your plans, and the ones people shared with you.",
+  "*Right-click* an output to find *what uses it*.",
+  "*Undo* and *redo* are up here.",
+  "A *task* holds notes, a checklist, comments and who is on it. Drag it across the columns as the work goes.",
+  "Add as many recipes to a plan as you like.",
+  "Annotations are possible with *sticky notes*. Right-click anywhere to make one.",
+  "Bottom right",
+  "Click an input to find *what makes it*. A recipe added from there comes in *already wired*.",
+  "Drag an *input* or an *output* to make it a *drawer*.",
+  "Electrolyzer pinned *exactly* high, mixer pinned *exactly* low: more oxygen is made than used. The excess leaves the plan as a *forced output*.",
+  "Here's how you make a *new plan*.",
+  "Hold *Shift* to select more than one. Then you can *merge* machines, to run two recipes on one machine.",
+  "Hydrogen comes from the electrolyzers by the door.",
+  "Keep it (product)",
+  "Or bring one in from *NEI*.",
+  "Or pin an *input*.",
+  "Or pin the *machine count*.",
+  "Pin to the screen",
+  "Show the minimap",
+  "Show the pin list",
+  "Sign in and your plans save as you edit, on any computer. *Share* invites someone to build the plan with you, live.",
+  "The arrow keys move it",
+  "These buttons change *the way numbers are shown*.",
+  "This button *adds a recipe to a plan*.",
+  "This is a *recipe in a plan*. It does nothing yet: nothing has told it how much to make.",
+  "This key's menu also makes a product drawer *trash*: it voids what comes in, and leaves your outputs.",
+  "Void it (trash)",
+  "You can *clone* machines.",
+  "You can *pin a number* and it calculates the other numbers.",
+  "{K} *W A S D* or the *arrow keys* to pan.\n{K} *Page Up* and *Page Down*, or *+* and *-*, to zoom.\nTry it, then press next.",
+  "{M} *Middle mouse* to pan.\n{W} *Scroll* to zoom.\n{L} *Left click* to pan, or drag things around.\nTry it, then press next.",
+  "{b:Blue} is always something coming into your plan, and {o:Orange} is always something leaving it. Nothing else is shown in those colours."
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Tutorial$Events.class": [
+  "[tutorial] stopped by an error"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/tutorial/Steps.class": [
+  "[tutorial] a step failed"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/theme/IconShadows$Ticker.class": [
+  "Icon shadows disabled: rendering the icons offscreen failed"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/LinkPicker.class": [
+  "\u0001 x \u0001 x \u0001",
+  ". Taken from \u0001",
+  "Move ",
+  "Moved \u0001 to \u0001, \u0001, \u0001",
+  "One is placed there already",
+  "Placed \u0001\u0001 at \u0001, \u0001, \u0001\u0001"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/Minimap.class": [
+  "Changed: open the planner to update",
+  "Open the planner once",
+  "to see your plan here"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/PlacementKeys.class": [
+  "A machine is there already",
+  "Focus",
+  "Focus: off",
+  "Focus: on",
+  "Hide",
+  "Labels",
+  "Labels: off",
+  "Labels: on",
+  "Pick up",
+  "Remove",
+  "Removed from the world",
+  "Rotate"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/PlannerKeys.class": [
+  "(none)",
+  "The game's key table is out of reach: the world keys take their keys"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/WorldView.class": [
+  "\u0001 m",
+  "Its blocks are in another dimension",
+  "Machine",
+  "That spot is in \u0001",
+  "That spot is in another dimension"
+ ],
+ "META-INF/versions/25/com/gtnhplanner/ui/world/LinkTarget.class": [
+  ". Taken from \u0001",
+  "Placed \u0001 here\u0001",
+  "Removed \u0001 from the world"
+ ],
+ "mcmod.info": [
+  "<description/credits>"
+ ]
+}

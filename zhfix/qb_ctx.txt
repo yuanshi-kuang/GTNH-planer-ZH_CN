@@ -1,0 +1,205 @@
+---77 94: ldc           #161                // String �Ķ���Ŀ
+        90: astore_1
+        91: aconst_null
+        92: areturn
+        93: astore_1
+        94: ldc           #161                // String �Ķ���Ŀ
+        96: aload_1
+        97: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+       100: aconst_null
+       101: areturn
+      Exception table:
+         from    to  target type
+             0    29    90   Class java/lang/IllegalArgumentException
+---156 4: ldc           #247                // String
+  private static java.lang.String strip(java.lang.String);
+    Code:
+         0: aload_0
+         1: ifnonnull     9
+         4: ldc           #247                // String
+         6: goto          20
+         9: aload_0
+        10: ldc           #249                // String ��.
+        12: ldc           #247                // String
+        14: invokevirtual #253                // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        17: invokevirtual #257                // Method java/lang/String.trim:()Ljava/lang/String;
+        20: areturn
+---159 10: ldc           #249                // String ��.
+         1: ifnonnull     9
+         4: ldc           #247                // String
+         6: goto          20
+         9: aload_0
+        10: ldc           #249                // String ��.
+        12: ldc           #247                // String
+        14: invokevirtual #253                // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        17: invokevirtual #257                // Method java/lang/String.trim:()Ljava/lang/String;
+        20: areturn
+
+  public static boolean pick(java.util.function.Consumer<java.lang.String>, java.lang.Runnable);
+    Code:
+---160 12: ldc           #247                // String
+         4: ldc           #247                // String
+         6: goto          20
+         9: aload_0
+        10: ldc           #249                // String ��.
+        12: ldc           #247                // String
+        14: invokevirtual #253                // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        17: invokevirtual #257                // Method java/lang/String.trim:()Ljava/lang/String;
+        20: areturn
+
+  public static boolean pick(java.util.function.Consumer<java.lang.String>, java.lang.Runnable);
+    Code:
+         0: invokestatic  #122                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+---211 95: ldc_w         #299                // String ��������
+        89: invokevirtual #293                // Method net/minecraft/client/Minecraft.func_147108_a:(Lnet/minecraft/client/gui/GuiScreen;)V
+        92: iconst_1
+        93: ireturn
+        94: astore_3
+        95: ldc_w         #299                // String ��������
+        98: aload_3
+        99: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+       102: getstatic     #281                // Field INSTANCE:Lcom/gtnhplanner/ui/quest/QuestBook;
+       105: invokevirtual #302                // Method end:()V
+       108: iconst_0
+       109: ireturn
+      Exception table:
+---258 69: ldc_w         #319                // String ����Ŀ
+        65: astore_2
+        66: iconst_0
+        67: ireturn
+        68: astore_2
+        69: ldc_w         #319                // String ����Ŀ
+        72: aload_2
+        73: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+        76: getstatic     #281                // Field INSTANCE:Lcom/gtnhplanner/ui/quest/QuestBook;
+        79: invokevirtual #302                // Method end:()V
+        82: iconst_0
+        83: ireturn
+      Exception table:
+---336 76: ldc_w         #333                // String �Ķ��������Ŀ
+        66: checkcast     #92                 // class java/util/UUID
+        69: putfield      #290                // Field clicked:Ljava/util/UUID;
+        72: goto          83
+        75: astore_3
+        76: ldc_w         #333                // String �Ķ��������Ŀ
+        79: aload_3
+        80: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+        83: return
+      Exception table:
+         from    to  target type
+            26    72    75   Class java/lang/RuntimeException
+            26    72    75   Class java/lang/LinkageError
+---406 132: ldc_w         #377                // String betterquesting.
+       122: ifnull        165
+       125: aload_2
+       126: invokevirtual #370                // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       129: invokevirtual #375                // Method java/lang/Class.getName:()Ljava/lang/String;
+       132: ldc_w         #377                // String betterquesting.
+       135: invokevirtual #381                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       138: ifeq          165
+       141: aload_0
+       142: getfield      #60                 // Field mode:Lcom/gtnhplanner/ui/quest/QuestBook$Mode;
+       145: getstatic     #284                // Field com/gtnhplanner/ui/quest/QuestBook$Mode.PICK:Lcom/gtnhplanner/ui/quest/QuestBook$Mode;
+       148: if_acmpne     164
+       151: getstatic     #386                // Field betterquesting/api2/client/gui/events/PEventBroadcaster.INSTANCE:Lbetterquesting/api2/client/gui/events/PEventBroadcaster;
+---432 192: ldc_w         #392                // String ����������
+       182: aload_3
+       183: invokeinterface #366,  1          // InterfaceMethod java/lang/Runnable.run:()V
+       188: goto          203
+       191: astore_2
+       192: ldc_w         #392                // String ����������
+       195: aload_2
+       196: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+       199: aload_0
+       200: invokevirtual #302                // Method end:()V
+       203: return
+      Exception table:
+         from    to  target type
+---450 3: ldc_w         #401                // String questID
+
+  private static java.util.UUID questOf(betterquesting.client.gui2.GuiQuest);
+    Code:
+         0: ldc_w         #314                // class betterquesting/client/gui2/GuiQuest
+         3: ldc_w         #401                // String questID
+         6: invokevirtual #405                // Method java/lang/Class.getDeclaredField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+         9: astore_1
+        10: aload_1
+        11: iconst_1
+        12: invokevirtual #411                // Method java/lang/reflect/Field.setAccessible:(Z)V
+        15: aload_1
+        16: aload_0
+---503 48: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        39: aload_2
+        40: getfield      #433                // Field net/minecraft/client/Minecraft.field_71440_d:I
+        43: invokespecial #436                // Method net/minecraft/client/gui/ScaledResolution."<init>":(Lnet/minecraft/client/Minecraft;II)V
+        46: astore        4
+        48: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        51: astore        5
+        53: aload_3
+        54: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        57: invokevirtual #444                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+        60: bipush        16
+        62: iadd
+        63: istore        6
+---506 54: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        46: astore        4
+        48: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        51: astore        5
+        53: aload_3
+        54: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+        57: invokevirtual #444                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+        60: bipush        16
+        62: iadd
+        63: istore        6
+        65: bipush        16
+        67: istore        7
+        69: aload         4
+---579 196: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+       187: bipush        20
+       189: ldc_w         #494                // int -267381736
+       192: invokestatic  #493                // Method net/minecraft/client/gui/Gui.func_73734_a:(IIIII)V
+       195: aload_3
+       196: ldc_w         #438                // String �����Ŀ����ӵ�����Esc ���ء�
+       199: iload         8
+       201: bipush        8
+       203: iadd
+       204: bipush        8
+       206: iconst_m1
+       207: invokevirtual #498                // Method net/minecraft/client/gui/FontRenderer.func_78261_a:(Ljava/lang/String;III)I
+       210: pop
+---614 42: ldc_w         #528                // String ����ѡ��δ������Ŀ
+        32: invokevirtual #522                // Method betterquesting/client/gui2/GuiQuestLines.getChildren:()Ljava/util/List;
+        35: invokestatic  #526                // Method enable:(Ljava/util/List;)V
+        38: goto          49
+        41: astore_3
+        42: ldc_w         #528                // String ����ѡ��δ������Ŀ
+        45: aload_3
+        46: invokestatic  #165                // Method warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+        49: return
+      Exception table:
+         from    to  target type
+            31    38    41   Class java/lang/RuntimeException
+            31    38    41   Class java/lang/LinkageError
+---687 7: ldc_w         #572                // String �޷�
+    Code:
+         0: new           #569                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #570                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #572                // String �޷�
+        10: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #578                // String  ����������
+        20: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #579                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+---691 17: ldc_w         #578                // String  ����������
+         7: ldc_w         #572                // String �޷�
+        10: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: ldc_w         #578                // String  ����������
+        20: invokevirtual #576                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #579                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+}

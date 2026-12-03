@@ -1,0 +1,698 @@
+﻿Compiled from "NoticeBar.java"
+final class com.gtnhplanner.ui.NoticeBar extends com.cleanroommc.modularui.widget.Widget<com.gtnhplanner.ui.NoticeBar> implements com.cleanroommc.modularui.api.widget.Interactable {
+  static final int ROW = 14;
+
+  static final int MAX_ROWS = 4;
+
+  private static final int LINE = 10;
+
+  private static final int LEFT = 7;
+
+  private static final int CHIP_PAD = 3;
+
+  private static final int FILL = -15197665;
+
+  private static final int CHIP_INK = -15198947;
+
+  private final java.util.Map<java.lang.String, java.lang.Integer> turns;
+
+  private final com.gtnhplanner.ui.BoardSession session;
+
+  private final com.gtnhplanner.ui.canvas.BoardCanvas canvas;
+
+  private int shownHeight;
+
+  com.gtnhplanner.ui.NoticeBar(com.gtnhplanner.ui.BoardSession, com.gtnhplanner.ui.canvas.BoardCanvas);
+    Code:
+         0: aload_0
+         1: invokespecial #54                 // Method com/cleanroommc/modularui/widget/Widget."<init>":()V
+         4: aload_0
+         5: new           #56                 // class java/util/HashMap
+         8: dup
+         9: invokespecial #57                 // Method java/util/HashMap."<init>":()V
+        12: putfield      #59                 // Field turns:Ljava/util/Map;
+        15: aload_0
+        16: iconst_m1
+        17: putfield      #61                 // Field shownHeight:I
+        20: aload_0
+        21: aload_1
+        22: putfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+        25: aload_0
+        26: aload_2
+        27: putfield      #65                 // Field canvas:Lcom/gtnhplanner/ui/canvas/BoardCanvas;
+        30: aload_0
+        31: iconst_0
+        32: invokevirtual #69                 // Method height:(I)Lcom/cleanroommc/modularui/api/widget/IPositioned;
+        35: pop
+        36: return
+
+  private int localX();
+    Code:
+         0: aload_0
+         1: invokevirtual #77                 // Method getContext:()Lcom/cleanroommc/modularui/screen/viewport/ModularGuiContext;
+         4: invokevirtual #82                 // Method com/cleanroommc/modularui/screen/viewport/ModularGuiContext.getAbsMouseX:()I
+         7: aload_0
+         8: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+        11: getfield      #91                 // Field com/cleanroommc/modularui/widget/sizer/Area.x:I
+        14: isub
+        15: ireturn
+
+  private int localY();
+    Code:
+         0: aload_0
+         1: invokevirtual #77                 // Method getContext:()Lcom/cleanroommc/modularui/screen/viewport/ModularGuiContext;
+         4: invokevirtual #95                 // Method com/cleanroommc/modularui/screen/viewport/ModularGuiContext.getAbsMouseY:()I
+         7: aload_0
+         8: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+        11: getfield      #98                 // Field com/cleanroommc/modularui/widget/sizer/Area.y:I
+        14: isub
+        15: ireturn
+
+  private com.gtnhplanner.ui.NoticeRow row(com.gtnhplanner.ui.Notice);
+    Code:
+         0: aload_1
+         1: aload_0
+         2: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+         5: getfield      #103                // Field com/cleanroommc/modularui/widget/sizer/Area.width:I
+         8: invokedynamic #123,  0            // InvokeDynamic #0:applyAsInt:()Ljava/util/function/ToIntFunction;
+        13: invokestatic  #129                // Method com/gtnhplanner/ui/NoticeRow.of:(Lcom/gtnhplanner/ui/Notice;ILjava/util/function/ToIntFunction;)Lcom/gtnhplanner/ui/NoticeRow;
+        16: areturn
+
+  private int totalHeight();
+    Code:
+         0: aload_0
+         1: getfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+         4: invokevirtual #138                // Method com/gtnhplanner/ui/BoardSession.notices:()Ljava/util/List;
+         7: astore_1
+         8: iconst_0
+         9: istore_2
+        10: iconst_0
+        11: istore_3
+        12: iload_3
+        13: aload_1
+        14: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+        19: iconst_4
+        20: invokestatic  #149                // Method java/lang/Math.min:(II)I
+        23: if_icmpge     52
+        26: iload_2
+        27: aload_0
+        28: aload_1
+        29: iload_3
+        30: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        35: checkcast     #155                // class com/gtnhplanner/ui/Notice
+        38: invokevirtual #157                // Method row:(Lcom/gtnhplanner/ui/Notice;)Lcom/gtnhplanner/ui/NoticeRow;
+        41: invokevirtual #159                // Method com/gtnhplanner/ui/NoticeRow.height:()I
+        44: iadd
+        45: istore_2
+        46: iinc          3, 1
+        49: goto          12
+        52: aload_1
+        53: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+        58: iconst_4
+        59: if_icmple     69
+        62: iload_2
+        63: bipush        14
+        65: iadd
+        66: goto          70
+        69: iload_2
+        70: ireturn
+
+  public void onUpdate();
+    Code:
+         0: aload_0
+         1: invokespecial #166                // Method com/cleanroommc/modularui/widget/Widget.onUpdate:()V
+         4: aload_0
+         5: invokevirtual #168                // Method totalHeight:()I
+         8: istore_1
+         9: iload_1
+        10: aload_0
+        11: getfield      #61                 // Field shownHeight:I
+        14: if_icmpeq     32
+        17: aload_0
+        18: iload_1
+        19: putfield      #61                 // Field shownHeight:I
+        22: aload_0
+        23: iload_1
+        24: invokevirtual #69                 // Method height:(I)Lcom/cleanroommc/modularui/api/widget/IPositioned;
+        27: pop
+        28: aload_0
+        29: invokevirtual #171                // Method scheduleResize:()V
+        32: return
+
+  public boolean canHover();
+    Code:
+         0: aload_0
+         1: getfield      #61                 // Field shownHeight:I
+         4: ifle          11
+         7: iconst_1
+         8: goto          12
+        11: iconst_0
+        12: ireturn
+
+  private static int stripe(com.gtnhplanner.data.flowchart.balancer.Severity);
+    Code:
+         0: getstatic     #179                // Field com/gtnhplanner/ui/NoticeBar$1.$SwitchMap$com$gtnhplanner$data$flowchart$balancer$Severity:[I
+         3: aload_0
+         4: invokevirtual #184                // Method com/gtnhplanner/data/flowchart/balancer/Severity.ordinal:()I
+         7: iaload
+         8: tableswitch   { // 1 to 3
+
+                       1: 46
+
+                       2: 51
+
+                       3: 56
+                 default: 36
+            }
+        36: new           #186                // class xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException
+        39: dup
+        40: aconst_null
+        41: aconst_null
+        42: invokespecial #189                // Method xyz/wagyourtail/jvmdg/j21/stub/java_base/J_L_MatchException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+        45: athrow
+        46: ldc           #190                // int -2076078
+        48: goto          58
+        51: ldc           #191                // int -2054598
+        53: goto          58
+        56: ldc           #192                // int -9794379
+        58: ireturn
+
+  private static int dim(int);
+    Code:
+         0: iload_0
+         1: ldc           #39                 // int -15197665
+         3: ldc           #197                // float 0.35f
+         5: invokestatic  #201                // Method com/gtnhplanner/ui/theme/Hyb.mix:(IIF)I
+         8: ireturn
+
+  public void draw(com.cleanroommc.modularui.screen.viewport.ModularGuiContext, com.cleanroommc.modularui.theme.WidgetThemeEntry<?>);
+    Code:
+         0: aload_0
+         1: getfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+         4: invokevirtual #138                // Method com/gtnhplanner/ui/BoardSession.notices:()Ljava/util/List;
+         7: astore_3
+         8: aload_0
+         9: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+        12: getfield      #103                // Field com/cleanroommc/modularui/widget/sizer/Area.width:I
+        15: istore        4
+        17: aload_0
+        18: invokevirtual #208                // Method isHovering:()Z
+        21: ifeq          35
+        24: aload_0
+        25: aload_0
+        26: invokevirtual #210                // Method localY:()I
+        29: invokevirtual #213                // Method rowAt:(I)I
+        32: goto          36
+        35: iconst_m1
+        36: istore        5
+        38: invokestatic  #218                // Method com/gtnhplanner/ui/canvas/PlanPicture.drawing:()Z
+        41: ifne          50
+        44: invokestatic  #223                // Method com/gtnhplanner/ui/card/CardPaint.promptOn:()Z
+        47: ifeq          54
+        50: iconst_1
+        51: goto          55
+        54: iconst_0
+        55: istore        6
+        57: iconst_0
+        58: istore        7
+        60: iconst_0
+        61: istore        8
+        63: iload         8
+        65: aload_3
+        66: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+        71: iconst_4
+        72: invokestatic  #149                // Method java/lang/Math.min:(II)I
+        75: if_icmpge     493
+        78: aload_3
+        79: iload         8
+        81: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        86: checkcast     #155                // class com/gtnhplanner/ui/Notice
+        89: astore        9
+        91: aload_0
+        92: aload         9
+        94: invokevirtual #157                // Method row:(Lcom/gtnhplanner/ui/Notice;)Lcom/gtnhplanner/ui/NoticeRow;
+        97: astore        10
+        99: aload         10
+       101: invokevirtual #225                // Method com/gtnhplanner/ui/NoticeRow.width:()I
+       104: istore        11
+       106: aload         10
+       108: invokevirtual #159                // Method com/gtnhplanner/ui/NoticeRow.height:()I
+       111: istore        12
+       113: aload         9
+       115: invokevirtual #229                // Method com/gtnhplanner/ui/Notice.loop:()Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+       118: ifnull        256
+       121: aload         9
+       123: invokevirtual #229                // Method com/gtnhplanner/ui/Notice.loop:()Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;
+       126: invokestatic  #235                // Method com/gtnhplanner/ui/card/CardFace.loopTone:(Lcom/gtnhplanner/data/flowchart/balancer/UpToLoop$Kind;)I
+       129: istore        13
+       131: fconst_0
+       132: iload         7
+       134: i2f
+       135: iload         11
+       137: i2f
+       138: iload         12
+       140: iconst_1
+       141: isub
+       142: i2f
+       143: iload         13
+       145: ldc           #39                 // int -15197665
+       147: ldc           #236                // float 0.16f
+       149: invokestatic  #201                // Method com/gtnhplanner/ui/theme/Hyb.mix:(IIF)I
+       152: ldc           #237                // int 16777215
+       154: iand
+       155: ldc           #238                // int -536870912
+       157: ior
+       158: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       161: fconst_0
+       162: iload         7
+       164: i2f
+       165: ldc           #243                // float 3.0f
+       167: iload         12
+       169: iconst_1
+       170: isub
+       171: i2f
+       172: iload         6
+       174: ifeq          182
+       177: iload         13
+       179: goto          187
+       182: iload         13
+       184: invokestatic  #247                // Method dim:(I)I
+       187: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       190: ldc           #248                // float 7.0f
+       192: iload         7
+       194: iconst_1
+       195: iadd
+       196: i2f
+       197: aload         10
+       199: invokevirtual #251                // Method com/gtnhplanner/ui/NoticeRow.chipWidth:()I
+       202: i2f
+       203: ldc           #252                // float 11.0f
+       205: iload         6
+       207: ifeq          215
+       210: iload         13
+       212: goto          220
+       215: iload         13
+       217: invokestatic  #247                // Method dim:(I)I
+       220: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       223: aload         9
+       225: invokevirtual #256                // Method com/gtnhplanner/ui/Notice.tag:()Ljava/lang/String;
+       228: ldc_w         #257                // float 10.0f
+       231: iload         7
+       233: iconst_3
+       234: iadd
+       235: i2f
+       236: fconst_1
+       237: iload         6
+       239: ifeq          247
+       242: ldc           #41                 // int -15198947
+       244: goto          249
+       247: iload         13
+       249: iconst_0
+       250: invokestatic  #263                // Method com/gtnhplanner/ui/theme/Hyb.text:(Ljava/lang/String;FFFIZ)V
+       253: goto          296
+       256: fconst_0
+       257: iload         7
+       259: i2f
+       260: iload         11
+       262: i2f
+       263: iload         12
+       265: iconst_1
+       266: isub
+       267: i2f
+       268: ldc_w         #264                // int -535291361
+       271: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       274: fconst_0
+       275: iload         7
+       277: i2f
+       278: ldc           #243                // float 3.0f
+       280: iload         12
+       282: iconst_1
+       283: isub
+       284: i2f
+       285: aload         9
+       287: invokevirtual #267                // Method com/gtnhplanner/ui/Notice.severity:()Lcom/gtnhplanner/data/flowchart/balancer/Severity;
+       290: invokestatic  #269                // Method stripe:(Lcom/gtnhplanner/data/flowchart/balancer/Severity;)I
+       293: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       296: aload         10
+       298: invokevirtual #272                // Method com/gtnhplanner/ui/NoticeRow.text:()Lcom/gtnhplanner/ui/note/NoteText;
+       301: astore        13
+       303: iconst_0
+       304: istore        14
+       306: iload         14
+       308: aload         13
+       310: invokevirtual #277                // Method com/gtnhplanner/ui/note/NoteText.lines:()Ljava/util/List;
+       313: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+       318: if_icmpge     364
+       321: aload         13
+       323: iload         14
+       325: invokevirtual #281                // Method com/gtnhplanner/ui/note/NoteText.shown:(I)Ljava/lang/String;
+       328: invokestatic  #287                // Method xyz/wagyourtail/jvmdg/j11/stub/java_base/J_L_String.strip:(Ljava/lang/String;)Ljava/lang/String;
+       331: aload         10
+       333: invokevirtual #290                // Method com/gtnhplanner/ui/NoticeRow.textX:()I
+       336: i2f
+       337: iload         7
+       339: aload         10
+       341: invokevirtual #293                // Method com/gtnhplanner/ui/NoticeRow.textY:()I
+       344: iadd
+       345: iload         14
+       347: bipush        10
+       349: imul
+       350: iadd
+       351: i2f
+       352: ldc_w         #294                // int -1512978
+       355: invokestatic  #297                // Method com/gtnhplanner/ui/theme/Hyb.text:(Ljava/lang/String;FFI)V
+       358: iinc          14, 1
+       361: goto          306
+       364: aload         9
+       366: invokevirtual #300                // Method com/gtnhplanner/ui/Notice.hasKey:()Z
+       369: ifeq          480
+       372: aload         9
+       374: invokevirtual #303                // Method com/gtnhplanner/ui/Notice.keyLabel:()Ljava/lang/String;
+       377: invokestatic  #110                // Method com/gtnhplanner/ui/theme/Hyb.width:(Ljava/lang/String;)I
+       380: istore        14
+       382: iload         5
+       384: iload         8
+       386: if_icmpne     417
+       389: aload_0
+       390: invokevirtual #305                // Method localX:()I
+       393: iload         11
+       395: iload         14
+       397: isub
+       398: bipush        8
+       400: isub
+       401: if_icmplt     417
+       404: aload_0
+       405: invokevirtual #305                // Method localX:()I
+       408: iload         11
+       410: if_icmpge     417
+       413: iconst_1
+       414: goto          418
+       417: iconst_0
+       418: istore        15
+       420: iload         15
+       422: ifeq          429
+       425: iconst_m1
+       426: goto          432
+       429: ldc_w         #306                // int -14494738
+       432: istore        16
+       434: aload         9
+       436: invokevirtual #303                // Method com/gtnhplanner/ui/Notice.keyLabel:()Ljava/lang/String;
+       439: iload         11
+       441: iload         14
+       443: isub
+       444: iconst_5
+       445: isub
+       446: i2f
+       447: iload         7
+       449: iconst_3
+       450: iadd
+       451: i2f
+       452: iload         16
+       454: invokestatic  #297                // Method com/gtnhplanner/ui/theme/Hyb.text:(Ljava/lang/String;FFI)V
+       457: iload         11
+       459: iload         14
+       461: isub
+       462: iconst_5
+       463: isub
+       464: i2f
+       465: iload         7
+       467: bipush        12
+       469: iadd
+       470: i2f
+       471: iload         14
+       473: i2f
+       474: fconst_1
+       475: iload         16
+       477: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       480: iload         7
+       482: iload         12
+       484: iadd
+       485: istore        7
+       487: iinc          8, 1
+       490: goto          63
+       493: aload_3
+       494: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+       499: iconst_4
+       500: if_icmple     543
+       503: fconst_0
+       504: iload         7
+       506: i2f
+       507: iload         4
+       509: i2f
+       510: ldc_w         #307                // float 13.0f
+       513: ldc_w         #264                // int -535291361
+       516: invokestatic  #242                // Method com/gtnhplanner/ui/theme/Hyb.rect:(FFFFI)V
+       519: aload_3
+       520: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+       525: iconst_4
+       526: isub
+       527: invokestatic  #310                // Method jvmdowngrader$concat$draw$1:(I)Ljava/lang/String;
+       530: ldc           #248                // float 7.0f
+       532: iload         7
+       534: iconst_3
+       535: iadd
+       536: i2f
+       537: ldc_w         #311                // int -6644572
+       540: invokestatic  #297                // Method com/gtnhplanner/ui/theme/Hyb.text:(Ljava/lang/String;FFI)V
+       543: return
+
+  private int rowAt(int);
+    Code:
+         0: aload_0
+         1: getfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+         4: invokevirtual #138                // Method com/gtnhplanner/ui/BoardSession.notices:()Ljava/util/List;
+         7: astore_2
+         8: iconst_0
+         9: istore_3
+        10: iconst_0
+        11: istore        4
+        13: iload         4
+        15: aload_2
+        16: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+        21: iconst_4
+        22: invokestatic  #149                // Method java/lang/Math.min:(II)I
+        25: if_icmpge     75
+        28: aload_0
+        29: aload_2
+        30: iload         4
+        32: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        37: checkcast     #155                // class com/gtnhplanner/ui/Notice
+        40: invokevirtual #157                // Method row:(Lcom/gtnhplanner/ui/Notice;)Lcom/gtnhplanner/ui/NoticeRow;
+        43: invokevirtual #159                // Method com/gtnhplanner/ui/NoticeRow.height:()I
+        46: istore        5
+        48: iload_1
+        49: iload_3
+        50: if_icmplt     64
+        53: iload_1
+        54: iload_3
+        55: iload         5
+        57: iadd
+        58: if_icmpge     64
+        61: iload         4
+        63: ireturn
+        64: iload_3
+        65: iload         5
+        67: iadd
+        68: istore_3
+        69: iinc          4, 1
+        72: goto          13
+        75: iconst_m1
+        76: ireturn
+
+  public int[] keyRect(java.lang.String);
+    Code:
+         0: aload_0
+         1: getfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+         4: invokevirtual #138                // Method com/gtnhplanner/ui/BoardSession.notices:()Ljava/util/List;
+         7: astore_2
+         8: iconst_0
+         9: istore_3
+        10: iconst_0
+        11: istore        4
+        13: iload         4
+        15: aload_2
+        16: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+        21: iconst_4
+        22: invokestatic  #149                // Method java/lang/Math.min:(II)I
+        25: if_icmpge     142
+        28: aload_2
+        29: iload         4
+        31: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        36: checkcast     #155                // class com/gtnhplanner/ui/Notice
+        39: astore        5
+        41: aload_0
+        42: aload         5
+        44: invokevirtual #157                // Method row:(Lcom/gtnhplanner/ui/Notice;)Lcom/gtnhplanner/ui/NoticeRow;
+        47: astore        6
+        49: aload         5
+        51: invokevirtual #300                // Method com/gtnhplanner/ui/Notice.hasKey:()Z
+        54: ifeq          128
+        57: aload_1
+        58: aload         5
+        60: invokevirtual #303                // Method com/gtnhplanner/ui/Notice.keyLabel:()Ljava/lang/String;
+        63: invokevirtual #336                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        66: ifeq          128
+        69: aload         5
+        71: invokevirtual #303                // Method com/gtnhplanner/ui/Notice.keyLabel:()Ljava/lang/String;
+        74: invokestatic  #110                // Method com/gtnhplanner/ui/theme/Hyb.width:(Ljava/lang/String;)I
+        77: istore        7
+        79: iconst_4
+        80: newarray       int
+        82: dup
+        83: iconst_0
+        84: aload_0
+        85: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+        88: getfield      #91                 // Field com/cleanroommc/modularui/widget/sizer/Area.x:I
+        91: aload         6
+        93: invokevirtual #225                // Method com/gtnhplanner/ui/NoticeRow.width:()I
+        96: iadd
+        97: iload         7
+        99: isub
+       100: iconst_5
+       101: isub
+       102: iastore
+       103: dup
+       104: iconst_1
+       105: aload_0
+       106: invokevirtual #86                 // Method getArea:()Lcom/cleanroommc/modularui/widget/sizer/Area;
+       109: getfield      #98                 // Field com/cleanroommc/modularui/widget/sizer/Area.y:I
+       112: iload_3
+       113: iadd
+       114: iconst_2
+       115: iadd
+       116: iastore
+       117: dup
+       118: iconst_2
+       119: iload         7
+       121: iastore
+       122: dup
+       123: iconst_3
+       124: bipush        12
+       126: iastore
+       127: areturn
+       128: iload_3
+       129: aload         6
+       131: invokevirtual #159                // Method com/gtnhplanner/ui/NoticeRow.height:()I
+       134: iadd
+       135: istore_3
+       136: iinc          4, 1
+       139: goto          13
+       142: aconst_null
+       143: areturn
+
+  public com.cleanroommc.modularui.api.widget.Interactable$Result onMousePressed(int);
+    Code:
+         0: iload_1
+         1: ifeq          8
+         4: getstatic     #344                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.IGNORE:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+         7: areturn
+         8: aload_0
+         9: aload_0
+        10: invokevirtual #210                // Method localY:()I
+        13: invokevirtual #213                // Method rowAt:(I)I
+        16: istore_2
+        17: aload_0
+        18: getfield      #63                 // Field session:Lcom/gtnhplanner/ui/BoardSession;
+        21: invokevirtual #138                // Method com/gtnhplanner/ui/BoardSession.notices:()Ljava/util/List;
+        24: astore_3
+        25: iload_2
+        26: ifge          33
+        29: getstatic     #344                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.IGNORE:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+        32: areturn
+        33: aload_3
+        34: iload_2
+        35: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        40: checkcast     #155                // class com/gtnhplanner/ui/Notice
+        43: astore        4
+        45: aload_0
+        46: aload         4
+        48: invokevirtual #157                // Method row:(Lcom/gtnhplanner/ui/Notice;)Lcom/gtnhplanner/ui/NoticeRow;
+        51: invokevirtual #225                // Method com/gtnhplanner/ui/NoticeRow.width:()I
+        54: istore        5
+        56: aload_0
+        57: invokevirtual #305                // Method localX:()I
+        60: iload         5
+        62: if_icmplt     69
+        65: getstatic     #344                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.IGNORE:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+        68: areturn
+        69: aload         4
+        71: invokevirtual #300                // Method com/gtnhplanner/ui/Notice.hasKey:()Z
+        74: ifeq          98
+        77: aload_0
+        78: invokevirtual #305                // Method localX:()I
+        81: iload         5
+        83: aload         4
+        85: invokevirtual #303                // Method com/gtnhplanner/ui/Notice.keyLabel:()Ljava/lang/String;
+        88: invokestatic  #110                // Method com/gtnhplanner/ui/theme/Hyb.width:(Ljava/lang/String;)I
+        91: isub
+        92: bipush        8
+        94: isub
+        95: if_icmpge     102
+        98: getstatic     #347                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.SUCCESS:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+       101: areturn
+       102: aload         4
+       104: invokevirtual #351                // Method com/gtnhplanner/ui/Notice.action:()Ljava/lang/Runnable;
+       107: ifnull        127
+       110: invokestatic  #354                // Method com/gtnhplanner/ui/theme/Hyb.click:()V
+       113: aload         4
+       115: invokevirtual #351                // Method com/gtnhplanner/ui/Notice.action:()Ljava/lang/Runnable;
+       118: invokeinterface #359,  1          // InterfaceMethod java/lang/Runnable.run:()V
+       123: getstatic     #347                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.SUCCESS:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+       126: areturn
+       127: invokestatic  #354                // Method com/gtnhplanner/ui/theme/Hyb.click:()V
+       130: aload         4
+       132: invokevirtual #362                // Method com/gtnhplanner/ui/Notice.focus:()Ljava/util/List;
+       135: astore        6
+       137: aload         6
+       139: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+       144: iconst_1
+       145: if_icmpeq     160
+       148: aload_0
+       149: getfield      #65                 // Field canvas:Lcom/gtnhplanner/ui/canvas/BoardCanvas;
+       152: aload         6
+       154: invokevirtual #368                // Method com/gtnhplanner/ui/canvas/BoardCanvas.framesReadably:(Ljava/util/List;)Z
+       157: ifeq          172
+       160: aload_0
+       161: getfield      #65                 // Field canvas:Lcom/gtnhplanner/ui/canvas/BoardCanvas;
+       164: aload         6
+       166: invokevirtual #372                // Method com/gtnhplanner/ui/canvas/BoardCanvas.frame:(Ljava/util/List;)V
+       169: goto          231
+       172: aload_0
+       173: getfield      #65                 // Field canvas:Lcom/gtnhplanner/ui/canvas/BoardCanvas;
+       176: aload         6
+       178: aload_0
+       179: getfield      #59                 // Field turns:Ljava/util/Map;
+       182: aload         4
+       184: invokevirtual #374                // Method com/gtnhplanner/ui/Notice.text:()Ljava/lang/String;
+       187: iconst_1
+       188: invokestatic  #380                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       191: invokedynamic #392,  0            // InvokeDynamic #1:apply:()Ljava/util/function/BiFunction;
+       196: invokeinterface #398,  4          // InterfaceMethod java/util/Map.merge:(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+       201: checkcast     #376                // class java/lang/Integer
+       204: invokevirtual #401                // Method java/lang/Integer.intValue:()I
+       207: iconst_1
+       208: isub
+       209: aload         6
+       211: invokeinterface #143,  1          // InterfaceMethod java/util/List.size:()I
+       216: irem
+       217: invokeinterface #153,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       222: checkcast     #403                // class java/util/UUID
+       225: invokestatic  #408                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+       228: invokevirtual #372                // Method com/gtnhplanner/ui/canvas/BoardCanvas.frame:(Ljava/util/List;)V
+       231: getstatic     #347                // Field com/cleanroommc/modularui/api/widget/Interactable$Result.SUCCESS:Lcom/cleanroommc/modularui/api/widget/Interactable$Result;
+       234: areturn
+
+  private static java.lang.String jvmdowngrader$concat$draw$1(int);
+    Code:
+         0: new           #412                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #413                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #415                // String +
+        10: invokevirtual #419                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: iload_0
+        14: invokevirtual #422                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+        17: ldc_w         #424                // String  ����
+        20: invokevirtual #419                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        23: invokevirtual #427                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        26: areturn
+}

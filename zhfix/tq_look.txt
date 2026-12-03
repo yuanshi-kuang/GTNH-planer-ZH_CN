@@ -1,0 +1,112 @@
+         7: aconst_null
+         8: goto          18
+        11: aload_0
+        12: invokevirtual #128                // Method com/gtnhplanner/data/flowchart/Tasks$Quest.icon:()Ljava/lang/String;
+        15: invokestatic  #134                // Method com/gtnhplanner/ui/Resources.item:(Ljava/lang/String;)Lnet/minecraft/item/ItemStack;
+        18: astore_1
+        19: invokestatic  #138                // Method available:()Z
+        22: ifne          45
+        25: new           #16                 // class com/gtnhplanner/ui/task/TaskQuests$Seen
+        28: dup
+        29: aload_0
+        30: invokevirtual #141                // Method com/gtnhplanner/data/flowchart/Tasks$Quest.name:()Ljava/lang/String;
+        33: aload_1
+        34: aload_0
+        35: invokevirtual #144                // Method com/gtnhplanner/data/flowchart/Tasks$Quest.line:()Ljava/lang/String;
+        38: getstatic     #147                // Field com/gtnhplanner/ui/task/TaskQuests$State.NO_BOOK:Lcom/gtnhplanner/ui/task/TaskQuests$State;
+        41: invokespecial #150                // Method com/gtnhplanner/ui/task/TaskQuests$Seen."<init>":(Ljava/lang/String;Lnet/minecraft/item/ItemStack;Ljava/lang/String;Lcom/gtnhplanner/ui/task/TaskQuests$State;)V
+        44: areturn
+        45: aload_0
+        46: invokevirtual #97                 // Method com/gtnhplanner/data/flowchart/Tasks$Quest.id:()Ljava/lang/String;
+        49: invokestatic  #153                // Method com/gtnhplanner/ui/quest/QuestBook.look:(Ljava/lang/String;)Lcom/gtnhplanner/ui/quest/QuestBook$Look;
+        52: astore_2
+        53: aload_2
+        54: ifnonnull     77
+        57: new           #16                 // class com/gtnhplanner/ui/task/TaskQuests$Seen
+        60: dup
+        61: aload_0
+        62: invokevirtual #141                // Method com/gtnhplanner/data/flowchart/Tasks$Quest.name:()Ljava/lang/String;
+       125: invokevirtual #166                // Method com/gtnhplanner/ui/quest/QuestBook$Look.line:()Ljava/lang/String;
+       128: goto          135
+       131: aload_0
+       132: invokevirtual #144                // Method com/gtnhplanner/data/flowchart/Tasks$Quest.line:()Ljava/lang/String;
+       135: aload_2
+       136: invokevirtual #169                // Method com/gtnhplanner/ui/quest/QuestBook$Look.done:()Z
+       139: ifeq          148
+       142: getstatic     #172                // Field com/gtnhplanner/ui/task/TaskQuests$State.DONE:Lcom/gtnhplanner/ui/task/TaskQuests$State;
+       145: goto          151
+       148: getstatic     #175                // Field com/gtnhplanner/ui/task/TaskQuests$State.OPEN:Lcom/gtnhplanner/ui/task/TaskQuests$State;
+       151: invokespecial #150                // Method com/gtnhplanner/ui/task/TaskQuests$Seen."<init>":(Ljava/lang/String;Lnet/minecraft/item/ItemStack;Ljava/lang/String;Lcom/gtnhplanner/ui/task/TaskQuests$State;)V
+       154: areturn
+
+  static com.gtnhplanner.data.flowchart.Tasks$Quest quest(java.lang.String);
+    Code:
+         0: invokestatic  #138                // Method available:()Z
+         3: ifne          8
+         6: aconst_null
+         7: areturn
+         8: aload_0
+         9: invokestatic  #153                // Method com/gtnhplanner/ui/quest/QuestBook.look:(Ljava/lang/String;)Lcom/gtnhplanner/ui/quest/QuestBook$Look;
+        12: astore_1
+        13: aload_1
+        14: ifnonnull     19
+        17: aconst_null
+        18: areturn
+        19: aload_1
+        20: invokevirtual #165                // Method com/gtnhplanner/ui/quest/QuestBook$Look.icon:()Lnet/minecraft/item/ItemStack;
+        32: aload_2
+        33: invokedynamic #236,  0            // InvokeDynamic #2:run:(Lcom/gtnhplanner/data/flowchart/Graph;Ljava/lang/String;)Ljava/lang/Runnable;
+        38: invokestatic  #239                // Method com/gtnhplanner/ui/quest/QuestBook.pick:(Ljava/util/function/Consumer;Ljava/lang/Runnable;)Z
+        41: istore_3
+        42: iload_3
+        43: ifne          61
+        46: getstatic     #205                // Field com/gtnhplanner/ui/sound/Sfx.DENY:Lcom/gtnhplanner/ui/sound/Sfx;
+        49: invokevirtual #208                // Method com/gtnhplanner/ui/sound/Sfx.play:()V
+        52: aload_0
+        53: getstatic     #245                // Field com/gtnhplanner/data/flowchart/balancer/Severity.WARN:Lcom/gtnhplanner/data/flowchart/balancer/Severity;
+        56: ldc           #247                // String �������޷���
+        58: invokevirtual #253                // Method com/gtnhplanner/ui/BoardSession.flash:(Lcom/gtnhplanner/data/flowchart/balancer/Severity;Ljava/lang/String;)V
+        61: return
+
+  public static boolean open(com.gtnhplanner.data.flowchart.Graph, java.lang.String, com.gtnhplanner.data.flowchart.Tasks$Quest);
+    Code:
+         0: invokestatic  #138                // Method available:()Z
+         3: ifeq          16
+         6: aload_2
+         7: invokevirtual #97                 // Method com/gtnhplanner/data/flowchart/Tasks$Quest.id:()Ljava/lang/String;
+        10: invokestatic  #153                // Method com/gtnhplanner/ui/quest/QuestBook.look:(Ljava/lang/String;)Lcom/gtnhplanner/ui/quest/QuestBook$Look;
+        13: ifnonnull     18
+        16: iconst_0
+        17: ireturn
+        18: invokestatic  #213                // Method com/gtnhplanner/ui/task/TaskPanel.stepAside:()V
+        21: aload_2
+        22: invokevirtual #97                 // Method com/gtnhplanner/data/flowchart/Tasks$Quest.id:()Ljava/lang/String;
+        25: aload_0
+        27: aload_3
+        28: invokevirtual #361                // Method com/gtnhplanner/data/flowchart/Tasks$Item.id:()Ljava/lang/String;
+        31: invokestatic  #428                // Method com/gtnhplanner/data/flowchart/TaskEdits.item:(Lcom/gtnhplanner/data/flowchart/Graph;Ljava/lang/String;)Lcom/gtnhplanner/data/flowchart/Tasks$Item;
+        34: astore        4
+        36: aload         4
+        38: ifnull        59
+        41: aload         4
+        43: invokevirtual #429                // Method com/gtnhplanner/data/flowchart/Tasks$Item.done:()Z
+        46: ifne          59
+        49: aload_1
+        50: aload         4
+        52: iconst_1
+        53: invokestatic  #433                // Method com/gtnhplanner/data/flowchart/TaskEdits.withDone:(Lcom/gtnhplanner/data/flowchart/Tasks$Item;Z)Lcom/gtnhplanner/data/flowchart/Tasks$Item;
+        56: invokestatic  #437                // Method com/gtnhplanner/data/flowchart/TaskEdits.putItem:(Lcom/gtnhplanner/data/flowchart/Graph;Lcom/gtnhplanner/data/flowchart/Tasks$Item;)V
+        59: goto          7
+        62: return
+
+  private static boolean lambda$sync$0(java.lang.String);
+    Code:
+         0: aload_0
+         1: invokestatic  #153                // Method com/gtnhplanner/ui/quest/QuestBook.look:(Ljava/lang/String;)Lcom/gtnhplanner/ui/quest/QuestBook$Look;
+         4: astore_2
+         5: aload_2
+         6: instanceof    #22                 // class com/gtnhplanner/ui/quest/QuestBook$Look
+         9: ifeq          25
+        12: aload_2
+        13: astore_1
+        14: aload_1

@@ -1,0 +1,1327 @@
+
+### com/gtnhplanner/ui/BoardScreen.class
+'EU/t'
+'A'
+'rail:'
+'tourOffer:'
+'tourOffer:take'
+'tab:'
+'picker:'
+'picker:sheet'
+'library:'
+'notice:'
+'sign in'
+'Ctrl+A'
+'Wheel'
+'Zoom'
+'Ctrl+C、Ctrl+X、Ctrl+V'
+'Ctrl+Z、Ctrl+Shift+Z'
+'Ctrl+G'
+"Drag to a machine's input"
+"Drag to a machine's output"
+"output's"
+"input's"
+'+1，Ctrl 10，Shift 100'
+'R、U'
+', in front of the '
+
+### com/gtnhplanner/ui/BoardSession.class
+'fluid-tank'
+'crop-farm'
+'down-right'
+'That plan is gone'
+'That card is gone'
+'That task is gone'
+"Left '"
+"Could not copy '{}'"
+'That plan could not be copied'
+'Leave it'
+'custom-rate'
+'session.tick'
+'Could not snapshot the plan for solving'
+'Solve failed'
+'Card for {} failed'
+':o:'
+':i:'
+'That plan is on its way: try again in a moment'
+'The clipboard is empty: copy a plan link or code first'
+'The clipboard does not hold a plan link or code'
+'Paste plan failed'
+'Could not write the plan into its picture'
+'Could not write the plan out'
+"Couldn't write the plan out"
+'This plan is too big for a link. Use Export plan file'
+'Could not save the plan file'
+"Couldn't save the plan file"
+'[\\\\/:*?"<>|\\p{Cntrl}]'
+'needs '
+'makes '
+' should give '
+' wants '
+'use '
+'make '
+"Your saved choice no longer fits this plan, so the planner's own answer is shown"
+'[solve] no answer: {}'
+' and '
+"Some machines can't run with these rates and pinned counts"
+"There's no way to meet all these rates and pinned counts: change a rate or unpin a count"
+"The planner couldn't solve this plan (the details are in the log)"
+'item:'
+'fluid:'
+'Shared machine'
+'Task board '
+'Plan '
+' copy'
+"Made a copy of '"
+"Leave '"
+' EU/t'
+"Pasted '"
+"Imported '"
+"Copied '"
+"' to the clipboard"
+"Shared '"
+"' in chat"
+"Copied the link to '"
+"Opening '"
+"' in your browser"
+'Saved gtnhplanner/exports/'
+'The '
+' gets '
+' of '
+' allows at most '
+', but the plan '
+', but the plan can only '
+" drawer's rate does nothing: the ports it's on are wired"
+' makes '
+', more than its '
+' target, because another of its outputs needs more'
+'The pinned counts on '
+" can't all be met at once: unpin one"
+
+### com/gtnhplanner/ui/HoverScope.class
+':o:'
+':i:'
+
+### com/gtnhplanner/ui/Loops.class
+'This machine '
+' itself in a downward spiral.'
+'These machines '
+' each other in a downward spiral.'
+
+### com/gtnhplanner/ui/NoticeBar.class
+' more'
+
+### com/gtnhplanner/ui/OverviewRail.class
+'block:'
+'spare:'
+'sparebar:'
+' EU/t'
+'in:'
+'out:'
+' L/s'
+'line:'
+'port:'
+'drawer:'
+'count:'
+'A'
+'amps:'
+'machine:'
+' of '
+' EU/t '
+' L/s steam '
+
+### com/gtnhplanner/ui/PlannerSettings.class
+'tour.offered'
+'update.offered'
+'board.zoomedOutNames'
+'board.problemOutlines'
+'board.zoomedOutAt'
+'board.scrollChangesValues'
+'minimap.on'
+'minimap.size'
+'minimap.seeThrough'
+'minimap.circle'
+'minimap.corner'
+'minimap.zoom'
+'minimap.follow'
+'pinList.on'
+'pinList.corner'
+'world.ar'
+'world.arFocus'
+'world.arLabels'
+'world.arWireLabels'
+'world.arGhosts'
+'world.arKeys'
+'world.arRange'
+'world.taskShow'
+'world.taskNear'
+'world.taskBeam'
+'world.taskLabel'
+'board.rateUnit'
+'board.rateEnergy'
+'board.powerAmps'
+'board.peakPower'
+'overview.open'
+'overview.width'
+'overview.folded'
+'board.planSize'
+'board.background'
+'board.seeThrough'
+'sound.level'
+'Could not read {}'
+'GTNH Planner settings'
+'Could not write {}'
+'INTERNAL'
+'tasks.view.'
+
+### com/gtnhplanner/ui/RailHandle.class
+'Resize'
+'Default (double-click)'
+
+### com/gtnhplanner/ui/Resources.class
+'power:eu'
+'fluid:'
+'item:'
+'EU'
+
+### com/gtnhplanner/ui/SelectionBar.class
+'Group'
+'Combine '
+' into one machine'
+
+### com/gtnhplanner/ui/SpareBar.class
+' EU/t'
+' L'
+
+### com/gtnhplanner/ui/SparePopup.class
+'or put a drawer here'
+
+### com/gtnhplanner/ui/TourOffer.class
+'Not now'
+'A quick tour shows you around'
+'in about three minutes.'
+
+### com/gtnhplanner/ui/canvas/BoardCanvas.class
+'wires.route'
+'wires.draw'
+' L'
+'L'
+'2.5k, 1/3'
+' EU/t'
+':in'
+'[arrange] failed'
+'[arrange] chose the {} layout, {} points'
+':o:'
+':i:'
+'ghost:'
+'port:'
+'drawer:'
+
+### com/gtnhplanner/ui/canvas/PlanPicture$Footer.class
+' machine'
+' machines'
+'Nothing comes in'
+'Nothing goes out'
+' EU/t'
+
+### com/gtnhplanner/ui/canvas/PlanPicture$Ticker.class
+'Could not take a picture of the plan'
+'The plan is too big for a picture'
+
+### com/gtnhplanner/ui/canvas/PlanPicture.class
+'There is nothing on the board yet'
+'the framebuffer bind did not take'
+'[^A-Za-z0-9 _-]'
+'yyyy-MM-dd_HH.mm.ss'
+'Could not copy the picture of the plan'
+'Could not save the picture of the plan'
+'the framebuffer is incomplete: 0x'
+'could not make '
+
+### com/gtnhplanner/ui/canvas/WireLayer.class
+'[wires] routing failed'
+'[wires] routed {} of {} wires in {} ms'
+':in'
+
+### com/gtnhplanner/ui/card/CardDefaults.class
+'gregtech:unified'
+'OFF'
+'ULV'
+'LV'
+'MV'
+'HV'
+'EV'
+'IV'
+'LuV'
+'ZPM'
+'UV'
+'UHV'
+'UEV'
+'UIV'
+'UMV'
+'UXV'
+'MAX'
+'item:'
+
+### com/gtnhplanner/ui/card/CardFace.class
+'crop planted'
+'crops planted'
+'Runs at its dial.'
+'Runs exactly this many. A gap shows as a forced flow.'
+'a card'
+'the line wants more'
+'short of an input'
+'an output backs up'
+'nothing takes it'
+'held back'
+'to keep it running'
+'FORCED IN'
+'DEAD LOOP'
+'CLOG LOCK'
+'This loop starves itself to a stop. Bring this input in from outside.'
+'This loop clogs itself to a stop. A drawer for this output frees it.'
+'None running'
+'An input is short.'
+'An output has nowhere to go.'
+'Nothing uses what it makes.'
+' The '
+" drawer's rate holds it back."
+'the line wants '
+'wants '
+'short of '
+' has nowhere to go'
+'nowhere for '
+'nothing takes '
+'to keep all '
+' running'
+' of '
+' and '
+' more'
+' inputs'
+'Exactly '
+'All '
+' is full.'
+
+### com/gtnhplanner/ui/card/CardModel.class
+'gregtech:unified'
+
+### com/gtnhplanner/ui/card/CardPaint.class
+' EU/t'
+' L'
+
+### com/gtnhplanner/ui/card/CleanCardView.class
+'power:eu'
+'A'
+
+### com/gtnhplanner/ui/card/MachineChoices.class
+'gregtech:unified'
+
+### com/gtnhplanner/ui/card/MachinePicks.class
+'Could not read {}'
+'GTNH Planner: the machine last picked for each NEI recipe tab'
+'Could not write {}'
+
+### com/gtnhplanner/ui/card/PlanCardView.class
+' EU/t'
+' L'
+
+### com/gtnhplanner/ui/card/PowerPanel.class
+'EU/t'
+'0A'
+'A'
+'A'
+' EU/t'
+
+### com/gtnhplanner/ui/card/PowerTiles.class
+'Index '
+' out of bounds for length '
+
+### com/gtnhplanner/ui/card/RecipeCard.class
+'Industrial Farms'
+'Crop Managers'
+'feeds an input'
+'takes an output'
+' L'
+' L/s'
+' EU/t'
+'power:'
+'machine:'
+' Coil Block'
+' Coil'
+'A'
+'Fluid Tank'
+'crop-industrial-farm'
+'crop-manager'
+'Crop Manager'
+'A'
+'A '
+' K'
+'amps:'
+'count:'
+' out of bounds for length '
+
+### com/gtnhplanner/ui/card/RecipePicks.class
+'Always infernal'
+'No mobs in this game'
+'MOB IN THE SPAWNER'
+'No crops in this game'
+'CROPS TO PLANT'
+' health'
+'Tier '
+
+### com/gtnhplanner/ui/card/SettingControls.class
+'Coil'
+'machine:'
+'reading:mode'
+'Mode'
+'FARM UNITS'
+'reading:slots'
+'Upgrade slots'
+'MACHINE'
+'None'
+'power:'
+'reading:'
+
+### com/gtnhplanner/ui/card/SettingMemory.class
+'b:'
+'i:'
+'s:'
+'Could not read {}'
+'Could not write {}'
+'power:'
+
+### com/gtnhplanner/ui/card/SettingPins.class
+'power:'
+'machine:'
+
+### com/gtnhplanner/ui/card/SettingsSheet$Body.class
+'ceil('
+'machine:'
+
+### com/gtnhplanner/ui/card/StructureArt.class
+'[^a-z0-9]+'
+'Could not read the structure picture {}'
+'industrial-electrolyzer'
+'multiblock-electrolyzer'
+'exxonmobil-chemical-plant'
+'chemical-plant'
+'large-sifter-control-block'
+'large-sifter'
+'large-supercritical-steam-turbine'
+'large-sc-steam-turbine'
+'xl-turbo-hp-steam-turbine'
+'xl-turbo-steam-turbine'
+'xl-turbo-sc-steam-turbine'
+'large-plasma-turbine'
+'large-plasma-generator'
+'solid-oxide-fuel-cell-mk-i'
+'solid-oxide-fuel-cell-1'
+'solid-oxide-fuel-cell-mk-ii'
+'solid-oxide-fuel-cell-2'
+'large-semifluid-burner'
+'large-semifluid-generator'
+'rocketdyne-f-1a-engine'
+'large-rocket-engine'
+'deep-earth-heating-pump'
+'nuclear-reactor'
+'ic2-fluid-reactor'
+'thorium-high-temperature-reactor'
+'high-temperature-gas-cooled-reactor'
+'thorium-reactor-lftr'
+'liquid-fluoride-thorium-reactor'
+'semi-stable-antimatter-stabilization-sequencer'
+'antimatter-generator'
+'fusion-control-computer-mark-i'
+'fusion-reactor'
+'fusion-control-computer-mark-ii'
+'fusion-control-computer-mark-iii'
+'fusiontech-mk-iv'
+'fusiontech-mk-v'
+'compact-fusion-computer-mk-i-prototype'
+'compact-fusion-reactor'
+'compact-fusion-computer-mk-ii'
+'compact-fusion-computer-mk-iii'
+'compact-fusion-computer-mk-iv-prototype'
+'compact-fusion-computer-mk-v'
+'textures/structures/'
+'structure_shadows/'
+
+### com/gtnhplanner/ui/drawer/DrawerCard.class
+'+1，Ctrl 10，Shift 100'
+'R、U'
+'2.5k, 1/3'
+' of its '
+' target'
+'The plan '
+
+### com/gtnhplanner/ui/drawer/DrawerModel.class
+'EU/t'
+' EU/t'
+'L'
+' L'
+
+### com/gtnhplanner/ui/group/GroupPaint.class
+' EU/t'
+
+### com/gtnhplanner/ui/gt/CircuitIcons.class
+'gregtech:gt.integrated_circuit'
+'textures/circuits/'
+
+### com/gtnhplanner/ui/gt/GhostMeshes.class
+'Multiblock ghosts cannot be kept as vertex buffers; drawing them block by block'
+'the block renderer drew past the capturing tessellator'
+
+### com/gtnhplanner/ui/gt/GtCoils.class
+' Coil Block'
+'GregTech coils unavailable'
+
+### com/gtnhplanner/ui/gt/GtMachines.class
+'\\bsteam\\b|\\bhigh pressure\\b'
+
+### com/gtnhplanner/ui/gt/MultiblockPictures$Build.class
+'failed: '
+
+### com/gtnhplanner/ui/gt/MultiblockPictures$Picture.class
+'structure_pictures/'
+
+### com/gtnhplanner/ui/gt/MultiblockPictures.class
+'No structure picture for GregTech machine {}: building it failed'
+'No structure picture for GregTech machine {}: {}'
+'No structure picture for GregTech machine {}: texture upload failed'
+'Multiblock structure pictures disabled: incompatible BlockRenderer6343/StructureLib'
+'failed: '
+
+### com/gtnhplanner/ui/gt/MultiblockRenderer.class
+'not a multiblock'
+'too big'
+'the controller did not place'
+'the placed controller is not constructable'
+'the framebuffer bind did not take'
+'the framebuffer is incomplete: 0x'
+
+### com/gtnhplanner/ui/gt/StructureGhostBuilder.class
+'MTEDistillationTower'
+'MTEAdvDistillationTower'
+'MTEMegaDistillationTower'
+'MTEMegaDistillTowerLegacy'
+'MTEAssemblyLine'
+'MTEAdvAssLine'
+
+### com/gtnhplanner/ui/gt/StructureGhosts.class
+'Could not ghost multiblock {}'
+'Could not draw a multiblock ghost'
+
+### com/gtnhplanner/ui/library/AccountForms$Edit.class
+'Edit your post'
+'Its plan, votes and comments stay'
+'Save'
+'Saving...'
+'Cancel'
+'Give it a title'
+
+### com/gtnhplanner/ui/library/AccountForms$FaceForm.class
+'Title'
+'A line about it (optional)'
+'ICON AND TITLE'
+'ABOUT IT'
+'No icon'
+'Nothing to pick: the plan has no items or fluids yet'
+'Its icon'
+
+### com/gtnhplanner/ui/library/AccountForms$Post.class
+'Updated!'
+'Published!'
+'Update your post'
+'Post to Community'
+'Everyone can find it in Community'
+'With the plan as it is now; its votes stay'
+'Done'
+'Update post'
+'Publish'
+'Updating...'
+'Publishing...'
+'Publish it as a new one instead'
+'Give it a title'
+'Add a recipe first: Community takes no empty plans'
+'As '
+', for everyone to find'
+'by '
+'Not '
+'? Sign out'
+
+### com/gtnhplanner/ui/library/AccountForms$SignIn.class
+'Username'
+'Password'
+'Create an account'
+'To share plans with other players'
+'To share plans and edit your posts'
+'USERNAME'
+'PASSWORD'
+'3-24 letters, digits, - or _; password 6+'
+'Create account'
+'Creating...'
+'Signing in...'
+'Have an account? Sign in'
+'No account yet? Create one'
+'Type your username and password'
+
+### com/gtnhplanner/ui/library/AccountForms.class
+'for other players'
+'Update in Community...'
+'with the plan as it is'
+'Post a new copy to Community...'
+'a post of its own'
+'Signed out'
+'Signed out of '
+
+### com/gtnhplanner/ui/library/LibraryView.class
+'shelf:'
+'tile:'
+'EU/T'
+'MACHINES'
+' L'
+'library-downloads'
+'Library: could not keep the download'
+'ULV'
+'LV'
+'MV'
+'HV'
+'EV'
+'IV'
+'LuV'
+'ZPM'
+'UV'
+'UHV'
+'UEV'
+'UIV'
+'UMV'
+'UXV'
+'MAX'
+' EU/t'
+"Opened '"
+"' from Community: "
+"Took '"
+"' out of Community"
+"Saved '"
+
+### com/gtnhplanner/ui/live/Peers.class
+'fake:'
+'fake-'
+
+### com/gtnhplanner/ui/note/DrawingGrips.class
+'down-right'
+
+### com/gtnhplanner/ui/note/DrawingPaint.class
+'down-right'
+
+### com/gtnhplanner/ui/note/NoteCard.class
+'Colour...'
+'Thickness...'
+'Heads...'
+'Fill...'
+'Border...'
+'Marks...'
+'Delete '
+' px'
+
+### com/gtnhplanner/ui/note/NoteColors.class
+'Yellow'
+'Orange'
+'Pink'
+'Red'
+'Lime'
+'Green'
+'Light blue'
+'Blue'
+'Purple'
+'White'
+'Grey'
+
+### com/gtnhplanner/ui/popup/CrashOffer.class
+'Send a report'
+'Not now'
+'The game crashed last time'
+'Send the crash report so it can be fixed?'
+
+### com/gtnhplanner/ui/popup/FeedbackPanel.class
+'Issue #'
+'（GitHub）'
+
+### com/gtnhplanner/ui/popup/IncomingOffer.class
+'Open'
+'Not now'
+'Open the plan from the website?'
+'Open in the mod: {}'
+
+### com/gtnhplanner/ui/popup/InlineNumber.class
+'., kKmMgGtTpPuUnNeE/*+-()'
+
+### com/gtnhplanner/ui/popup/PlanFileMenu.class
+'No plan files yet. Export a plan or save a screenshot of one'
+'picture '
+'plan file '
+'Open plan file'
+'That plan file could not be opened'
+'Could not open the plan file {}'
+"Opened '"
+
+### com/gtnhplanner/ui/popup/ScreenshotPanel.class
+'Screenshot'
+'Cards'
+'Inputs and outputs'
+'%,d x %,d pixels'
+'Copy'
+'Save'
+'Taking the picture...'
+'No picture'
+'Copied: paste it anywhere'
+'Detailed'
+'Simple'
+"Couldn't copy it: "
+"Couldn't save it: "
+'Saved as '
+'Saved the picture in screenshots: '
+
+### com/gtnhplanner/ui/popup/SettingsPreview.class
+'Rotate'
+'Focus'
+'Labels'
+' EU/t'
+
+### com/gtnhplanner/ui/popup/SharePanel.class
+'Type a name'
+'Sign in to share'
+'Too many tries so wait a moment'
+'the site answered'
+'That did not work'
+'The plan is still being made in your account'
+'Plan together'
+'People you add can edit this plan with you'
+'Only the owner can add people'
+'People you add can edit it'
+'WHO CAN EDIT'
+' (you)'
+'Owner'
+'Remove'
+'Leave'
+'Looking...'
+'IN THIS GAME'
+'Look again'
+'Nobody else here is signed in'
+'FIND AN ACCOUNT'
+'Searching...'
+'No one by that name'
+'Can edit'
+'Adding...'
+'Add'
+'Sharing: a call failed'
+'Your account could not be reached'
+'[A-Za-z0-9_-]{1,24}'
+
+### com/gtnhplanner/ui/popup/Tip.class
+'Double'
+'Click: '
+'LEFT'
+'Left click: '
+'Right click: '
+'RIGHT'
+'Middle click: '
+'MIDDLE'
+'Wheel: '
+'Drag: '
+'DRAG'
+'Double-click: '
+'R, U: '
+
+### com/gtnhplanner/ui/popup/UpdateOffer.class
+'Open the release page'
+'Not now'
+'The new jar is on its release page.'
+' is out'
+'You have '
+
+### com/gtnhplanner/ui/power/PowerPicker.class
+'Takes '
+'Makes '
+'custom-rate'
+'crop-farm'
+'fluid-tank'
+'Makes'
+'ULV'
+'LV'
+'MV'
+'HV'
+'EV'
+'IV'
+'LuV'
+'ZPM'
+'UV'
+'UHV'
+'UEV'
+'UIV'
+'UMV'
+'UXV'
+'MAX'
+
+### com/gtnhplanner/ui/quest/QuestBook.class
+'read a quest'
+'open the quest book'
+'open a quest'
+'read the quest clicked'
+'betterquesting.'
+'follow the quest book'
+'Click a quest to add it to your task. Esc goes back.'
+'let locked quests be picked'
+'Could not '
+' in the quest book'
+
+### com/gtnhplanner/ui/sound/Sfx.class
+'%s v%.2f p%.2f'
+'ui.click'
+'ui.toggle_on'
+'ui.toggle_off'
+'ui.open'
+'ui.close'
+'ui.deny'
+'ui.tick'
+'ui.page'
+'board.place'
+'board.remove'
+'board.lift'
+'board.drop'
+'board.clone'
+'board.merge'
+'board.sweep'
+'board.undo'
+'board.redo'
+'board.pin'
+'board.unpin'
+'board.adjust'
+'board.running'
+'wire.grab'
+'wire.snap'
+'wire.item'
+'wire.fluid'
+'wire.power'
+'wire.cut'
+'wire.fluid_cut'
+'wire.power_cut'
+'dial.tier'
+'note.stick'
+'note.crumple'
+'world.place'
+'world.remove'
+
+### com/gtnhplanner/ui/task/PictureView.class
+'Screenshot'
+'. The full shot is on the computer that took it'
+'Click to close'
+'Taken '
+
+### com/gtnhplanner/ui/task/TaskActions.class
+' task'
+' tasks'
+'Which task board'
+'New task'
+'in To do'
+'Open'
+' machines'
+'Added '
+" to '"
+'Build '
+' and '
+' more'
+
+### com/gtnhplanner/ui/task/TaskBoardView.class
+'New task'
+'Tasks'
+' task'
+' tasks'
+'Board'
+'Chain'
+'No tasks yet.'
+'Press + to add one.'
+'Or add a card from its pin button.'
+'Priority'
+'Open it'
+'Move it'
+'More'
+'Add a task to To do'
+'Show the tasks as chains'
+'What each task waits on, left to right'
+'Show the tasks in columns'
+'Open'
+'Delete task'
+'Add a task to '
+'Move to '
+'add:'
+'view:'
+
+### com/gtnhplanner/ui/task/TaskChainView.class
+'No tasks yet.'
+'Press New task to add one.'
+'No task waits on another yet'
+'Not linked'
+'Open a task and add what it waits on to link it.'
+' task'
+' tasks'
+'Open it'
+'Show it on the map'
+'Fold the list away'
+'Show the list of tasks'
+'Show every task'
+'Chain '
+
+### com/gtnhplanner/ui/task/TaskLook.class
+'You'
+'To do'
+'Doing'
+'Blocked'
+'Done'
+'High'
+'Low'
+'Medium'
+'under a day'
+' day'
+' days'
+'[\\s_.\\-]+'
+'just now'
+"yyyy-MM-dd'T'HH:mm:ss.SSS'Z'"
+'In '
+' for '
+'m ago'
+'h ago'
+'d ago'
+'mo ago'
+
+### com/gtnhplanner/ui/task/TaskPanel$Page.class
+'Status'
+'Notes'
+'Things'
+'Nothing on it yet.'
+'Add my location'
+'Add a screenshot'
+'Add a quest'
+"Add machines from a card's pin button."
+'Show'
+'Copy'
+'Comments'
+'No comments yet.'
+'Someone'
+'Priority'
+'People'
+'Waiting on'
+'Unblocks'
+'Board'
+'Time'
+'Delete task'
+'Task board'
+'You'
+'Not known'
+'Add'
+'Nothing waits on it.'
+'No one yet.'
+'Sign in to assign'
+'Assign'
+'Unassign me'
+'Assign me'
+' by '
+' · done '
+'. Done '
+
+### com/gtnhplanner/ui/task/TaskPanel.class
+'Comment'
+'Write a comment'
+'Name this task'
+'Add notes'
+'That quest is not in this quest book'
+'There is no quest book in this game'
+'That spot is in another world'
+'Change the words'
+'Name this spot'
+'Task board'
+'Delete task'
+'Show on its plan'
+'Show in the world'
+'Show where it is'
+'Copy where it is'
+'Name it'
+'See it big'
+'Open in the quest book'
+'Mark not done'
+'Mark done'
+'Take it off the task'
+'On it'
+'Who is on it'
+'waits on this'
+'There is no other task to wait on.'
+'Waiting on'
+'That task already waits on this one.'
+'Open it'
+'Move it to another column'
+'How pressing it is'
+'Choose who is on it'
+'Put yourself on it or take yourself off'
+'Sign in to your account'
+'Not done after all'
+'Tick it off'
+'Show it in the world'
+'The planner closes and a beam marks the spot'
+'Its x y z, to paste in the game'
+'Add the spot you stand on'
+'Add a screenshot of the world'
+'The planner steps aside for the shot and comes back'
+'Add a quest from your quest book'
+'Click a quest in the book to add it'
+'Delete your comment'
+'Add your comment'
+'Delete this task with its things and comments'
+'This task waits on it'
+'It waits on this task'
+'It waits on this no more'
+'Add a task it waits on'
+'Show it on its plan'
+'Open it in the quest book'
+'Move it'
+'More'
+'Copied '
+' (you)'
+
+### com/gtnhplanner/ui/task/TaskPictures.class
+"Could not read the screen for a task's screenshot"
+"Could not make a task screenshot's thumbnail"
+'yyyy-MM-dd_HH.mm.ss'
+'no JPEG writer'
+'Screenshot'
+"Could not save a task's screenshot"
+'data:image/jpeg;base64,'
+'file:'
+
+### com/gtnhplanner/ui/task/TaskQuests.class
+'The quest book would not open'
+
+### com/gtnhplanner/ui/task/TaskThings$Shown.class
+'link:'
+
+### com/gtnhplanner/ui/task/TaskThings.class
+'link:'
+'Screenshot'
+'A machine'
+'Its plan is gone'
+'item:'
+'placed in the world'
+'placed in another dimension'
+'Done in your quest book'
+'Not done yet'
+'Not in this quest book'
+'No quest book in this game'
+'in another world'
+'where you stand'
+'Its card is gone from '
+'On '
+'placed '
+'Dimension '
+'Taken '
+
+### com/gtnhplanner/ui/theme/Fmt.class
+' EU/L'
+'M'
+'G'
+'T'
+'P'
+' L'
+
+### com/gtnhplanner/ui/theme/Hyb.class
+'ULV'
+'LV'
+'MV'
+'HV'
+'EV'
+'IV'
+'LuV'
+'ZPM'
+'UV'
+'UHV'
+'UEV'
+'UIV'
+'UMV'
+'UXV'
+'MAX'
+'OFF'
+
+### com/gtnhplanner/ui/theme/IconShadows$Ticker.class
+'Icon shadows disabled: rendering the icons offscreen failed'
+
+### com/gtnhplanner/ui/tutorial/Director.class
+'[tutorial] step {}: {}'
+'[tutorial] a step failed'
+"[tutorial] could not pick the creative inventory's tab"
+
+### com/gtnhplanner/ui/tutorial/Film.class
+'Ethylene'
+'Sulfuric'
+'Trioxide'
+'Dioxide'
+'Oxygen'
+'Sulfur'
+'Water'
+'Ethanol'
+'Diluted'
+'Air'
+'Polyethylene'
+'molten.plastic'
+'[film] no polyethylene'
+'Large Chemical'
+'R'
+'sulfur dioxide'
+'sulfur trioxide'
+'sulfuric acid'
+'Sulfuric Acid'
+'Sulfur Trioxide'
+'Sulfur Dioxide'
+
+### com/gtnhplanner/ui/tutorial/Ghost.class
+'#o#'
+'#oo#'
+'#ooo#'
+'#oooo#'
+'#ooooo#'
+'#oooooo#'
+'#ooooooo#'
+'#oooooooo#'
+'#ooooo#####'
+'#oo#oo#'
+'#o# #oo#'
+'##  #oo#'
+'#    #oo#'
+'     #oo#'
+
+### com/gtnhplanner/ui/tutorial/Rebuild.class
+'R'
+'Void it (trash)'
+'%.4g'
+'picker:sheet'
+'picker:'
+
+### com/gtnhplanner/ui/tutorial/Sandbox.class
+'Tour plan'
+'Tour plan '
+
+### com/gtnhplanner/ui/tutorial/Script.class
+'iron ingot'
+'iron plate'
+'large chemical'
+'sulfuric acid'
+'electroly!industrial'
+'=water'
+'=oxygen'
+'=sugar'
+'=sulfuric acid'
+'=diluted sulfuric acid'
+'wood tar'
+'gui.recipe'
+'R'
+'This button *adds a recipe to a plan*.'
+'Bending'
+'This is a *recipe in a plan*. It does nothing yet: nothing has told it how much to make.'
+'{M} *Middle mouse* to pan.\n{W} *Scroll* to zoom.\n{L} *Left click* to pan, or drag things around.\nTry it, then press next.'
+'{K} *W A S D* or the *arrow keys* to pan.\n{K} *Page Up* and *Page Down*, or *+* and *-*, to zoom.\nTry it, then press next.'
+'Iron Plate'
+'You can *pin a number* and it calculates the other numbers.'
+'Or pin the *machine count*.'
+'Iron Ingot'
+'Or pin an *input*.'
+'Clone'
+'You can *clone* machines.'
+'Drag an *input* or an *output* to make it a *drawer*.'
+'Or bring one in from *NEI*.'
+'*Arrange* untangles the plan, and *Fit* brings all of it into view.'
+'section:INPUTS'
+'resource:Iron Ingot'
+'section:OUTPUTS'
+'resource:Iron Plate'
+'{b:Blue} is always something coming into your plan, and {o:Orange} is always something leaving it. Nothing else is shown in those colours.'
+'block:MACHINES'
+'Hold *Shift* to select more than one. Then you can *merge* machines, to run two recipes on one machine.'
+'*Undo* and *redo* are up here.'
+'These buttons change *the way numbers are shown*.'
+'Oxygen'
+'Sulfuric Acid'
+'Add as many recipes to a plan as you like.'
+'Click an input to find *what makes it*. A recipe added from there comes in *already wired*.'
+'*Right-click* an output to find *what uses it*.'
+'spare:Oxygen'
+'Electrolyzer pinned *exactly* high, mixer pinned *exactly* low: more oxygen is made than used. The excess leaves the plan as a *forced output*.'
+'sparebar:Oxygen:FILL:0'
+'sparebar:Oxygen:FILL:1'
+'Void it (trash)'
+"This key's menu also makes a product drawer *trash*: it voids what comes in, and leaves your outputs."
+'Keep it (product)'
+'picker:sheet'
+'picker:Gas Turbine'
+'Benzene'
+'EU'
+'Creosote'
+'Phenol'
+'Toluene'
+'Dimethylbenzene'
+'Wood Tar'
+'tab:+'
+"Here's how you make a *new plan*."
+'Sign in and your plans save as you edit, on any computer. *Share* invites someone to build the plan with you, live.'
+'*Plans* has all your plans, and the ones people shared with you.'
+'library:shelf:public'
+'library:search'
+'library:all'
+'*Community* is where people post their plans. You can browse them here.'
+'Hydrogen comes from the electrolyzers by the door.'
+'Colour'
+'Lime'
+'Annotations are possible with *sticky notes*. Right-click anywhere to make one.'
+'The arrow keys move it'
+'Pin to the screen'
+'Minimap'
+'Show the minimap'
+'Size'
+'Large'
+'Shape'
+'Square'
+'Position'
+'Top right'
+'Pin list'
+'Show the pin list'
+'Bottom right'
+'Esc'
+'notice:Open'
+'*Add to a task* puts machines on a task board, with how many to build.'
+'A *task* holds notes, a checklist, comments and who is on it. Drag it across the columns as the work goes.'
+'On'
+'gas-turbine'
+'diluted sulfuric acid'
+' cell'
+'rail:'
+' and '
+' move it'
+
+### com/gtnhplanner/ui/tutorial/Starts.class
+"[tutorial] could not read the beats' starts"
+"The tour's plans at the start of each beat; written by call 'tutorial?export=1'."
+
+### com/gtnhplanner/ui/tutorial/Steps$1.class
+'a target never showed'
+
+### com/gtnhplanner/ui/tutorial/Steps$7.class
+'nowhere to type'
+
+### com/gtnhplanner/ui/tutorial/Steps$9.class
+'waited '
+' ms'
+
+### com/gtnhplanner/ui/tutorial/Steps.class
+'[tutorial] a step failed'
+'Shift'
+
+### com/gtnhplanner/ui/tutorial/Targets.class
+'rail:all'
+
+### com/gtnhplanner/ui/tutorial/Tour$Beat.class
+'Esc'
+
+### com/gtnhplanner/ui/tutorial/TourRecipes.class
+' cell'
+
+### com/gtnhplanner/ui/tutorial/Tutorial$Events.class
+'[tutorial] stopped by an error'
+
+### com/gtnhplanner/ui/tutorial/Tutorial.class
+'[tutorial] started'
+'[tutorial] could not start'
+'[tutorial] could not put everything back'
+'[tutorial] stopped'
+' focused'
+' catching up'
+' waiting'
+' playing'
+'[tutorial] drawing failed'
+' at '
+'step '
+' of '
+' | search '
+' | screen '
+
+### com/gtnhplanner/ui/tutorial/VirtualInput.class
+'[tutorial] press failed'
+'[tutorial] release failed'
+'[tutorial] drag failed'
+'[tutorial] scroll failed'
+'[tutorial] key failed'
+
+### com/gtnhplanner/ui/world/LinkPicker.class
+'One is placed there already'
+'Move '
+'Moved '
+' to '
+' of '
+'. Taken from '
+'Placed '
+' at '
+'Click for the next one. '
+'Click a block face to place it there. '
+' x '
+
+### com/gtnhplanner/ui/world/LinkTarget.class
+'Removed '
+' from the world'
+'. Taken from '
+'Placed '
+' here'
+
+### com/gtnhplanner/ui/world/MachineLabel.class
+' EU/t'
+'A'
+
+### com/gtnhplanner/ui/world/Minimap.class
+'Open the planner once'
+'to see your plan here'
+'Changed: open the planner to update'
+
+### com/gtnhplanner/ui/world/PlacementKeys.class
+'Focus: on'
+'Focus: off'
+'Labels: on'
+'Labels: off'
+'A machine is there already'
+'Removed from the world'
+'Rotate'
+'Pick up'
+'Remove'
+'Focus'
+'Labels'
+'Hide'
+'Ctrl'
+'Shift'
+'Alt'
+'Del'
+'Backspace'
+
+### com/gtnhplanner/ui/world/PlanOverlay$Conn.class
+'Wire'
+
+### com/gtnhplanner/ui/world/PlanOverlay.class
+' EU/t'
+
+### com/gtnhplanner/ui/world/PlannerKeys.class
+"The game's key table is out of reach: the world keys take their keys"
+'(none)'
+'Task locations: '
+
+### com/gtnhplanner/ui/world/WorldMarks.class
+'gregtech:gt.blockmachines'
+
+### com/gtnhplanner/ui/world/WorldView.class
+'Its blocks are in another dimension'
+'That spot is in another dimension'
+'item:'
+'Machine'
+'That spot is in '
+' m'

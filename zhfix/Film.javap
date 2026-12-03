@@ -1,0 +1,706 @@
+﻿Compiled from "Film.java"
+final class com.gtnhplanner.ui.tutorial.Film {
+  private static final java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> PE;
+
+  private static final java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> ETHYLENE;
+
+  private static final java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> SULFURIC;
+
+  private static final java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> TRIOXIDE;
+
+  private static final java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> DIOXIDE;
+
+  private com.gtnhplanner.ui.tutorial.Film();
+    Code:
+         0: aload_0
+         1: invokespecial #46                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  static java.util.List<com.gtnhplanner.ui.tutorial.Tour$Beat> beats();
+    Code:
+         0: new           #53                 // class java/util/ArrayList
+         3: dup
+         4: invokespecial #54                 // Method java/util/ArrayList."<init>":()V
+         7: astore_0
+         8: aload_0
+         9: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        12: invokestatic  #62                 // Method opening:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;)V
+        15: aload_0
+        16: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        19: getstatic     #64                 // Field PE:Ljava/util/function/Predicate;
+        22: ldc           #66                 // String Ethylene
+        24: getstatic     #68                 // Field ETHYLENE:Ljava/util/function/Predicate;
+        27: invokedynamic #87,  0             // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+        32: invokestatic  #91                 // Method lookUp:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;Ljava/lang/String;Ljava/util/function/Predicate;Ljava/util/function/Supplier;)V
+        35: aload_0
+        36: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        39: getstatic     #68                 // Field ETHYLENE:Ljava/util/function/Predicate;
+        42: ldc           #93                 // String Sulfuric
+        44: getstatic     #95                 // Field SULFURIC:Ljava/util/function/Predicate;
+        47: invokedynamic #100,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+        52: invokestatic  #91                 // Method lookUp:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;Ljava/lang/String;Ljava/util/function/Predicate;Ljava/util/function/Supplier;)V
+        55: aload_0
+        56: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        59: getstatic     #95                 // Field SULFURIC:Ljava/util/function/Predicate;
+        62: ldc           #102                // String Trioxide
+        64: getstatic     #104                // Field TRIOXIDE:Ljava/util/function/Predicate;
+        67: invokedynamic #109,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+        72: invokestatic  #91                 // Method lookUp:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;Ljava/lang/String;Ljava/util/function/Predicate;Ljava/util/function/Supplier;)V
+        75: aload_0
+        76: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        79: getstatic     #104                // Field TRIOXIDE:Ljava/util/function/Predicate;
+        82: ldc           #111                // String Dioxide
+        84: getstatic     #113                // Field DIOXIDE:Ljava/util/function/Predicate;
+        87: invokedynamic #118,  0            // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+        92: invokestatic  #91                 // Method lookUp:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;Ljava/lang/String;Ljava/util/function/Predicate;Ljava/util/function/Supplier;)V
+        95: aload_0
+        96: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        99: astore_1
+       100: aload_1
+       101: getstatic     #113                // Field DIOXIDE:Ljava/util/function/Predicate;
+       104: iconst_0
+       105: ldc           #120                // String Oxygen
+       107: ldc           #121                // float 370.0f
+       109: ldc           #122                // float -170.0f
+       111: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       114: aload_1
+       115: getstatic     #104                // Field TRIOXIDE:Ljava/util/function/Predicate;
+       118: iconst_0
+       119: ldc           #120                // String Oxygen
+       121: invokestatic  #130                // Method com/gtnhplanner/ui/tutorial/Targets.port:(Ljava/util/function/Predicate;ZLjava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       124: invokevirtual #134                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.move:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       127: ldc2_w        #135                // long 120l
+       130: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       133: getstatic     #104                // Field TRIOXIDE:Ljava/util/function/Predicate;
+       136: iconst_0
+       137: ldc           #120                // String Oxygen
+       139: invokestatic  #130                // Method com/gtnhplanner/ui/tutorial/Targets.port:(Ljava/util/function/Predicate;ZLjava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       142: ldc           #120                // String Oxygen
+       144: getstatic     #144                // Field com/gtnhplanner/ui/drawer/DrawerCard$Part.BODY:Lcom/gtnhplanner/ui/drawer/DrawerCard$Part;
+       147: invokestatic  #147                // Method com/gtnhplanner/ui/tutorial/Targets.drawer:(Ljava/lang/String;Lcom/gtnhplanner/ui/drawer/DrawerCard$Part;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       150: invokevirtual #151                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.drag:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       153: ldc2_w        #152                // long 250l
+       156: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       159: pop
+       160: aload_1
+       161: getstatic     #113                // Field DIOXIDE:Ljava/util/function/Predicate;
+       164: iconst_0
+       165: ldc           #155                // String Sulfur
+       167: fconst_0
+       168: ldc           #122                // float -170.0f
+       170: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       173: aload_1
+       174: getstatic     #95                 // Field SULFURIC:Ljava/util/function/Predicate;
+       177: iconst_0
+       178: ldc           #157                // String Water
+       180: fconst_0
+       181: ldc           #122                // float -170.0f
+       183: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       186: aload_1
+       187: getstatic     #68                 // Field ETHYLENE:Ljava/util/function/Predicate;
+       190: iconst_0
+       191: ldc           #159                // String Ethanol
+       193: fconst_0
+       194: ldc           #122                // float -170.0f
+       196: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       199: aload_1
+       200: getstatic     #68                 // Field ETHYLENE:Ljava/util/function/Predicate;
+       203: iconst_1
+       204: ldc           #161                // String Diluted
+       206: fconst_0
+       207: ldc           #162                // float 190.0f
+       209: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       212: aload_1
+       213: getstatic     #64                 // Field PE:Ljava/util/function/Predicate;
+       216: iconst_0
+       217: ldc           #164                // String Air
+       219: fconst_0
+       220: ldc           #122                // float -170.0f
+       222: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       225: aload_1
+       226: getstatic     #64                 // Field PE:Ljava/util/function/Predicate;
+       229: iconst_1
+       230: ldc           #166                // String Polyethylene
+       232: ldc           #167                // float 90.0f
+       234: fconst_0
+       235: invokestatic  #126                // Method drawer:(Lcom/gtnhplanner/ui/tutorial/Tour$Beat;Ljava/util/function/Predicate;ZLjava/lang/String;FF)V
+       238: aload_0
+       239: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       242: ldc           #166                // String Polyethylene
+       244: getstatic     #170                // Field com/gtnhplanner/ui/drawer/DrawerCard$Part.RATE:Lcom/gtnhplanner/ui/drawer/DrawerCard$Part;
+       247: invokestatic  #147                // Method com/gtnhplanner/ui/tutorial/Targets.drawer:(Ljava/lang/String;Lcom/gtnhplanner/ui/drawer/DrawerCard$Part;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       250: invokevirtual #173                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.opens:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       253: invokedynamic #180,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+       258: ldc           #182                // String 144
+       260: invokevirtual #186                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.type:(Ljava/util/function/Supplier;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       263: ldc2_w        #187                // long 150l
+       266: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       269: invokevirtual #192                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.commit:()Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       272: invokedynamic #202,  0            // InvokeDynamic #5:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+       277: ldc2_w        #203                // long 5000l
+       280: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       283: ldc2_w        #209                // long 600l
+       286: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       289: invokevirtual #213                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.rest:()Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       292: pop
+       293: aload_0
+       294: invokestatic  #58                 // Method beat:(Ljava/util/List;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       297: ldc           #215                // String arrange
+       299: invokestatic  #219                // Method com/gtnhplanner/ui/tutorial/Targets.topKey:(Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       302: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       305: invokedynamic #227,  0            // InvokeDynamic #6:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+       310: ldc2_w        #228                // long 20000l
+       313: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       316: ldc2_w        #230                // long 300l
+       319: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       322: ldc           #233                // String fit
+       324: invokestatic  #219                // Method com/gtnhplanner/ui/tutorial/Targets.topKey:(Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       327: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       330: ldc2_w        #234                // long 1200l
+       333: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       336: invokevirtual #213                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.rest:()Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       339: pop
+       340: aload_0
+       341: areturn
+
+  private static com.gtnhplanner.ui.tutorial.Tour$Beat beat(java.util.List<com.gtnhplanner.ui.tutorial.Tour$Beat>);
+    Code:
+         0: new           #7                  // class com/gtnhplanner/ui/tutorial/Tour$Beat
+         3: dup
+         4: invokespecial #242                // Method com/gtnhplanner/ui/tutorial/Tour$Beat."<init>":()V
+         7: astore_1
+         8: aload_0
+         9: aload_1
+        10: invokeinterface #248,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        15: pop
+        16: aload_1
+        17: areturn
+
+  private static java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node> making(java.lang.String);
+    Code:
+         0: aload_0
+         1: invokedynamic #263,  0            // InvokeDynamic #7:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+         6: areturn
+
+  private static boolean has(java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node>);
+    Code:
+         0: aload_0
+         1: invokestatic  #272                // Method com/gtnhplanner/ui/tutorial/Targets.card:(Ljava/util/function/Predicate;)Lcom/gtnhplanner/ui/card/RecipeCard;
+         4: ifnull        11
+         7: iconst_1
+         8: goto          12
+        11: iconst_0
+        12: ireturn
+
+  private static boolean hasDrawer(java.lang.String);
+    Code:
+         0: invokestatic  #279                // Method com/gtnhplanner/ui/tutorial/Targets.board:()Lcom/gtnhplanner/ui/BoardScreen;
+         3: astore_1
+         4: aload_1
+         5: ifnonnull     10
+         8: iconst_0
+         9: ireturn
+        10: aload_1
+        11: invokevirtual #285                // Method com/gtnhplanner/ui/BoardScreen.session:()Lcom/gtnhplanner/ui/BoardSession;
+        14: invokevirtual #291                // Method com/gtnhplanner/ui/BoardSession.drawerModels:()Ljava/util/Map;
+        17: invokeinterface #297,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+        22: invokeinterface #303,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+        27: astore_2
+        28: aload_2
+        29: invokeinterface #308,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        34: ifeq          75
+        37: aload_2
+        38: invokeinterface #311,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        43: checkcast     #313                // class com/gtnhplanner/ui/drawer/DrawerModel
+        46: astore_3
+        47: aload_3
+        48: getfield      #316                // Field com/gtnhplanner/ui/drawer/DrawerModel.label:Ljava/lang/String;
+        51: getstatic     #322                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+        54: invokevirtual #328                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        57: aload_0
+        58: getstatic     #322                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+        61: invokevirtual #328                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        64: invokevirtual #332                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        67: ifeq          72
+        70: iconst_1
+        71: ireturn
+        72: goto          28
+        75: iconst_0
+        76: ireturn
+
+  private static boolean solved();
+    Code:
+         0: invokestatic  #279                // Method com/gtnhplanner/ui/tutorial/Targets.board:()Lcom/gtnhplanner/ui/BoardScreen;
+         3: astore_0
+         4: aload_0
+         5: ifnull        22
+         8: aload_0
+         9: invokevirtual #285                // Method com/gtnhplanner/ui/BoardScreen.session:()Lcom/gtnhplanner/ui/BoardSession;
+        12: invokevirtual #338                // Method com/gtnhplanner/ui/BoardSession.solving:()Z
+        15: ifne          22
+        18: iconst_1
+        19: goto          23
+        22: iconst_0
+        23: ireturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found onPage(java.lang.String, java.util.List<java.lang.String>, java.lang.String);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: aload_2
+         3: invokestatic  #343                // Method com/gtnhplanner/ui/tutorial/TourRecipes.onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+         6: areturn
+
+  private static com.gtnhplanner.ui.tutorial.Targets$Target planButton(java.util.function.Supplier<com.gtnhplanner.ui.tutorial.TourRecipes$Found>);
+    Code:
+         0: aload_0
+         1: invokedynamic #359,  0            // InvokeDynamic #8:rect:(Ljava/util/function/Supplier;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+         6: areturn
+
+  private static net.minecraft.item.ItemStack polyethylene();
+    Code:
+         0: ldc_w         #370                // String molten.plastic
+         3: invokestatic  #376                // Method net/minecraftforge/fluids/FluidRegistry.getFluid:(Ljava/lang/String;)Lnet/minecraftforge/fluids/Fluid;
+         6: astore_0
+         7: aload_0
+         8: ifnonnull     15
+        11: aconst_null
+        12: goto          19
+        15: aload_0
+        16: invokestatic  #384                // Method gregtech/api/util/GTUtility.getFluidDisplayStack:(Lnet/minecraftforge/fluids/Fluid;)Lnet/minecraft/item/ItemStack;
+        19: areturn
+        20: astore_0
+        21: getstatic     #394                // Field com/gtnhplanner/GtnhPlanner.LOG:Lorg/apache/logging/log4j/Logger;
+        24: ldc_w         #396                // String [ӰƬ] û�о���ϩ
+        27: aload_0
+        28: invokeinterface #402,  3          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+        33: aconst_null
+        34: areturn
+      Exception table:
+         from    to  target type
+             0    19    20   Class java/lang/RuntimeException
+             0    19    20   Class java/lang/LinkageError
+
+  private static void opening(com.gtnhplanner.ui.tutorial.Tour$Beat);
+    Code:
+         0: invokedynamic #411,  0            // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+         5: astore_1
+         6: aload_1
+         7: invokestatic  #413                // Method planButton:(Ljava/util/function/Supplier;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        10: astore_2
+        11: ldc_w         #415                // String Large Chemical
+        14: invokestatic  #418                // Method com/gtnhplanner/ui/tutorial/Targets.planMenuRow:(Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        17: astore_3
+        18: aload_0
+        19: ldc2_w        #230                // long 300l
+        22: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        25: invokestatic  #422                // Method com/gtnhplanner/ui/tutorial/Targets.neiSearch:()Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        28: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        31: invokedynamic #426,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+        36: ldc_w         #427                // String polyethylene
+        39: invokevirtual #186                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.type:(Ljava/util/function/Supplier;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        42: ldc2_w        #152                // long 250l
+        45: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        48: iconst_1
+        49: anewarray     #429                // class java/util/function/Predicate
+        52: dup
+        53: iconst_0
+        54: invokedynamic #438,  0            // InvokeDynamic #11:test:()Ljava/util/function/Predicate;
+        59: aastore
+        60: invokestatic  #442                // Method com/gtnhplanner/ui/tutorial/Targets.neiItem:([Ljava/util/function/Predicate;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        63: ldc2_w        #152                // long 250l
+        66: invokevirtual #446                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.hover:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        69: ldc_w         #448                // String R
+        72: invokedynamic #457,  0            // InvokeDynamic #12:run:()Ljava/lang/Runnable;
+        77: invokevirtual #461                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.key:(Ljava/lang/String;Ljava/lang/Runnable;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        80: invokedynamic #466,  0            // InvokeDynamic #13:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+        85: ldc2_w        #467                // long 4000l
+        88: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        91: ldc2_w        #152                // long 250l
+        94: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        97: aload_1
+        98: invokedynamic #476,  0            // InvokeDynamic #14:run:(Ljava/util/function/Supplier;)Ljava/lang/Runnable;
+       103: invokevirtual #479                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.run:(Ljava/lang/Runnable;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       106: aload_2
+       107: invokedynamic #487,  0            // InvokeDynamic #15:getAsBoolean:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Ljava/util/function/BooleanSupplier;
+       112: ldc2_w        #488                // long 3000l
+       115: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       118: ldc2_w        #490                // long 200l
+       121: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       124: aload_2
+       125: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       128: getstatic     #497                // Field com/gtnhplanner/nei/PlanMenu.INSTANCE:Lcom/gtnhplanner/nei/PlanMenu;
+       131: dup
+       132: invokestatic  #503                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       135: pop
+       136: invokedynamic #510,  0            // InvokeDynamic #16:getAsBoolean:(Lcom/gtnhplanner/nei/PlanMenu;)Ljava/util/function/BooleanSupplier;
+       141: ldc2_w        #511                // long 2000l
+       144: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       147: ldc_w         #514                // String �½��滮
+       150: invokestatic  #418                // Method com/gtnhplanner/ui/tutorial/Targets.planMenuRow:(Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       153: ldc2_w        #490                // long 200l
+       156: invokevirtual #446                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.hover:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       159: ldc_w         #514                // String �½��滮
+       162: invokestatic  #418                // Method com/gtnhplanner/ui/tutorial/Targets.planMenuRow:(Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+       165: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       168: aload_3
+       169: invokedynamic #519,  0            // InvokeDynamic #17:getAsBoolean:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Ljava/util/function/BooleanSupplier;
+       174: ldc2_w        #511                // long 2000l
+       177: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       180: aload_3
+       181: invokedynamic #524,  0            // InvokeDynamic #18:getAsBoolean:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Ljava/util/function/BooleanSupplier;
+       186: iconst_2
+       187: anewarray     #526                // class java/util/function/Supplier
+       190: dup
+       191: iconst_0
+       192: aload_3
+       193: ldc2_w        #490                // long 200l
+       196: invokestatic  #529                // Method com/gtnhplanner/ui/tutorial/Steps.hover:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;J)Ljava/util/function/Supplier;
+       199: aastore
+       200: dup
+       201: iconst_1
+       202: aload_3
+       203: invokestatic  #532                // Method com/gtnhplanner/ui/tutorial/Steps.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Ljava/util/function/Supplier;
+       206: aastore
+       207: invokestatic  #536                // Method com/gtnhplanner/ui/tutorial/Steps.seq:([Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+       210: invokevirtual #540                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.when:(Ljava/util/function/BooleanSupplier;Ljava/util/function/Supplier;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       213: invokedynamic #545,  0            // InvokeDynamic #19:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+       218: ldc2_w        #203                // long 5000l
+       221: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       224: ldc2_w        #546                // long 500l
+       227: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+       230: pop
+       231: return
+
+  private static void lookUp(com.gtnhplanner.ui.tutorial.Tour$Beat, java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node>, java.lang.String, java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node>, java.util.function.Supplier<com.gtnhplanner.ui.tutorial.TourRecipes$Found>);
+    Code:
+         0: aload         4
+         2: invokestatic  #413                // Method planButton:(Ljava/util/function/Supplier;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+         5: astore        5
+         7: aload_0
+         8: aload_1
+         9: iconst_0
+        10: aload_2
+        11: invokestatic  #130                // Method com/gtnhplanner/ui/tutorial/Targets.port:(Ljava/util/function/Predicate;ZLjava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        14: invokevirtual #222                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.click:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        17: invokedynamic #557,  0            // InvokeDynamic #20:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+        22: ldc2_w        #467                // long 4000l
+        25: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        28: ldc2_w        #152                // long 250l
+        31: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        34: aload         4
+        36: invokedynamic #562,  0            // InvokeDynamic #21:run:(Ljava/util/function/Supplier;)Ljava/lang/Runnable;
+        41: invokevirtual #479                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.run:(Ljava/lang/Runnable;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        44: aload         5
+        46: invokedynamic #567,  0            // InvokeDynamic #22:getAsBoolean:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Ljava/util/function/BooleanSupplier;
+        51: ldc2_w        #488                // long 3000l
+        54: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        57: ldc2_w        #490                // long 200l
+        60: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        63: aload         5
+        65: invokevirtual #570                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.shiftClick:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        68: aload_3
+        69: invokedynamic #577,  0            // InvokeDynamic #23:getAsBoolean:(Ljava/util/function/Predicate;)Ljava/util/function/BooleanSupplier;
+        74: ldc2_w        #203                // long 5000l
+        77: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        80: ldc2_w        #578                // long 400l
+        83: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        86: pop
+        87: return
+
+  private static void drawer(com.gtnhplanner.ui.tutorial.Tour$Beat, java.util.function.Predicate<com.gtnhplanner.data.flowchart.Node>, boolean, java.lang.String, float, float);
+    Code:
+         0: aload_1
+         1: iload_2
+         2: aload_3
+         3: invokestatic  #130                // Method com/gtnhplanner/ui/tutorial/Targets.port:(Ljava/util/function/Predicate;ZLjava/lang/String;)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+         6: astore        6
+         8: aload_0
+         9: aload         6
+        11: invokevirtual #134                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.move:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        14: ldc2_w        #135                // long 120l
+        17: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        20: aload         6
+        22: aload         6
+        24: iload_2
+        25: fload         4
+        27: fload         5
+        29: invokestatic  #587                // Method com/gtnhplanner/ui/tutorial/Targets.freeNear:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;ZFF)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        32: invokevirtual #151                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.drag:(Lcom/gtnhplanner/ui/tutorial/Targets$Target;Lcom/gtnhplanner/ui/tutorial/Targets$Target;)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        35: aload_3
+        36: invokedynamic #594,  0            // InvokeDynamic #24:getAsBoolean:(Ljava/lang/String;)Ljava/util/function/BooleanSupplier;
+        41: ldc2_w        #595                // long 2500l
+        44: invokevirtual #208                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.until:(Ljava/util/function/BooleanSupplier;J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        47: ldc2_w        #490                // long 200l
+        50: invokevirtual #140                // Method com/gtnhplanner/ui/tutorial/Tour$Beat.pause:(J)Lcom/gtnhplanner/ui/tutorial/Tour$Beat;
+        53: pop
+        54: return
+
+  private static boolean lambda$drawer$0(java.lang.String);
+    Code:
+         0: aload_0
+         1: invokestatic  #604                // Method hasDrawer:(Ljava/lang/String;)Z
+         4: ireturn
+
+  private static boolean lambda$lookUp$3(java.util.function.Predicate);
+    Code:
+         0: aload_0
+         1: invokestatic  #606                // Method has:(Ljava/util/function/Predicate;)Z
+         4: ireturn
+
+  private static boolean lambda$lookUp$2(com.gtnhplanner.ui.tutorial.Targets$Target);
+    Code:
+         0: aload_0
+         1: invokeinterface #608,  1          // InterfaceMethod com/gtnhplanner/ui/tutorial/Targets$Target.rect:()Lcom/gtnhplanner/ui/tutorial/Rect;
+         6: ifnull        13
+         9: iconst_1
+        10: goto          14
+        13: iconst_0
+        14: ireturn
+
+  private static void lambda$lookUp$1(java.util.function.Supplier);
+    Code:
+         0: aload_0
+         1: invokeinterface #610,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+         6: checkcast     #22                 // class com/gtnhplanner/ui/tutorial/TourRecipes$Found
+         9: invokestatic  #614                // Method com/gtnhplanner/ui/tutorial/TourRecipes.open:(Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;)V
+        12: return
+
+  private static boolean lambda$lookUp$0();
+    Code:
+         0: invokestatic  #618                // Method com/gtnhplanner/ui/tutorial/Targets.recipePage:()Lcodechicken/nei/recipe/GuiRecipe;
+         3: ifnull        10
+         6: iconst_1
+         7: goto          11
+        10: iconst_0
+        11: ireturn
+
+  private static boolean lambda$opening$8();
+    Code:
+         0: getstatic     #64                 // Field PE:Ljava/util/function/Predicate;
+         3: invokestatic  #606                // Method has:(Ljava/util/function/Predicate;)Z
+         6: ireturn
+
+  private static boolean lambda$opening$7(com.gtnhplanner.ui.tutorial.Targets$Target);
+    Code:
+         0: aload_0
+         1: invokeinterface #608,  1          // InterfaceMethod com/gtnhplanner/ui/tutorial/Targets$Target.rect:()Lcom/gtnhplanner/ui/tutorial/Rect;
+         6: ifnull        13
+         9: iconst_1
+        10: goto          14
+        13: iconst_0
+        14: ireturn
+
+  private static boolean lambda$opening$6(com.gtnhplanner.ui.tutorial.Targets$Target);
+    Code:
+         0: aload_0
+         1: invokeinterface #608,  1          // InterfaceMethod com/gtnhplanner/ui/tutorial/Targets$Target.rect:()Lcom/gtnhplanner/ui/tutorial/Rect;
+         6: ifnonnull     15
+         9: invokestatic  #279                // Method com/gtnhplanner/ui/tutorial/Targets.board:()Lcom/gtnhplanner/ui/BoardScreen;
+        12: ifnull        19
+        15: iconst_1
+        16: goto          20
+        19: iconst_0
+        20: ireturn
+
+  private static boolean lambda$opening$5(com.gtnhplanner.ui.tutorial.Targets$Target);
+    Code:
+         0: aload_0
+         1: invokeinterface #608,  1          // InterfaceMethod com/gtnhplanner/ui/tutorial/Targets$Target.rect:()Lcom/gtnhplanner/ui/tutorial/Rect;
+         6: ifnull        13
+         9: iconst_1
+        10: goto          14
+        13: iconst_0
+        14: ireturn
+
+  private static void lambda$opening$4(java.util.function.Supplier);
+    Code:
+         0: aload_0
+         1: invokeinterface #610,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+         6: checkcast     #22                 // class com/gtnhplanner/ui/tutorial/TourRecipes$Found
+         9: invokestatic  #614                // Method com/gtnhplanner/ui/tutorial/TourRecipes.open:(Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;)V
+        12: return
+
+  private static boolean lambda$opening$3();
+    Code:
+         0: invokestatic  #618                // Method com/gtnhplanner/ui/tutorial/Targets.recipePage:()Lcodechicken/nei/recipe/GuiRecipe;
+         3: ifnull        10
+         6: iconst_1
+         7: goto          11
+        10: iconst_0
+        11: ireturn
+
+  private static void lambda$opening$2();
+    Code:
+         0: invokestatic  #620                // Method polyethylene:()Lnet/minecraft/item/ItemStack;
+         3: astore_0
+         4: aload_0
+         5: ifnull        23
+         8: ldc_w         #622                // String item
+        11: iconst_1
+        12: anewarray     #4                  // class java/lang/Object
+        15: dup
+        16: iconst_0
+        17: aload_0
+        18: aastore
+        19: invokestatic  #628                // Method codechicken/nei/recipe/GuiCraftingRecipe.openRecipeGui:(Ljava/lang/String;[Ljava/lang/Object;)Z
+        22: pop
+        23: return
+
+  private static boolean lambda$opening$1(net.minecraft.item.ItemStack);
+    Code:
+         0: aload_0
+         1: invokestatic  #633                // Method com/gtnhplanner/ui/tutorial/TourRecipes.name:(Lnet/minecraft/item/ItemStack;)Ljava/lang/String;
+         4: ldc_w         #427                // String polyethylene
+         7: invokevirtual #332                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        10: ireturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found lambda$opening$0();
+    Code:
+         0: ldc_w         #635                // String chemical
+         3: ldc_w         #637                // String ethylene
+         6: invokestatic  #643                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;)Ljava/util/List;
+         9: ldc_w         #427                // String polyethylene
+        12: invokestatic  #644                // Method onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+        15: areturn
+
+  private static com.gtnhplanner.ui.tutorial.Rect lambda$planButton$0(java.util.function.Supplier);
+    Code:
+         0: aload_0
+         1: invokeinterface #610,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+         6: checkcast     #22                 // class com/gtnhplanner/ui/tutorial/TourRecipes$Found
+         9: astore_1
+        10: aload_1
+        11: ifnonnull     18
+        14: aconst_null
+        15: goto          34
+        18: aload_1
+        19: invokevirtual #648                // Method com/gtnhplanner/ui/tutorial/TourRecipes$Found.handler:()Lcodechicken/nei/recipe/IRecipeHandler;
+        22: aload_1
+        23: invokevirtual #651                // Method com/gtnhplanner/ui/tutorial/TourRecipes$Found.recipe:()I
+        26: invokestatic  #654                // Method com/gtnhplanner/ui/tutorial/Targets.planButton:(Lcodechicken/nei/recipe/IRecipeHandler;I)Lcom/gtnhplanner/ui/tutorial/Targets$Target;
+        29: invokeinterface #608,  1          // InterfaceMethod com/gtnhplanner/ui/tutorial/Targets$Target.rect:()Lcom/gtnhplanner/ui/tutorial/Rect;
+        34: areturn
+
+  private static boolean lambda$static$0(com.gtnhplanner.data.flowchart.Node);
+    Code:
+         0: aload_0
+         1: getfield      #663                // Field com/gtnhplanner/data/flowchart/Node.powerSource:Ljava/lang/String;
+         4: ifnonnull     33
+         7: aload_0
+         8: getfield      #666                // Field com/gtnhplanner/data/flowchart/Node.outputs:Ljava/util/List;
+        11: invokeinterface #670,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+        16: invokedynamic #677,  0            // InvokeDynamic #25:test:()Ljava/util/function/Predicate;
+        21: invokeinterface #682,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+        26: ifeq          33
+        29: iconst_1
+        30: goto          34
+        33: iconst_0
+        34: ireturn
+
+  private static boolean lambda$static$1(com.gtnhplanner.data.flowchart.Port);
+    Code:
+         0: aload_0
+         1: invokevirtual #690                // Method com/gtnhplanner/data/flowchart/Port.getDisplayName:()Ljava/lang/String;
+         4: getstatic     #322                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+         7: invokevirtual #328                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        10: ldc_w         #427                // String polyethylene
+        13: invokevirtual #332                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        16: ireturn
+
+  private static boolean lambda$making$0(java.lang.String, com.gtnhplanner.data.flowchart.Node);
+    Code:
+         0: aload_1
+         1: getfield      #663                // Field com/gtnhplanner/data/flowchart/Node.powerSource:Ljava/lang/String;
+         4: ifnonnull     34
+         7: aload_1
+         8: getfield      #666                // Field com/gtnhplanner/data/flowchart/Node.outputs:Ljava/util/List;
+        11: invokeinterface #670,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+        16: aload_0
+        17: invokedynamic #697,  0            // InvokeDynamic #26:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        22: invokeinterface #682,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+        27: ifeq          34
+        30: iconst_1
+        31: goto          35
+        34: iconst_0
+        35: ireturn
+
+  private static boolean lambda$making$1(java.lang.String, com.gtnhplanner.data.flowchart.Port);
+    Code:
+         0: aload_1
+         1: invokevirtual #690                // Method com/gtnhplanner/data/flowchart/Port.getDisplayName:()Ljava/lang/String;
+         4: aload_0
+         5: invokevirtual #700                // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
+         8: ireturn
+
+  private static boolean lambda$beats$4();
+    Code:
+         0: invokestatic  #279                // Method com/gtnhplanner/ui/tutorial/Targets.board:()Lcom/gtnhplanner/ui/BoardScreen;
+         3: ifnull        22
+         6: invokestatic  #279                // Method com/gtnhplanner/ui/tutorial/Targets.board:()Lcom/gtnhplanner/ui/BoardScreen;
+         9: invokevirtual #704                // Method com/gtnhplanner/ui/BoardScreen.canvas:()Lcom/gtnhplanner/ui/canvas/BoardCanvas;
+        12: invokevirtual #709                // Method com/gtnhplanner/ui/canvas/BoardCanvas.arranging:()Z
+        15: ifne          22
+        18: iconst_1
+        19: goto          23
+        22: iconst_0
+        23: ireturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found lambda$beats$3();
+    Code:
+         0: ldc_w         #635                // String chemical
+         3: ldc_w         #711                // String sulfur
+         6: ldc_w         #713                // String oxygen
+         9: invokestatic  #716                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+        12: ldc_w         #718                // String sulfur dioxide
+        15: invokestatic  #644                // Method onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+        18: areturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found lambda$beats$2();
+    Code:
+         0: ldc_w         #635                // String chemical
+         3: ldc_w         #718                // String sulfur dioxide
+         6: ldc_w         #713                // String oxygen
+         9: invokestatic  #716                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+        12: ldc_w         #720                // String sulfur trioxide
+        15: invokestatic  #644                // Method onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+        18: areturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found lambda$beats$1();
+    Code:
+         0: ldc_w         #635                // String chemical
+         3: ldc_w         #720                // String sulfur trioxide
+         6: ldc_w         #722                // String water
+         9: invokestatic  #716                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+        12: ldc_w         #724                // String sulfuric acid
+        15: invokestatic  #644                // Method onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+        18: areturn
+
+  private static com.gtnhplanner.ui.tutorial.TourRecipes$Found lambda$beats$0();
+    Code:
+         0: ldc_w         #635                // String chemical
+         3: ldc_w         #726                // String ethanol
+         6: ldc_w         #724                // String sulfuric acid
+         9: invokestatic  #716                // Method xyz/wagyourtail/jvmdg/j9/stub/java_base/J_U_List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+        12: ldc_w         #637                // String ethylene
+        15: invokestatic  #644                // Method onPage:(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/gtnhplanner/ui/tutorial/TourRecipes$Found;
+        18: areturn
+
+  static {};
+    Code:
+         0: invokedynamic #731,  0            // InvokeDynamic #27:test:()Ljava/util/function/Predicate;
+         5: putstatic     #64                 // Field PE:Ljava/util/function/Predicate;
+         8: ldc           #66                 // String Ethylene
+        10: invokestatic  #733                // Method making:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        13: putstatic     #68                 // Field ETHYLENE:Ljava/util/function/Predicate;
+        16: ldc_w         #735                // String Sulfuric Acid
+        19: invokestatic  #733                // Method making:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        22: putstatic     #95                 // Field SULFURIC:Ljava/util/function/Predicate;
+        25: ldc_w         #737                // String Sulfur Trioxide
+        28: invokestatic  #733                // Method making:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        31: putstatic     #104                // Field TRIOXIDE:Ljava/util/function/Predicate;
+        34: ldc_w         #739                // String Sulfur Dioxide
+        37: invokestatic  #733                // Method making:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        40: putstatic     #113                // Field DIOXIDE:Ljava/util/function/Predicate;
+        43: return
+}

@@ -1,0 +1,827 @@
+﻿Compiled from "PlannerKeys.java"
+public final class com.gtnhplanner.ui.world.PlannerKeys {
+  private static final java.lang.String CATEGORY = "key.categories.neiflowchart";
+
+  public static final net.minecraft.client.settings.KeyBinding MINIMAP;
+
+  public static final net.minecraft.client.settings.KeyBinding ZOOM_IN;
+
+  public static final net.minecraft.client.settings.KeyBinding ZOOM_OUT;
+
+  static final net.minecraft.client.settings.KeyBinding PAN_UP;
+
+  static final net.minecraft.client.settings.KeyBinding PAN_DOWN;
+
+  static final net.minecraft.client.settings.KeyBinding PAN_LEFT;
+
+  static final net.minecraft.client.settings.KeyBinding PAN_RIGHT;
+
+  static final net.minecraft.client.settings.KeyBinding RECENTRE;
+
+  public static final net.minecraft.client.settings.KeyBinding AR;
+
+  static final net.minecraft.client.settings.KeyBinding LINK;
+
+  public static final net.minecraft.client.settings.KeyBinding PIN_LIST;
+
+  public static final net.minecraft.client.settings.KeyBinding TASK_SHOW;
+
+  public static final net.minecraft.client.settings.KeyBinding ROTATE;
+
+  static final net.minecraft.client.settings.KeyBinding PICK_UP;
+
+  static final net.minecraft.client.settings.KeyBinding REMOVE;
+
+  public static final net.minecraft.client.settings.KeyBinding FOCUS;
+
+  public static final net.minecraft.client.settings.KeyBinding LABELS;
+
+  private static final net.minecraft.client.settings.KeyBinding[] BY_CODE;
+
+  private static net.minecraft.util.IntHashMap table;
+
+  private static java.util.List<net.minecraft.client.settings.KeyBinding> bindings;
+
+  private static boolean unreachable;
+
+  static boolean is(net.minecraft.client.settings.KeyBinding, int);
+    Code:
+         0: iload_1
+         1: ifeq          16
+         4: aload_0
+         5: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+         8: iload_1
+         9: if_icmpne     16
+        12: iconst_1
+        13: goto          17
+        16: iconst_0
+        17: ireturn
+
+  public static java.lang.String held(net.minecraft.client.settings.KeyBinding);
+    Code:
+         0: invokestatic  #74                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+         3: getfield      #78                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+         6: getfield      #83                 // Field net/minecraft/client/settings/GameSettings.field_74311_E:Lnet/minecraft/client/settings/KeyBinding;
+         9: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+        12: invokestatic  #89                 // Method com/gtnhplanner/ui/world/PlacementKeys.keyName:(I)Ljava/lang/String;
+        15: aload_0
+        16: invokestatic  #92                 // Method label:(Lnet/minecraft/client/settings/KeyBinding;)Ljava/lang/String;
+        19: invokestatic  #96                 // Method jvmdowngrader$concat$held$1:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        22: areturn
+
+  public static java.lang.String label(net.minecraft.client.settings.KeyBinding);
+    Code:
+         0: aload_0
+         1: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+         4: invokestatic  #99                 // Method keyLabel:(I)Ljava/lang/String;
+         7: areturn
+
+  public static boolean yieldsKeys();
+    Code:
+         0: iconst_0
+         1: putstatic     #103                // Field unreachable:Z
+         4: invokestatic  #107                // Method yieldKeys:()V
+         7: getstatic     #103                // Field unreachable:Z
+        10: ifne          17
+        13: iconst_1
+        14: goto          18
+        17: iconst_0
+        18: ireturn
+
+  private static void yieldKeys();
+    Code:
+         0: getstatic     #103                // Field unreachable:Z
+         3: ifeq          7
+         6: return
+         7: getstatic     #111                // Field table:Lnet/minecraft/util/IntHashMap;
+        10: ifnonnull     65
+        13: ldc           #59                 // class net/minecraft/client/settings/KeyBinding
+        15: aconst_null
+        16: iconst_2
+        17: anewarray     #113                // class java/lang/String
+        20: dup
+        21: iconst_0
+        22: ldc           #115                // String hash
+        24: aastore
+        25: dup
+        26: iconst_1
+        27: ldc           #117                // String field_74514_b
+        29: aastore
+        30: invokestatic  #123                // Method cpw/mods/fml/relauncher/ReflectionHelper.getPrivateValue:(Ljava/lang/Class;Ljava/lang/Object;[Ljava/lang/String;)Ljava/lang/Object;
+        33: checkcast     #125                // class net/minecraft/util/IntHashMap
+        36: putstatic     #111                // Field table:Lnet/minecraft/util/IntHashMap;
+        39: ldc           #59                 // class net/minecraft/client/settings/KeyBinding
+        41: aconst_null
+        42: iconst_2
+        43: anewarray     #113                // class java/lang/String
+        46: dup
+        47: iconst_0
+        48: ldc           #127                // String keybindArray
+        50: aastore
+        51: dup
+        52: iconst_1
+        53: ldc           #129                // String field_74516_a
+        55: aastore
+        56: invokestatic  #123                // Method cpw/mods/fml/relauncher/ReflectionHelper.getPrivateValue:(Ljava/lang/Class;Ljava/lang/Object;[Ljava/lang/String;)Ljava/lang/Object;
+        59: checkcast     #131                // class java/util/List
+        62: putstatic     #133                // Field bindings:Ljava/util/List;
+        65: getstatic     #135                // Field BY_CODE:[Lnet/minecraft/client/settings/KeyBinding;
+        68: astore_0
+        69: aload_0
+        70: arraylength
+        71: istore_1
+        72: iconst_0
+        73: istore_2
+        74: iload_2
+        75: iload_1
+        76: if_icmpge     210
+        79: aload_0
+        80: iload_2
+        81: aaload
+        82: astore_3
+        83: aload_3
+        84: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+        87: istore        4
+        89: iload         4
+        91: ifeq          204
+        94: getstatic     #111                // Field table:Lnet/minecraft/util/IntHashMap;
+        97: iload         4
+        99: invokevirtual #140                // Method net/minecraft/util/IntHashMap.func_76041_a:(I)Ljava/lang/Object;
+       102: aload_3
+       103: if_acmpeq     109
+       106: goto          204
+       109: aconst_null
+       110: astore        5
+       112: getstatic     #133                // Field bindings:Ljava/util/List;
+       115: invokeinterface #144,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       120: astore        6
+       122: aload         6
+       124: invokeinterface #149,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       129: ifeq          177
+       132: aload         6
+       134: invokeinterface #153,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       139: checkcast     #59                 // class net/minecraft/client/settings/KeyBinding
+       142: astore        7
+       144: aload         7
+       146: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+       149: iload         4
+       151: if_icmpne     174
+       154: getstatic     #135                // Field BY_CODE:[Lnet/minecraft/client/settings/KeyBinding;
+       157: invokestatic  #159                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+       160: aload         7
+       162: invokeinterface #163,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+       167: ifne          174
+       170: aload         7
+       172: astore        5
+       174: goto          122
+       177: aload         5
+       179: ifnull        195
+       182: getstatic     #111                // Field table:Lnet/minecraft/util/IntHashMap;
+       185: iload         4
+       187: aload         5
+       189: invokevirtual #167                // Method net/minecraft/util/IntHashMap.func_76038_a:(ILjava/lang/Object;)V
+       192: goto          204
+       195: getstatic     #111                // Field table:Lnet/minecraft/util/IntHashMap;
+       198: iload         4
+       200: invokevirtual #170                // Method net/minecraft/util/IntHashMap.func_76049_d:(I)Ljava/lang/Object;
+       203: pop
+       204: iinc          2, 1
+       207: goto          74
+       210: goto          229
+       213: astore_0
+       214: iconst_1
+       215: putstatic     #103                // Field unreachable:Z
+       218: getstatic     #176                // Field com/gtnhplanner/GtnhPlanner.LOG:Lorg/apache/logging/log4j/Logger;
+       221: ldc           #178                // String The game\'s key table is out of reach: the world keys take their keys
+       223: aload_0
+       224: invokeinterface #184,  3          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+       229: return
+      Exception table:
+         from    to  target type
+             7   210   213   Class java/lang/RuntimeException
+
+  public com.gtnhplanner.ui.world.PlannerKeys();
+    Code:
+         0: aload_0
+         1: invokespecial #193                // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static java.lang.String minimapKey(java.lang.String);
+    Code:
+         0: aload_0
+         1: astore_2
+         2: iconst_m1
+         3: istore_3
+         4: aload_2
+         5: invokevirtual #200                // Method java/lang/String.hashCode:()I
+         8: lookupswitch  { // 7
+
+                    3365: 90
+
+                    3739: 118
+
+                  110414: 104
+
+                 3089570: 132
+
+                 3317767: 146
+
+                 3529469: 76
+
+               108511772: 160
+                 default: 172
+            }
+        76: aload_2
+        77: ldc           #202                // String show
+        79: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        82: ifeq          172
+        85: iconst_0
+        86: istore_3
+        87: goto          172
+        90: aload_2
+        91: ldc           #207                // String in
+        93: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        96: ifeq          172
+        99: iconst_1
+       100: istore_3
+       101: goto          172
+       104: aload_2
+       105: ldc           #209                // String out
+       107: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       110: ifeq          172
+       113: iconst_2
+       114: istore_3
+       115: goto          172
+       118: aload_2
+       119: ldc           #211                // String up
+       121: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       124: ifeq          172
+       127: iconst_3
+       128: istore_3
+       129: goto          172
+       132: aload_2
+       133: ldc           #213                // String down
+       135: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       138: ifeq          172
+       141: iconst_4
+       142: istore_3
+       143: goto          172
+       146: aload_2
+       147: ldc           #215                // String left
+       149: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       152: ifeq          172
+       155: iconst_5
+       156: istore_3
+       157: goto          172
+       160: aload_2
+       161: ldc           #217                // String right
+       163: invokevirtual #205                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       166: ifeq          172
+       169: bipush        6
+       171: istore_3
+       172: iload_3
+       173: tableswitch   { // 0 to 6
+
+                       0: 216
+
+                       1: 222
+
+                       2: 228
+
+                       3: 234
+
+                       4: 240
+
+                       5: 246
+
+                       6: 252
+                 default: 258
+            }
+       216: getstatic     #219                // Field MINIMAP:Lnet/minecraft/client/settings/KeyBinding;
+       219: goto          259
+       222: getstatic     #221                // Field ZOOM_IN:Lnet/minecraft/client/settings/KeyBinding;
+       225: goto          259
+       228: getstatic     #223                // Field ZOOM_OUT:Lnet/minecraft/client/settings/KeyBinding;
+       231: goto          259
+       234: getstatic     #225                // Field PAN_UP:Lnet/minecraft/client/settings/KeyBinding;
+       237: goto          259
+       240: getstatic     #227                // Field PAN_DOWN:Lnet/minecraft/client/settings/KeyBinding;
+       243: goto          259
+       246: getstatic     #229                // Field PAN_LEFT:Lnet/minecraft/client/settings/KeyBinding;
+       249: goto          259
+       252: getstatic     #231                // Field PAN_RIGHT:Lnet/minecraft/client/settings/KeyBinding;
+       255: goto          259
+       258: aconst_null
+       259: astore_1
+       260: aload_1
+       261: ifnonnull     269
+       264: ldc           #233                // String ?
+       266: goto          276
+       269: aload_1
+       270: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+       273: invokestatic  #99                 // Method keyLabel:(I)Ljava/lang/String;
+       276: areturn
+
+  public static boolean minimapOnArrows();
+    Code:
+         0: getstatic     #225                // Field PAN_UP:Lnet/minecraft/client/settings/KeyBinding;
+         3: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+         6: sipush        200
+         9: if_icmpne     52
+        12: getstatic     #227                // Field PAN_DOWN:Lnet/minecraft/client/settings/KeyBinding;
+        15: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+        18: sipush        208
+        21: if_icmpne     52
+        24: getstatic     #229                // Field PAN_LEFT:Lnet/minecraft/client/settings/KeyBinding;
+        27: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+        30: sipush        203
+        33: if_icmpne     52
+        36: getstatic     #231                // Field PAN_RIGHT:Lnet/minecraft/client/settings/KeyBinding;
+        39: invokevirtual #63                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+        42: sipush        205
+        45: if_icmpne     52
+        48: iconst_1
+        49: goto          53
+        52: iconst_0
+        53: ireturn
+
+  public static java.lang.String keyLabel(int);
+    Code:
+         0: iload_0
+         1: lookupswitch  { // 8
+
+                       0: 111
+
+                      12: 86
+
+                      13: 91
+
+                      26: 76
+
+                      27: 81
+
+                      51: 96
+
+                      52: 101
+
+                      53: 106
+                 default: 116
+            }
+        76: ldc           #237                // String [
+        78: goto          120
+        81: ldc           #239                // String ]
+        83: goto          120
+        86: ldc           #241                // String -
+        88: goto          120
+        91: ldc           #243                // String =
+        93: goto          120
+        96: ldc           #245                // String ,
+        98: goto          120
+       101: ldc           #247                // String .
+       103: goto          120
+       106: ldc           #249                // String /
+       108: goto          120
+       111: ldc           #251                // String (none)
+       113: goto          120
+       116: iload_0
+       117: invokestatic  #89                 // Method com/gtnhplanner/ui/world/PlacementKeys.keyName:(I)Ljava/lang/String;
+       120: areturn
+
+  public static void register();
+    Code:
+         0: bipush        17
+         2: anewarray     #59                 // class net/minecraft/client/settings/KeyBinding
+         5: dup
+         6: iconst_0
+         7: getstatic     #219                // Field MINIMAP:Lnet/minecraft/client/settings/KeyBinding;
+        10: aastore
+        11: dup
+        12: iconst_1
+        13: getstatic     #221                // Field ZOOM_IN:Lnet/minecraft/client/settings/KeyBinding;
+        16: aastore
+        17: dup
+        18: iconst_2
+        19: getstatic     #223                // Field ZOOM_OUT:Lnet/minecraft/client/settings/KeyBinding;
+        22: aastore
+        23: dup
+        24: iconst_3
+        25: getstatic     #225                // Field PAN_UP:Lnet/minecraft/client/settings/KeyBinding;
+        28: aastore
+        29: dup
+        30: iconst_4
+        31: getstatic     #227                // Field PAN_DOWN:Lnet/minecraft/client/settings/KeyBinding;
+        34: aastore
+        35: dup
+        36: iconst_5
+        37: getstatic     #229                // Field PAN_LEFT:Lnet/minecraft/client/settings/KeyBinding;
+        40: aastore
+        41: dup
+        42: bipush        6
+        44: getstatic     #231                // Field PAN_RIGHT:Lnet/minecraft/client/settings/KeyBinding;
+        47: aastore
+        48: dup
+        49: bipush        7
+        51: getstatic     #254                // Field RECENTRE:Lnet/minecraft/client/settings/KeyBinding;
+        54: aastore
+        55: dup
+        56: bipush        8
+        58: getstatic     #256                // Field AR:Lnet/minecraft/client/settings/KeyBinding;
+        61: aastore
+        62: dup
+        63: bipush        9
+        65: getstatic     #258                // Field LINK:Lnet/minecraft/client/settings/KeyBinding;
+        68: aastore
+        69: dup
+        70: bipush        10
+        72: getstatic     #260                // Field PIN_LIST:Lnet/minecraft/client/settings/KeyBinding;
+        75: aastore
+        76: dup
+        77: bipush        11
+        79: getstatic     #262                // Field TASK_SHOW:Lnet/minecraft/client/settings/KeyBinding;
+        82: aastore
+        83: dup
+        84: bipush        12
+        86: getstatic     #264                // Field ROTATE:Lnet/minecraft/client/settings/KeyBinding;
+        89: aastore
+        90: dup
+        91: bipush        13
+        93: getstatic     #266                // Field PICK_UP:Lnet/minecraft/client/settings/KeyBinding;
+        96: aastore
+        97: dup
+        98: bipush        14
+       100: getstatic     #268                // Field REMOVE:Lnet/minecraft/client/settings/KeyBinding;
+       103: aastore
+       104: dup
+       105: bipush        15
+       107: getstatic     #270                // Field FOCUS:Lnet/minecraft/client/settings/KeyBinding;
+       110: aastore
+       111: dup
+       112: bipush        16
+       114: getstatic     #272                // Field LABELS:Lnet/minecraft/client/settings/KeyBinding;
+       117: aastore
+       118: astore_0
+       119: aload_0
+       120: arraylength
+       121: istore_1
+       122: iconst_0
+       123: istore_2
+       124: iload_2
+       125: iload_1
+       126: if_icmpge     143
+       129: aload_0
+       130: iload_2
+       131: aaload
+       132: astore_3
+       133: aload_3
+       134: invokestatic  #278                // Method cpw/mods/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+       137: iinc          2, 1
+       140: goto          124
+       143: return
+
+  public void onKey(cpw.mods.fml.common.gameevent.InputEvent$KeyInputEvent);
+    Code:
+         0: invokestatic  #74                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+         3: getfield      #285                // Field net/minecraft/client/Minecraft.field_71462_r:Lnet/minecraft/client/gui/GuiScreen;
+         6: ifnull        10
+         9: return
+        10: getstatic     #219                // Field MINIMAP:Lnet/minecraft/client/settings/KeyBinding;
+        13: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+        16: ifeq          54
+        19: invokestatic  #293                // Method com/gtnhplanner/ui/PlannerSettings.minimap:()Z
+        22: ifne          29
+        25: iconst_1
+        26: goto          30
+        29: iconst_0
+        30: invokestatic  #297                // Method com/gtnhplanner/ui/PlannerSettings.setMinimap:(Z)V
+        33: invokestatic  #293                // Method com/gtnhplanner/ui/PlannerSettings.minimap:()Z
+        36: ifeq          45
+        39: getstatic     #303                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_ON:Lcom/gtnhplanner/ui/sound/Sfx;
+        42: goto          48
+        45: getstatic     #306                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_OFF:Lcom/gtnhplanner/ui/sound/Sfx;
+        48: invokevirtual #309                // Method com/gtnhplanner/ui/sound/Sfx.play:()V
+        51: goto          10
+        54: getstatic     #256                // Field AR:Lnet/minecraft/client/settings/KeyBinding;
+        57: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+        60: ifeq          116
+        63: invokestatic  #312                // Method com/gtnhplanner/ui/PlannerSettings.arLens:()Z
+        66: ifne          73
+        69: iconst_1
+        70: goto          74
+        73: iconst_0
+        74: invokestatic  #315                // Method com/gtnhplanner/ui/PlannerSettings.setArLens:(Z)V
+        77: invokestatic  #312                // Method com/gtnhplanner/ui/PlannerSettings.arLens:()Z
+        80: ifeq          89
+        83: getstatic     #303                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_ON:Lcom/gtnhplanner/ui/sound/Sfx;
+        86: goto          92
+        89: getstatic     #306                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_OFF:Lcom/gtnhplanner/ui/sound/Sfx;
+        92: invokevirtual #309                // Method com/gtnhplanner/ui/sound/Sfx.play:()V
+        95: invokestatic  #312                // Method com/gtnhplanner/ui/PlannerSettings.arLens:()Z
+        98: ifeq          107
+       101: ldc_w         #317                // String �滮�������磺��
+       104: goto          110
+       107: ldc_w         #319                // String �滮�������磺��
+       110: invokestatic  #325                // Method com/gtnhplanner/ui/world/WorldView.say:(Ljava/lang/String;)V
+       113: goto          54
+       116: getstatic     #258                // Field LINK:Lnet/minecraft/client/settings/KeyBinding;
+       119: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       122: ifeq          132
+       125: invokestatic  #330                // Method com/gtnhplanner/ui/world/LinkTarget.beginForCrosshair:()Z
+       128: pop
+       129: goto          116
+       132: getstatic     #260                // Field PIN_LIST:Lnet/minecraft/client/settings/KeyBinding;
+       135: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       138: ifeq          176
+       141: invokestatic  #333                // Method com/gtnhplanner/ui/PlannerSettings.pinList:()Z
+       144: ifne          151
+       147: iconst_1
+       148: goto          152
+       151: iconst_0
+       152: invokestatic  #336                // Method com/gtnhplanner/ui/PlannerSettings.setPinList:(Z)V
+       155: invokestatic  #333                // Method com/gtnhplanner/ui/PlannerSettings.pinList:()Z
+       158: ifeq          167
+       161: getstatic     #303                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_ON:Lcom/gtnhplanner/ui/sound/Sfx;
+       164: goto          170
+       167: getstatic     #306                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_OFF:Lcom/gtnhplanner/ui/sound/Sfx;
+       170: invokevirtual #309                // Method com/gtnhplanner/ui/sound/Sfx.play:()V
+       173: goto          132
+       176: getstatic     #262                // Field TASK_SHOW:Lnet/minecraft/client/settings/KeyBinding;
+       179: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       182: ifeq          220
+       185: invokestatic  #339                // Method com/gtnhplanner/ui/PlannerSettings.taskShow:()I
+       188: iconst_1
+       189: iadd
+       190: getstatic     #343                // Field com/gtnhplanner/ui/PlannerSettings.TASK_SHOW_NAMES:[Ljava/lang/String;
+       193: arraylength
+       194: irem
+       195: invokestatic  #347                // Method com/gtnhplanner/ui/PlannerSettings.setTaskShow:(I)V
+       198: getstatic     #303                // Field com/gtnhplanner/ui/sound/Sfx.TOGGLE_ON:Lcom/gtnhplanner/ui/sound/Sfx;
+       201: invokevirtual #309                // Method com/gtnhplanner/ui/sound/Sfx.play:()V
+       204: getstatic     #343                // Field com/gtnhplanner/ui/PlannerSettings.TASK_SHOW_NAMES:[Ljava/lang/String;
+       207: invokestatic  #339                // Method com/gtnhplanner/ui/PlannerSettings.taskShow:()I
+       210: aaload
+       211: invokestatic  #350                // Method jvmdowngrader$concat$onKey$1:(Ljava/lang/String;)Ljava/lang/String;
+       214: invokestatic  #325                // Method com/gtnhplanner/ui/world/WorldView.say:(Ljava/lang/String;)V
+       217: goto          176
+       220: invokestatic  #293                // Method com/gtnhplanner/ui/PlannerSettings.minimap:()Z
+       223: ifeq          232
+       226: invokestatic  #355                // Method com/gtnhplanner/ui/world/LinkPicker.active:()Z
+       229: ifeq          254
+       232: getstatic     #221                // Field ZOOM_IN:Lnet/minecraft/client/settings/KeyBinding;
+       235: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       238: ifne          232
+       241: getstatic     #223                // Field ZOOM_OUT:Lnet/minecraft/client/settings/KeyBinding;
+       244: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       247: ifeq          253
+       250: goto          232
+       253: return
+       254: getstatic     #221                // Field ZOOM_IN:Lnet/minecraft/client/settings/KeyBinding;
+       257: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       260: ifeq          274
+       263: invokestatic  #358                // Method com/gtnhplanner/ui/PlannerSettings.minimapZoomIndex:()I
+       266: iconst_1
+       267: iadd
+       268: invokestatic  #361                // Method com/gtnhplanner/ui/PlannerSettings.setMinimapZoomIndex:(I)V
+       271: goto          254
+       274: getstatic     #223                // Field ZOOM_OUT:Lnet/minecraft/client/settings/KeyBinding;
+       277: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       280: ifeq          294
+       283: invokestatic  #358                // Method com/gtnhplanner/ui/PlannerSettings.minimapZoomIndex:()I
+       286: iconst_1
+       287: isub
+       288: invokestatic  #361                // Method com/gtnhplanner/ui/PlannerSettings.setMinimapZoomIndex:(I)V
+       291: goto          274
+       294: getstatic     #254                // Field RECENTRE:Lnet/minecraft/client/settings/KeyBinding;
+       297: invokevirtual #288                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+       300: ifeq          312
+       303: getstatic     #367                // Field com/gtnhplanner/ui/world/Minimap.INSTANCE:Lcom/gtnhplanner/ui/world/Minimap;
+       306: invokevirtual #370                // Method com/gtnhplanner/ui/world/Minimap.recentre:()V
+       309: goto          294
+       312: return
+
+  public void onTick(cpw.mods.fml.common.gameevent.TickEvent$ClientTickEvent);
+    Code:
+         0: aload_1
+         1: getfield      #378                // Field cpw/mods/fml/common/gameevent/TickEvent$ClientTickEvent.phase:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+         4: getstatic     #381                // Field cpw/mods/fml/common/gameevent/TickEvent$Phase.START:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+         7: if_acmpne     13
+        10: invokestatic  #107                // Method yieldKeys:()V
+        13: aload_1
+        14: getfield      #378                // Field cpw/mods/fml/common/gameevent/TickEvent$ClientTickEvent.phase:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+        17: getstatic     #384                // Field cpw/mods/fml/common/gameevent/TickEvent$Phase.END:Lcpw/mods/fml/common/gameevent/TickEvent$Phase;
+        20: if_acmpne     38
+        23: invokestatic  #74                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+        26: getfield      #285                // Field net/minecraft/client/Minecraft.field_71462_r:Lnet/minecraft/client/gui/GuiScreen;
+        29: ifnonnull     38
+        32: invokestatic  #293                // Method com/gtnhplanner/ui/PlannerSettings.minimap:()Z
+        35: ifne          39
+        38: return
+        39: getstatic     #231                // Field PAN_RIGHT:Lnet/minecraft/client/settings/KeyBinding;
+        42: invokevirtual #387                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+        45: ifeq          52
+        48: iconst_1
+        49: goto          53
+        52: iconst_0
+        53: getstatic     #229                // Field PAN_LEFT:Lnet/minecraft/client/settings/KeyBinding;
+        56: invokevirtual #387                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+        59: ifeq          66
+        62: iconst_1
+        63: goto          67
+        66: iconst_0
+        67: isub
+        68: istore_2
+        69: getstatic     #227                // Field PAN_DOWN:Lnet/minecraft/client/settings/KeyBinding;
+        72: invokevirtual #387                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+        75: ifeq          82
+        78: iconst_1
+        79: goto          83
+        82: iconst_0
+        83: getstatic     #225                // Field PAN_UP:Lnet/minecraft/client/settings/KeyBinding;
+        86: invokevirtual #387                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+        89: ifeq          96
+        92: iconst_1
+        93: goto          97
+        96: iconst_0
+        97: isub
+        98: istore_3
+        99: iload_2
+       100: ifne          107
+       103: iload_3
+       104: ifeq          115
+       107: getstatic     #367                // Field com/gtnhplanner/ui/world/Minimap.INSTANCE:Lcom/gtnhplanner/ui/world/Minimap;
+       110: iload_2
+       111: iload_3
+       112: invokevirtual #391                // Method com/gtnhplanner/ui/world/Minimap.pan:(II)V
+       115: return
+
+  static {};
+    Code:
+         0: new           #59                 // class net/minecraft/client/settings/KeyBinding
+         3: dup
+         4: ldc_w         #397                // String key.gtnhplanner.minimap
+         7: bipush        49
+         9: ldc           #27                 // String key.categories.neiflowchart
+        11: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        14: putstatic     #219                // Field MINIMAP:Lnet/minecraft/client/settings/KeyBinding;
+        17: new           #59                 // class net/minecraft/client/settings/KeyBinding
+        20: dup
+        21: ldc_w         #402                // String key.gtnhplanner.minimapZoomIn
+        24: bipush        27
+        26: ldc           #27                 // String key.categories.neiflowchart
+        28: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        31: putstatic     #221                // Field ZOOM_IN:Lnet/minecraft/client/settings/KeyBinding;
+        34: new           #59                 // class net/minecraft/client/settings/KeyBinding
+        37: dup
+        38: ldc_w         #404                // String key.gtnhplanner.minimapZoomOut
+        41: bipush        26
+        43: ldc           #27                 // String key.categories.neiflowchart
+        45: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        48: putstatic     #223                // Field ZOOM_OUT:Lnet/minecraft/client/settings/KeyBinding;
+        51: new           #59                 // class net/minecraft/client/settings/KeyBinding
+        54: dup
+        55: ldc_w         #406                // String key.gtnhplanner.minimapUp
+        58: sipush        200
+        61: ldc           #27                 // String key.categories.neiflowchart
+        63: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        66: putstatic     #225                // Field PAN_UP:Lnet/minecraft/client/settings/KeyBinding;
+        69: new           #59                 // class net/minecraft/client/settings/KeyBinding
+        72: dup
+        73: ldc_w         #408                // String key.gtnhplanner.minimapDown
+        76: sipush        208
+        79: ldc           #27                 // String key.categories.neiflowchart
+        81: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+        84: putstatic     #227                // Field PAN_DOWN:Lnet/minecraft/client/settings/KeyBinding;
+        87: new           #59                 // class net/minecraft/client/settings/KeyBinding
+        90: dup
+        91: ldc_w         #410                // String key.gtnhplanner.minimapLeft
+        94: sipush        203
+        97: ldc           #27                 // String key.categories.neiflowchart
+        99: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       102: putstatic     #229                // Field PAN_LEFT:Lnet/minecraft/client/settings/KeyBinding;
+       105: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       108: dup
+       109: ldc_w         #412                // String key.gtnhplanner.minimapRight
+       112: sipush        205
+       115: ldc           #27                 // String key.categories.neiflowchart
+       117: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       120: putstatic     #231                // Field PAN_RIGHT:Lnet/minecraft/client/settings/KeyBinding;
+       123: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       126: dup
+       127: ldc_w         #414                // String key.gtnhplanner.minimapRecentre
+       130: iconst_0
+       131: ldc           #27                 // String key.categories.neiflowchart
+       133: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       136: putstatic     #254                // Field RECENTRE:Lnet/minecraft/client/settings/KeyBinding;
+       139: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       142: dup
+       143: ldc_w         #416                // String key.gtnhplanner.ar
+       146: bipush        21
+       148: ldc           #27                 // String key.categories.neiflowchart
+       150: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       153: putstatic     #256                // Field AR:Lnet/minecraft/client/settings/KeyBinding;
+       156: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       159: dup
+       160: ldc_w         #418                // String key.gtnhplanner.link
+       163: bipush        38
+       165: ldc           #27                 // String key.categories.neiflowchart
+       167: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       170: putstatic     #258                // Field LINK:Lnet/minecraft/client/settings/KeyBinding;
+       173: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       176: dup
+       177: ldc_w         #420                // String key.gtnhplanner.pinList
+       180: iconst_0
+       181: ldc           #27                 // String key.categories.neiflowchart
+       183: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       186: putstatic     #260                // Field PIN_LIST:Lnet/minecraft/client/settings/KeyBinding;
+       189: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       192: dup
+       193: ldc_w         #422                // String key.gtnhplanner.taskShow
+       196: iconst_0
+       197: ldc           #27                 // String key.categories.neiflowchart
+       199: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       202: putstatic     #262                // Field TASK_SHOW:Lnet/minecraft/client/settings/KeyBinding;
+       205: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       208: dup
+       209: ldc_w         #424                // String key.gtnhplanner.rotate
+       212: bipush        19
+       214: ldc           #27                 // String key.categories.neiflowchart
+       216: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       219: putstatic     #264                // Field ROTATE:Lnet/minecraft/client/settings/KeyBinding;
+       222: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       225: dup
+       226: ldc_w         #426                // String key.gtnhplanner.pickUp
+       229: bipush        34
+       231: ldc           #27                 // String key.categories.neiflowchart
+       233: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       236: putstatic     #266                // Field PICK_UP:Lnet/minecraft/client/settings/KeyBinding;
+       239: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       242: dup
+       243: ldc_w         #428                // String key.gtnhplanner.remove
+       246: sipush        211
+       249: ldc           #27                 // String key.categories.neiflowchart
+       251: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       254: putstatic     #268                // Field REMOVE:Lnet/minecraft/client/settings/KeyBinding;
+       257: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       260: dup
+       261: ldc_w         #430                // String key.gtnhplanner.focus
+       264: bipush        22
+       266: ldc           #27                 // String key.categories.neiflowchart
+       268: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       271: putstatic     #270                // Field FOCUS:Lnet/minecraft/client/settings/KeyBinding;
+       274: new           #59                 // class net/minecraft/client/settings/KeyBinding
+       277: dup
+       278: ldc_w         #432                // String key.gtnhplanner.labels
+       281: bipush        23
+       283: ldc           #27                 // String key.categories.neiflowchart
+       285: invokespecial #400                // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+       288: putstatic     #272                // Field LABELS:Lnet/minecraft/client/settings/KeyBinding;
+       291: iconst_5
+       292: anewarray     #59                 // class net/minecraft/client/settings/KeyBinding
+       295: dup
+       296: iconst_0
+       297: getstatic     #264                // Field ROTATE:Lnet/minecraft/client/settings/KeyBinding;
+       300: aastore
+       301: dup
+       302: iconst_1
+       303: getstatic     #266                // Field PICK_UP:Lnet/minecraft/client/settings/KeyBinding;
+       306: aastore
+       307: dup
+       308: iconst_2
+       309: getstatic     #268                // Field REMOVE:Lnet/minecraft/client/settings/KeyBinding;
+       312: aastore
+       313: dup
+       314: iconst_3
+       315: getstatic     #270                // Field FOCUS:Lnet/minecraft/client/settings/KeyBinding;
+       318: aastore
+       319: dup
+       320: iconst_4
+       321: getstatic     #272                // Field LABELS:Lnet/minecraft/client/settings/KeyBinding;
+       324: aastore
+       325: putstatic     #135                // Field BY_CODE:[Lnet/minecraft/client/settings/KeyBinding;
+       328: return
+
+  private static java.lang.String jvmdowngrader$concat$held$1(java.lang.String, java.lang.String);
+    Code:
+         0: new           #434                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #435                // Method java/lang/StringBuilder."<init>":()V
+         7: aload_0
+         8: invokevirtual #439                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        11: ldc_w         #441                // String +
+        14: invokevirtual #439                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: aload_1
+        18: invokevirtual #439                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        21: invokevirtual #445                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        24: areturn
+
+  private static java.lang.String jvmdowngrader$concat$onKey$1(java.lang.String);
+    Code:
+         0: new           #434                // class java/lang/StringBuilder
+         3: dup
+         4: invokespecial #435                // Method java/lang/StringBuilder."<init>":()V
+         7: ldc_w         #447                // String Task locations:
+        10: invokevirtual #439                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        13: aload_0
+        14: invokevirtual #439                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        17: invokevirtual #445                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        20: areturn
+}

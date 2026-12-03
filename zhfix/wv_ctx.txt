@@ -1,0 +1,43 @@
+        41: ifeq          68
+        44: aload_0
+        45: getfield      #607                // Field com/gtnhplanner/data/flowchart/Node.powerSource:Ljava/lang/String;
+        48: invokestatic  #613                // Method com/gtnhplanner/power/PowerRegistry.get:(Ljava/lang/String;)Lcom/gtnhplanner/power/PowerSource;
+        51: astore_3
+        52: aload_3
+        53: ifnull        63
+        56: aload_3
+        57: invokevirtual #616                // Method com/gtnhplanner/power/PowerSource.name:()Ljava/lang/String;
+        60: goto          67
+        63: aload_0
+        64: getfield      #607                // Field com/gtnhplanner/data/flowchart/Node.powerSource:Ljava/lang/String;
+        67: areturn
+        68: aload_0
+        69: getfield      #619                // Field com/gtnhplanner/data/flowchart/Node.machineName:Ljava/lang/String;
+        72: ifnull        105
+        75: aload_0
+        76: getfield      #619                // Field com/gtnhplanner/data/flowchart/Node.machineName:Ljava/lang/String;
+        79: ldc_w         #621                // String ��Ʒ��
+        82: invokevirtual #625                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+        85: ifeq          105
+        88: aload_0
+        89: getfield      #619                // Field com/gtnhplanner/data/flowchart/Node.machineName:Ljava/lang/String;
+        92: invokestatic  #631                // Method com/gtnhplanner/ui/Resources.item:(Ljava/lang/String;)Lnet/minecraft/item/ItemStack;
+        95: astore_3
+        96: aload_3
+        97: ifnull        105
+       100: aload_3
+       101: invokevirtual #634                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+       104: areturn
+       105: aload_0
+       106: getfield      #619                // Field com/gtnhplanner/data/flowchart/Node.machineName:Ljava/lang/String;
+       109: ifnull        119
+       112: aload_0
+       113: getfield      #619                // Field com/gtnhplanner/data/flowchart/Node.machineName:Ljava/lang/String;
+       116: goto          122
+       119: ldc_w         #636                // String ����
+       122: areturn
+
+  public void onOverlay(net.minecraftforge.client.event.RenderGameOverlayEvent$Post);
+    Code:
+         0: aload_1
+         1: getfield      #646                // Field net/minecraftforge/client/event/RenderGameOverlayEvent$Post.type:Lnet/minecraftforge/client/event/RenderGameOverlayEvent$ElementType;
