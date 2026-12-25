@@ -46,12 +46,12 @@
 
 | 文件 | 适用 | 说明 |
 |---|---|---|
-| `gtnhplanner-0.2.0-beta.3-zh_CN.jar` | Minecraft **1.7.10** · GTNH **2.9.0 – 2.9.3**（V1.2 已适配 **2.9.3**；当前为 **V1.3-dev** 开发版） | 直接替换原版 jar，**不要**与原版同时放进 `mods` |
+| `gtnhplanner-0.2.0-beta.3-zh_CN.jar` | Minecraft **1.7.10** · GTNH **2.9.0 – 2.9.3**（V1.2 起适配 **2.9.3**；当前为 **V1.3**） | 直接替换原版 jar，**不要**与原版同时放进 `mods` |
 
 > ⬇️ **下载**：直接点仓库根目录的 [gtnhplanner-0.2.0-beta.3-zh_CN.jar](./gtnhplanner-0.2.0-beta.3-zh_CN.jar) → 右侧「Download raw file」保存；
 > 或到 [Releases](../../releases) 页面下载同一个文件。
 
-- 版本：`0.2.0-beta.3`（对应上游 0.2.0-beta.3）· 汉化 **V1.3-dev（`zh-cn-next` 开发版，基于 V1.2）**
+- 版本：`0.2.0-beta.3`（对应上游 0.2.0-beta.3）· 汉化 **V1.3**
 - 大小：15,461,171 字节
 - SHA-256：
 
@@ -59,7 +59,7 @@
 63EDCFAC6A480759FC59A27CFB585F62E2C08815BC5DE695CF11DCCCC3EB44EE
 ```
 
-V1.2 更新内容见 [RELEASE-V1.2.md](./RELEASE-V1.2.md)、[适配说明-2026-12-25.md](./适配说明-2026-12-25.md)；V1.3 开发版修复记录见 [V1.3-修复记录.md](./V1.3-修复记录.md)。
+V1.3 更新内容见 [RELEASE-V1.3.md](./RELEASE-V1.3.md)，修复明细见 [V1.3-修复记录.md](./V1.3-修复记录.md)；V1.2 更新见 [RELEASE-V1.2.md](./RELEASE-V1.2.md)、[适配说明-2026-12-25.md](./适配说明-2026-12-25.md)。
 
 下载后建议校验一下：
 
@@ -72,6 +72,15 @@ Get-FileHash .\gtnhplanner-0.2.0-beta.3-zh_CN.jar -Algorithm SHA256
 # macOS / Linux
 sha256sum gtnhplanner-0.2.0-beta.3-zh_CN.jar
 ```
+
+## 发布约定（维护者 / 接手的 Agent）
+
+- **版本号**：上游版本保持与上游一致（当前 `0.2.0-beta.3`），本地汉化版本为 `V1.x`（当前 `V1.3`）。
+- **Release 标题**：`<上游版本> · <汉化版本>`，例如 `0.2.0-beta.3 · V1.3`。
+- **Tag**：`v<上游版本>-zh_CN-<汉化版本>`，例如 `v0.2.0-beta.3-zh_CN-V1.3`；推送 tag 后由 `.github/workflows/release.yml` 自动创建 Release 并上传根目录 jar。
+- **发布说明**：`RELEASE-<汉化版本>.md`；同时更新本 README 的版本、大小、SHA-256 和 `V<汉化版本>-修复记录.md`。
+- **产物**：仓库根目录 `gtnhplanner-<上游版本>-zh_CN.jar` 必须与 Release 附件一致。
+- **分支流程**：开发提交推到 `zh-cn-next`（自动开/更新到 `main` 的 PR）；测试通过后合并 `main`，在 `main` 的发布提交上打 tag 并推送，即完成发布。
 
 ## 安装
 

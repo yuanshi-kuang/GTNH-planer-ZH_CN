@@ -15,25 +15,24 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Ensure PR exists
+      - name: Ensure PR exists and follows latest release notes
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set +e
-          existing="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next --state open --json number --jq '.[0].number' 2>&1)"
-          rc=$?
-          if [ $rc -ne 0 ]; then
-            echo "::error title=pr-list-failed::$(echo "$existing" | tr '\n' ' ')"
-            exit 1
+          set -e
+          notes="$(ls RELEASE-V*.md 2>/dev/null | sort -V | tail -n 1)"
+          if [ -z "$notes" ]; then
+            notes="README.md"
           fi
+          title="$(head -n 1 "$notes" | sed -e 's/^# *//' -e 's/[[:space:]]*$//')"
+          if [ -z "$title" ]; then
+            title="Sync zh-cn-next -> main"
+          fi
+
+          existing="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next --state open --json number --jq '.[0].number')"
           if [ -n "$existing" ]; then
-            echo "PR #$existing already open for zh-cn-next -> main"
-            exit 0
+            gh pr edit "$existing" --repo "$GITHUB_REPOSITORY" --title "$title" --body-file "$notes"
+            echo "Updated PR #$existing: $title (from $notes)"
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next --title "$title" --body-file "$notes"
           fi
-          out="$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next --title "Release V1.2: 适配 GTNH 2.9.3（GT5U RunnableUpdateManager）" --body-file RELEASE-V1.2.md 2>&1)"
-          rc=$?
-          if [ $rc -ne 0 ]; then
-            echo "::error title=pr-create-failed::$(echo "$out" | tr '\n' ' ')"
-            exit 1
-          fi
-          echo "$out"

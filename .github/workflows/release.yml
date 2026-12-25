@@ -3,7 +3,7 @@ name: Release zh_CN
 on:
   push:
     tags:
-      - 'v0.2.0-beta.3-zh_CN-V1.2'
+      - 'v0.2.0-beta.3-zh_CN-V1.3'
 
 permissions:
   contents: write
@@ -18,8 +18,8 @@ jobs:
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: "GTNH 规划器 中文汉化版 · 0.2.0-beta.3 · V1.2（适配 GTNH 2.9.3）"
-          body_path: RELEASE-V1.2.md
+          name: "0.2.0-beta.3 · V1.3"
+          body_path: RELEASE-V1.3.md
           files: gtnhplanner-0.2.0-beta.3-zh_CN.jar
           draft: false
           prerelease: false
