@@ -52,11 +52,11 @@
 > 或到 [Releases](../../releases) 页面下载同一个文件。
 
 - 版本：`0.2.0-beta.3`（对应上游 0.2.0-beta.3）· 汉化 **V1.3-dev（`zh-cn-next` 开发版，基于 V1.2）**
-- 大小：15,458,849 字节
+- 大小：15,460,009 字节
 - SHA-256：
 
 ```text
-B117919D8A66CC338451C9F09A5B460DCBF9C2FBB65C9910D4CE43D9C7E29B54
+1405E0FA97A7905952186F621D85D1D1559DC47B2704427B0999FC6434924FB2
 ```
 
 V1.2 更新内容见 [RELEASE-V1.2.md](./RELEASE-V1.2.md)、[适配说明-2026-12-25.md](./适配说明-2026-12-25.md)；V1.3 开发版修复记录见 [V1.3-修复记录.md](./V1.3-修复记录.md)。
@@ -97,7 +97,7 @@ sha256sum gtnhplanner-0.2.0-beta.3-zh_CN.jar
 
 | 项目 | 数量 |
 |---|---|
-| 处理的 class 文件 | 5,250 个（全部解析通过，0 错误；上游 5,242 个 + 新增 `ReasonWords`、`MachineUpdates`、`SafeRecipe`、`PlannerReturn`、`SafeOpen`、`SafeCraftRecipe`、`SafeUsageRecipe`、`SafeTargetRecipe`） |
+| 处理的 class 文件 | 5,251 个（全部解析通过，0 错误；上游 5,242 个 + 新增 `ReasonWords`、`MachineUpdates`、`SafeRecipe`、`PlannerReturn`、`SafeOpen`、`SafeCraftRecipe`、`SafeUsageRecipe`、`SafeTargetRecipe`、`SafeItems`） |
 | 有改动的 class | 283 个（279 个含字面量改动，4 个仅加兼容字段；V1.2 另将 `MultiblockRenderer` 的旧 GT5U 调用桥接到新接口） |
 | 改写的字符串常量 | 3,370 处 |
 | 去重后的改动词条（原文 → 译文） | **1,716 组** |
