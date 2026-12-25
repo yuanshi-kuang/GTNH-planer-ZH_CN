@@ -73,7 +73,7 @@ sha256sum gtnhplanner-0.2.0-beta.3-zh_CN.jar
 
 ## 安装
 
-**依赖**（GTNH 2.9.0 RC2 整合包已内置，通常无需额外安装；自制整合包请自行补齐）
+**依赖**（GTNH 2.9.0  整合包已内置，通常无需额外安装；自制整合包请自行补齐）
 
 - Minecraft 1.7.10 + Forge
 - Not Enough Items（GTNH 版）
