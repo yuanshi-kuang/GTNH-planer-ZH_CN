@@ -4,12 +4,15 @@ from __future__ import annotations
 import json, os, struct, sys, zipfile, hashlib, shutil
 from pathlib import Path
 
-sys.path.insert(0, os.path.join("1", "tools"))
+ZHIX = Path(__file__).resolve().parent  # zhfix/
+ROOT = ZHIX.parent  # 仓库根目录
+
+sys.path.insert(0, str(ROOT / "tools"))
 from classfile import ClassFile, CPEntry, _encode_mutf8
 
-JAR = os.path.join("1", "backup", "gtnhplanner-0.2.0-beta.3-zh_CN.pre-fix.jar")
-OUT = os.path.join("1", "zhfix", "out.jar")
-HELPER = os.path.join("1", "zhfix", "classes", "com", "gtnhplanner", "ui", "card", "ReasonWords.class")
+JAR = str(ROOT / "backup" / "gtnhplanner-0.2.0-beta.3-zh_CN.pre-fix.jar")
+OUT = str(ZHIX / "out.jar")
+HELPER = str(ZHIX / "classes" / "com" / "gtnhplanner" / "ui" / "card" / "ReasonWords.class")
 
 # class suffix -> {source: target}
 SCOPED = {
@@ -133,9 +136,9 @@ SCOPED = {
 }
 
 # Ordinary UI sentences, applied to every class under com/gtnhplanner/ui/.
-UI_MAP = json.loads(Path(os.path.join("1", "zhfix", "ui_map.json")).read_text(encoding="utf-8"))
+UI_MAP = json.loads((ZHIX / "ui_map.json").read_text(encoding="utf-8"))
 # Tooltips, chat and other user-facing text outside the ui package.
-EXTRA_MAP = json.loads(Path(os.path.join("1", "zhfix", "extra_map.json")).read_text(encoding="utf-8"))
+EXTRA_MAP = json.loads((ZHIX / "extra_map.json").read_text(encoding="utf-8"))
 
 def add_utf8(cf, text):
     idx = len(cf.cp)
@@ -296,7 +299,7 @@ def main():
                 info.create_system = src.create_system
             z.writestr(info, data[n])
 
-    Path(os.path.join("1", "zhfix", "changed.json")).write_text(
+    (ZHIX / "changed.json").write_text(
         json.dumps({k: v for k, v in changed.items()}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
     print("wrote", OUT, os.path.getsize(OUT))
