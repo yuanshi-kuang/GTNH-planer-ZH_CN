@@ -52,11 +52,11 @@
 > 或到 [Releases](../../releases) 页面下载同一个文件。
 
 - 版本：`0.2.0-beta.3`（对应上游 0.2.0-beta.3）· 汉化 **V1.3-dev（`zh-cn-next` 开发版，基于 V1.2）**
-- 大小：15,454,983 字节
+- 大小：15,458,849 字节
 - SHA-256：
 
 ```text
-84CE0655AE47F007417B61C1681A28F67988239B4A8B47FE8C10A0953EA3E788
+B117919D8A66CC338451C9F09A5B460DCBF9C2FBB65C9910D4CE43D9C7E29B54
 ```
 
 V1.2 更新内容见 [RELEASE-V1.2.md](./RELEASE-V1.2.md)、[适配说明-2026-12-25.md](./适配说明-2026-12-25.md)；V1.3 开发版修复记录见 [V1.3-修复记录.md](./V1.3-修复记录.md)。
@@ -97,14 +97,14 @@ sha256sum gtnhplanner-0.2.0-beta.3-zh_CN.jar
 
 | 项目 | 数量 |
 |---|---|
-| 处理的 class 文件 | 5,245 个（全部解析通过，0 错误；上游 5,242 个 + 新增 `ReasonWords`、`MachineUpdates`、`SafeRecipe`） |
+| 处理的 class 文件 | 5,250 个（全部解析通过，0 错误；上游 5,242 个 + 新增 `ReasonWords`、`MachineUpdates`、`SafeRecipe`、`PlannerReturn`、`SafeOpen`、`SafeCraftRecipe`、`SafeUsageRecipe`、`SafeTargetRecipe`） |
 | 有改动的 class | 283 个（279 个含字面量改动，4 个仅加兼容字段；V1.2 另将 `MultiblockRenderer` 的旧 GT5U 调用桥接到新接口） |
 | 改写的字符串常量 | 3,370 处 |
 | 去重后的改动词条（原文 → 译文） | **1,716 组** |
 | 机器名 / 标签（`handlers.json`） | **444 个** |
 | 校验通过的 JSON 数据文件 | 9 / 9 |
 | 重命名的多方块机器 | 4 台（地热锅炉、大型热交换器、极强热交换器、特大终极热交换器） |
-| 结构标识改动 | **0 处**（原有类名 / 方法名 / 字段名 / 描述符均未改；仅新增兼容桥接类 `com.gtnhplanner.compat.MachineUpdates`、`SafeRecipe`） |
+| 结构标识改动 | **0 处**（原有类名 / 方法名 / 字段名 / 描述符均未改；仅新增 `com.gtnhplanner.compat.*` 下的兼容桥接类） |
 
 覆盖范围包括：主界面与标签页、总览栏、配方卡与抽屉卡、电力条、公式面板、机器库分类、设置面板、画布右键菜单、空状态与错误提示、社区 / 分享 / 云同步界面、教程与工具提示。
 
