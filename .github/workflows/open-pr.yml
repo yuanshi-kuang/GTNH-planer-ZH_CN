@@ -1,0 +1,29 @@
+name: Open PR zh-cn-next -> main
+
+on:
+  push:
+    branches:
+      - zh-cn-next
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Ensure PR exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          existing="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next --state open --json number --jq '.[0].number')"
+          if [ -n "$existing" ]; then
+            echo "PR #$existing already open for zh-cn-next -> main"
+            exit 0
+          fi
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head zh-cn-next \
+            --title "Release V1.2: 适配 GTNH 2.9.3（GT5U RunnableUpdateManager）" \
+            --body-file RELEASE-V1.2.md
